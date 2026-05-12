@@ -532,19 +532,18 @@ export default function Home() {
         .shapes-grid {
           display: grid;
           grid-template-columns: repeat(6, 1fr);
-          gap: 30px;
+          gap: 20px;
           width: 100%;
-          max-width: 900px;
         }
 
         .shape-item {
           background: #fff;
           border-radius: var(--r-lg);
-          padding: 40px 24px;
+          padding: 24px 16px;
           display: flex;
           align-items: center;
           justify-content: center;
-          font-size: 56px;
+          font-size: 42px;
           border: 1px solid var(--border);
           transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
         }
