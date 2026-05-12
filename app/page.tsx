@@ -204,6 +204,7 @@ export default function Home() {
         .poznaj-wrapper {
           max-width: 1400px;
           margin: 0 auto;
+          padding: 0 48px;
           display: grid;
           grid-template-columns: 1fr 1fr;
           gap: 60px;
@@ -450,6 +451,10 @@ export default function Home() {
           max-width: 1400px;
           margin: 0 auto;
           padding: 0 48px;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          width: 100%;
         }
 
         .how-it-works h2 {
@@ -515,6 +520,9 @@ export default function Home() {
           max-width: 1400px;
           margin: 0 auto;
           padding: 0 48px;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
         }
 
         .shapes-section h2 {
@@ -556,6 +564,10 @@ export default function Home() {
           max-width: 1400px;
           margin: 0 auto;
           padding: 0 48px;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          width: 100%;
         }
 
         .tools-section h2 {
@@ -611,6 +623,10 @@ export default function Home() {
           max-width: 1400px;
           margin: 0 auto;
           padding: 0 48px;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          width: 100%;
         }
 
         .zastosowania h3 {
@@ -664,6 +680,10 @@ export default function Home() {
           max-width: 1400px;
           margin: 0 auto;
           padding: 0 48px;
+          display: flex;
+          flex-direction: column;
+          align-items: flex-start;
+          width: 100%;
         }
 
         .dlaczego h2 {
