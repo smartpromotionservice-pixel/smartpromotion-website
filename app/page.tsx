@@ -202,24 +202,21 @@ export default function Home() {
 
         /* ─── POZNAJ ─── */
         .poznaj-wrapper {
-          max-width: 1400px;
-          margin: 0 auto;
-          padding: 0 48px;
           display: grid;
           grid-template-columns: 1fr 1fr;
-          gap: 60px;
+          gap: 0;
           align-items: stretch;
         }
 
         .section-poznaj {
           background: var(--bg-soft);
-          border: 1.5px solid var(--border);
-          border-radius: var(--r-lg);
-          padding: 50px;
+          padding: 60px 48px;
           display: grid;
           grid-template-columns: 1fr 1fr;
-          gap: 50px;
+          gap: 60px;
           align-items: center;
+          max-width: 1400px;
+          margin: 0 auto;
         }
 
         .section-poznaj h2 {
@@ -335,8 +332,6 @@ export default function Home() {
 
         /* ─── BENEFITS STRIP ─── */
         .benefits-strip {
-          border-top: 1px solid var(--border);
-          border-bottom: 1px solid var(--border);
           margin-bottom: 60px;
         }
         .benefits-strip-inner {
