@@ -914,29 +914,7 @@ export default function Home() {
           <h1>Zwykły gadżet.<br /><span className="accent">Niezwykłe możliwości.</span></h1>
           <p>iBrelok to inteligentny brelok NFC, który jednym zbliżeniem prowadzi klienta do Twojej oferty, strony, social mediów, wideo, kontaktu lub kampanii.</p>
         </div>
-        <div className="hero-image hero-image-anim">
-          <svg viewBox="0 0 280 320" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <radialGradient id="kg" cx="50%" cy="40%">
-                <stop offset="0%" stopColor="#ffffff" />
-                <stop offset="100%" stopColor="#e0d8cf" />
-              </radialGradient>
-              <radialGradient id="rg" cx="50%" cy="40%">
-                <stop offset="0%" stopColor="#f5f0e8" />
-                <stop offset="100%" stopColor="#c8b08a" />
-              </radialGradient>
-            </defs>
-            <ellipse cx="140" cy="38" rx="28" ry="28" fill="none" stroke="#b8a070" strokeWidth="8" />
-            <ellipse cx="140" cy="38" rx="20" ry="20" fill="none" stroke="#d4bc90" strokeWidth="5" />
-            <line x1="140" y1="66" x2="140" y2="100" stroke="#c0a870" strokeWidth="6" strokeLinecap="round" />
-            <circle cx="140" cy="200" r="110" fill="url(#kg)" stroke="#d0c8be" strokeWidth="2" />
-            <circle cx="140" cy="200" r="95" fill="none" stroke="#e8e0d8" strokeWidth="1.5" />
-            <circle cx="140" cy="200" r="70" fill="none" stroke="url(#rg)" strokeWidth="12" />
-            <text x="140" y="195" textAnchor="middle" fontFamily="Outfit, sans-serif" fontSize="22" fontWeight="700" fill="#8a6820">i</text>
-            <text x="155" y="195" textAnchor="middle" fontFamily="Outfit, sans-serif" fontSize="22" fontWeight="700" fill="#333">Brelok</text>
-            <text x="140" y="218" textAnchor="middle" fontFamily="Outfit, sans-serif" fontSize="10" fill="#aaa" letterSpacing="2">NFC</text>
-          </svg>
-        </div>
+      <div className="hero-image hero-image-anim"></div>
       </section>
 
       {/* POZNAJ */}
