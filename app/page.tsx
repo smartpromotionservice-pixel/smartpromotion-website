@@ -258,7 +258,7 @@ export default function Home() {
           border-radius: var(--r-lg);
           overflow: hidden;
           background: #e8e2da;
-          aspect-ratio: 4/3;
+          aspect-ratio: 16/9;
           display: flex;
           align-items: center;
           justify-content: center;
@@ -1033,7 +1033,7 @@ export default function Home() {
             <div className="step-num">1</div>
             <div className="step-icon">📱</div>
             <h4>Zbliż iBrelok do telefonu</h4>
-            <p>Wystarczy jedno zbli��enie breloka NFC do smartfona.</p>
+            <p>Wystarczy jedno zbli����enie breloka NFC do smartfona.</p>
           </div>
           <div className="step">
             <div className="step-num">2</div>
