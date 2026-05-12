@@ -14,7 +14,7 @@ export default function Home() {
           --text: #333333;
           --text-light: #666666;
           --bg: #FBFBFD;
-          --bg-soft: #FBFBFD;
+          --bg-soft: #FFFFFF;
           --bg-card: #FBFBFD;
           --border: #e8e4df;
           --r-lg: 24px;
