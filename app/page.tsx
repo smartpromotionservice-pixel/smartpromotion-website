@@ -12,7 +12,7 @@ export default function Home() {
           --text: #333333;
           --text-light: #666666;
           --bg: #ffffff;
-          --bg-soft: #f8f7f5;
+          --bg-soft: #ffffff;
           --bg-card: #ffffff;
           --border: #e8e4df;
           --radius: 24px;
