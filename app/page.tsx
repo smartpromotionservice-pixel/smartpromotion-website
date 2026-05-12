@@ -220,6 +220,7 @@ export default function Home() {
           grid-template-columns: 1fr 1fr;
           gap: 60px;
           align-items: center;
+          width: 100%;
         }
 
         .section-poznaj h2 {
