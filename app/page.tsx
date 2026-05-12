@@ -215,7 +215,7 @@ export default function Home() {
           background: #fff;
           border: 1.5px solid var(--border);
           border-radius: var(--r-lg);
-          padding: 40px 50px;
+          padding: 40px 40px;
           display: grid;
           grid-template-columns: 1fr 1fr;
           gap: 60px;
