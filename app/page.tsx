@@ -527,20 +527,22 @@ export default function Home() {
         }
 
         .shape-item {
-          background: var(--bg-soft);
-          border-radius: var(--r-lg);
-          padding: 20px;
-          width: 110px;
-          height: 110px;
+          background: #fff;
+          border-radius: var(--r-md);
+          padding: 24px 16px;
+          width: auto;
+          height: auto;
           display: flex;
           align-items: center;
           justify-content: center;
           font-size: 42px;
           border: 1px solid var(--border);
           transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+          min-width: 110px;
+          min-height: 110px;
         }
         .shape-item:hover { 
-          transform: scale(1.06); 
+          transform: translateY(-4px); 
           box-shadow: 0 8px 24px rgba(0,0,0,0.08);
         }
 
