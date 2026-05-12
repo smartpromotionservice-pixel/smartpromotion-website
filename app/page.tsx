@@ -34,7 +34,7 @@ export default function Home() {
 
         /* ─── GLOBAL CONTAINER ─── */
         .container {
-          max-width: 1200px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 0 48px;
         }
@@ -82,7 +82,7 @@ export default function Home() {
           z-index: 100;
         }
         .nav-inner {
-          max-width: 1200px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 18px 48px;
           display: flex;
@@ -133,7 +133,7 @@ export default function Home() {
 
         /* ─── HERO ─── */
         .hero {
-          max-width: 1200px;
+          max-width: 1400px;
           margin: 0 auto;
           display: grid;
           grid-template-columns: 1fr 1fr;
@@ -202,9 +202,12 @@ export default function Home() {
 
         /* ─── POZNAJ ─── */
         .poznaj-wrapper {
-          max-width: 1200px;
+          max-width: 1400px;
           margin: 0 auto;
-          padding: 0 48px 60px;
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 60px;
+          align-items: stretch;
         }
 
         .section-poznaj {
@@ -336,7 +339,7 @@ export default function Home() {
           margin-bottom: 60px;
         }
         .benefits-strip-inner {
-          max-width: 1200px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 60px 48px;
           display: grid;
@@ -389,7 +392,7 @@ export default function Home() {
 
         /* ─── PRODUCT VERSIONS ─── */
         .section-label {
-          max-width: 1200px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 0 48px;
           font-size: 13px;
@@ -401,7 +404,7 @@ export default function Home() {
         }
 
         .product-cards-wrapper {
-          max-width: 1200px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 0 48px;
           display: flex;
@@ -444,7 +447,7 @@ export default function Home() {
           text-align: center;
         }
         .how-it-works-inner {
-          max-width: 1200px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 0 48px;
         }
@@ -509,7 +512,7 @@ export default function Home() {
           text-align: center;
         }
         .shapes-section-inner {
-          max-width: 1200px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 0 48px;
         }
@@ -550,7 +553,7 @@ export default function Home() {
           text-align: center;
         }
         .tools-section-inner {
-          max-width: 1200px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 0 48px;
         }
@@ -605,7 +608,7 @@ export default function Home() {
           padding: 60px 0 70px;
         }
         .zastosowania-inner {
-          max-width: 1200px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 0 48px;
         }
@@ -658,7 +661,7 @@ export default function Home() {
           padding: 60px 0;
         }
         .dlaczego-inner {
-          max-width: 1200px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 0 48px;
         }
@@ -696,7 +699,7 @@ export default function Home() {
           padding: 60px 0;
         }
         .contact-inner {
-          max-width: 1200px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 0 48px;
           display: grid;
@@ -794,7 +797,7 @@ export default function Home() {
           border-top: 1px solid var(--border);
         }
         .footer-inner {
-          max-width: 1200px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 20px 48px;
           text-align: center;
