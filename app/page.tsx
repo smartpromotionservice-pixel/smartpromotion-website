@@ -903,7 +903,12 @@ export default function Home() {
             <div className="logo-icon">SP</div>
             <span>Smart</span>&nbsp;Promotion
           </div>
-          <button className="btn-contact">Kontakt</button>
+          <button className="btn-contact" onClick={() => {
+            const contactSection = document.getElementById('contact');
+            if (contactSection) {
+              contactSection.scrollIntoView({ behavior: 'smooth' });
+            }
+          }}>Kontakt</button>
         </div>
       </nav>
 
@@ -1140,7 +1145,7 @@ export default function Home() {
       </section>
 
       {/* CONTACT */}
-      <section className="contact animate-section">
+      <section id="contact" className="contact animate-section">
         <div className="contact-inner">
         <div>
           <h2>Skontaktuj się z nami</h2>
