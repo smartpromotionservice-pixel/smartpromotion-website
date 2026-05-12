@@ -1,0 +1,1031 @@
+export default function Home() {
+  return (
+    <>
+      <style>{`
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
+
+        :root {
+          --gold: #D4AF37;
+          --gold-light: #E8C84A;
+          --gold-muted: #D4AF37;
+          --dark: #1a1a1a;
+          --text: #333333;
+          --text-light: #666666;
+          --bg: #ffffff;
+          --bg-soft: #f8f7f5;
+          --bg-card: #ffffff;
+          --border: #e8e4df;
+          --radius: 24px;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+          font-family: 'Outfit', sans-serif;
+          color: var(--text);
+          background: var(--bg);
+          line-height: 1.6;
+          overflow-x: hidden;
+        }
+
+        /* ─── NAV ─── */
+        nav {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 18px 60px;
+          background: #fff;
+          border-bottom: 1px solid var(--border);
+          position: sticky;
+          top: 0;
+          z-index: 100;
+        }
+
+        .logo {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          font-family: 'Outfit', sans-serif;
+          font-size: 15px;
+          font-weight: 600;
+          letter-spacing: 0.04em;
+          text-transform: uppercase;
+          color: var(--dark);
+        }
+
+        .logo-icon {
+          width: 32px;
+          height: 32px;
+          background: var(--gold);
+          border-radius: 6px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          color: #fff;
+          font-size: 14px;
+          font-weight: 800;
+        }
+
+        .logo span { color: var(--gold); }
+
+        .btn-contact {
+          background: transparent;
+          border: 1.5px solid var(--dark);
+          padding: 8px 22px;
+          border-radius: 6px;
+          font-family: 'Outfit', sans-serif;
+          font-size: 13px;
+          font-weight: 500;
+          cursor: pointer;
+          transition: all .2s;
+          letter-spacing: 0.02em;
+        }
+        .btn-contact:hover { background: var(--dark); color: #fff; }
+
+        /* ─── HERO ─── */
+        .hero {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          min-height: 480px;
+          align-items: center;
+          padding: 60px 60px 40px 110px;
+          gap: 40px;
+          position: relative;
+          overflow: hidden;
+        }
+
+        .hero::before {
+          content: '';
+          position: absolute;
+          right: -100px;
+          top: -100px;
+          width: 500px;
+          height: 500px;
+          background: radial-gradient(circle, rgba(212,175,55,0.08) 0%, transparent 70%);
+          border-radius: 50%;
+        }
+
+        .hero-label {
+          color: var(--gold);
+          font-size: 13px;
+          font-weight: 600;
+          letter-spacing: 0.08em;
+          text-transform: uppercase;
+          margin-bottom: 14px;
+        }
+
+        .hero h1 {
+          font-family: 'Outfit', sans-serif;
+          font-size: 64px;
+          font-weight: 900;
+          line-height: 1.1;
+          color: var(--dark);
+          margin-bottom: 20px;
+        }
+
+        .hero h1 .accent { color: var(--gold); }
+
+        .hero p {
+          font-size: 15px;
+          color: var(--text-light);
+          max-width: 380px;
+          line-height: 1.7;
+        }
+
+        .hero-image {
+          display: flex;
+          justify-content: flex-end;
+          align-items: center;
+        }
+
+        .hero-image svg {
+          max-width: 280px;
+          filter: drop-shadow(0 20px 40px rgba(0,0,0,0.2));
+          animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+          0%, 100% { transform: translateY(0px); }
+          50% { transform: translateY(-12px); }
+        }
+
+        /* ─── POZNAJ ─── */
+        .section-poznaj {
+          background: var(--bg-soft);
+          margin: 0 60px;
+          border-radius: var(--radius);
+          padding: 50px;
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 50px;
+          align-items: center;
+          margin-bottom: 60px;
+        }
+
+        .section-poznaj h2 {
+          font-family: 'Outfit', sans-serif;
+          font-size: 28px;
+          font-weight: 700;
+          margin-bottom: 12px;
+        }
+
+        .section-poznaj > div:first-child p {
+          font-size: 14px;
+          color: var(--text-light);
+          margin-bottom: 22px;
+        }
+
+        .check-list { list-style: none; }
+        .check-list li {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          font-size: 14px;
+          padding: 6px 0;
+          color: var(--text);
+        }
+        .check-list li::before {
+          content: '✓';
+          width: 20px;
+          height: 20px;
+          background: var(--gold);
+          color: #fff;
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 11px;
+          font-weight: 700;
+          flex-shrink: 0;
+        }
+
+        .video-thumb {
+          position: relative;
+          border-radius: var(--radius);
+          overflow: hidden;
+          background: #e8e2da;
+          aspect-ratio: 4/3;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+
+        .video-thumb svg {
+          width: 100%;
+          height: 100%;
+          position: absolute;
+          inset: 0;
+        }
+
+        /* ─── PLAY BUTTON WITH PULSE ─── */
+        @keyframes pulse-ring {
+          0%   { transform: scale(1);   opacity: 0.6; }
+          70%  { transform: scale(1.6); opacity: 0; }
+          100% { transform: scale(1.6); opacity: 0; }
+        }
+
+        .play-btn {
+          position: absolute;
+          width: 54px;
+          height: 54px;
+          background: rgba(255,255,255,0.92);
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          cursor: pointer;
+          box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+          transition: transform .2s;
+          z-index: 2;
+        }
+        .play-btn:hover { transform: scale(1.08); }
+        .play-btn::before {
+          content: '';
+          position: absolute;
+          width: 54px;
+          height: 54px;
+          border-radius: 50%;
+          background: rgba(212,175,55,0.35);
+          animation: pulse-ring 1.8s ease-out infinite;
+        }
+        .play-btn::after {
+          content: '';
+          width: 0;
+          height: 0;
+          border-style: solid;
+          border-width: 10px 0 10px 18px;
+          border-color: transparent transparent transparent var(--gold);
+          margin-left: 4px;
+          position: relative;
+          z-index: 1;
+        }
+
+        /* ─── BENEFITS STRIP ─── */
+        .benefits-strip {
+          padding: 60px 60px;
+          display: grid;
+          grid-template-columns: 1.5fr 1fr 1fr 1fr;
+          gap: 40px;
+          align-items: start;
+          border-top: 1px solid var(--border);
+          border-bottom: 1px solid var(--border);
+          margin-bottom: 60px;
+        }
+
+        .benefit-headline h2 {
+          font-family: 'Outfit', sans-serif;
+          font-size: 26px;
+          font-weight: 700;
+          line-height: 1.3;
+          margin-bottom: 10px;
+        }
+
+        .benefit-headline p {
+          font-size: 13px;
+          color: var(--text-light);
+          line-height: 1.65;
+        }
+
+        .benefit-item { text-align: center; padding: 0 10px; }
+
+        .benefit-icon {
+          width: 48px;
+          height: 48px;
+          margin: 0 auto 12px;
+          color: var(--gold);
+        }
+
+        .benefit-icon svg { width: 48px; height: 48px; }
+
+        .benefit-item h4 {
+          font-size: 14px;
+          font-weight: 600;
+          margin-bottom: 6px;
+        }
+
+        .benefit-item p {
+          font-size: 12px;
+          color: var(--text-light);
+          line-height: 1.6;
+        }
+
+        /* ─── PRODUCT VERSIONS ─── */
+        .section-label {
+          padding: 0 60px;
+          font-size: 13px;
+          font-weight: 600;
+          letter-spacing: 0.06em;
+          text-transform: uppercase;
+          color: var(--text-light);
+          margin-bottom: 20px;
+        }
+
+        .product-card {
+          margin: 0 60px 20px;
+          border: 1.5px solid var(--border);
+          border-radius: var(--radius);
+          padding: 40px 50px;
+          display: grid;
+          grid-template-columns: 1fr auto;
+          gap: 40px;
+          align-items: center;
+          background: #fff;
+          transition: box-shadow .2s;
+        }
+        .product-card:hover { box-shadow: 0 8px 30px rgba(0,0,0,0.08); }
+
+        .product-card h3 {
+          font-family: 'Outfit', sans-serif;
+          font-size: 26px;
+          font-weight: 700;
+          margin-bottom: 4px;
+        }
+
+        .product-card h3 span { color: var(--gold); }
+
+        .product-card .sub {
+          font-size: 13px;
+          color: var(--text-light);
+          margin-bottom: 20px;
+        }
+
+        .product-card img {
+          max-width: 220px;
+          filter: drop-shadow(0 10px 25px rgba(0,0,0,0.12));
+        }
+
+        /* ─── HOW IT WORKS ─── */
+        .how-it-works {
+          padding: 70px 60px;
+          text-align: center;
+          background: var(--bg-soft);
+        }
+
+        .how-it-works h2 {
+          font-family: 'Outfit', sans-serif;
+          font-size: 32px;
+          font-weight: 700;
+          margin-bottom: 50px;
+        }
+
+        .steps-grid {
+          display: grid;
+          grid-template-columns: repeat(6, 1fr);
+          gap: 20px;
+        }
+
+        .step {
+          background: #fff;
+          border-radius: var(--radius);
+          padding: 24px 16px;
+          border: 1px solid var(--border);
+          transition: transform .2s, box-shadow .2s;
+        }
+        .step:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+
+        .step-num {
+          width: 32px;
+          height: 32px;
+          background: var(--gold);
+          color: #fff;
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 13px;
+          font-weight: 700;
+          margin: 0 auto 14px;
+        }
+
+        .step-icon {
+          font-size: 26px;
+          margin-bottom: 12px;
+        }
+
+        .step h4 {
+          font-size: 12px;
+          font-weight: 600;
+          margin-bottom: 6px;
+          line-height: 1.3;
+        }
+
+        .step p {
+          font-size: 11px;
+          color: var(--text-light);
+          line-height: 1.5;
+        }
+
+        /* ─── SHAPES ─── */
+        .shapes-section {
+          padding: 70px 60px;
+          text-align: center;
+        }
+
+        .shapes-section h2 {
+          font-family: 'Outfit', sans-serif;
+          font-size: 32px;
+          font-weight: 700;
+          margin-bottom: 40px;
+        }
+
+        .shapes-grid {
+          display: flex;
+          justify-content: center;
+          gap: 20px;
+          flex-wrap: wrap;
+        }
+
+        .shape-item {
+          background: var(--bg-soft);
+          border-radius: var(--radius);
+          padding: 20px;
+          width: 110px;
+          height: 110px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 42px;
+          border: 1px solid var(--border);
+          transition: transform .2s;
+        }
+        .shape-item:hover { transform: scale(1.06); }
+
+        /* ─── TOOLS ─── */
+        .tools-section {
+          padding: 60px;
+          background: var(--bg-soft);
+          text-align: center;
+        }
+
+        .tools-section h2 {
+          font-family: 'Outfit', sans-serif;
+          font-size: 28px;
+          font-weight: 700;
+          margin-bottom: 8px;
+        }
+
+        .tools-section h2 span { color: var(--gold); }
+
+        .tools-section .sub {
+          font-size: 14px;
+          color: var(--text-light);
+          margin-bottom: 40px;
+        }
+
+        .tools-grid {
+          display: grid;
+          grid-template-columns: repeat(3, 1fr);
+          gap: 30px;
+          max-width: 700px;
+          margin: 0 auto;
+        }
+
+        .tool-item {
+          text-align: center;
+          padding: 20px;
+        }
+
+        .tool-item .icon { font-size: 30px; margin-bottom: 12px; }
+
+        .tool-item h4 {
+          font-size: 14px;
+          font-weight: 600;
+          margin-bottom: 8px;
+        }
+
+        .tool-item p {
+          font-size: 12px;
+          color: var(--text-light);
+          line-height: 1.6;
+        }
+
+        /* ─── ZASTOSOWANIA ─── */
+        .zastosowania {
+          padding: 60px 60px 70px;
+          background: var(--bg-soft);
+        }
+
+        .zastosowania h3 {
+          font-size: 13px;
+          font-weight: 600;
+          letter-spacing: 0.08em;
+          text-transform: uppercase;
+          color: var(--text-light);
+          margin-bottom: 32px;
+        }
+
+        .use-cases {
+          display: grid;
+          grid-template-columns: repeat(8, 1fr);
+          gap: 14px;
+        }
+
+        .use-case {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          gap: 10px;
+          padding: 28px 12px 24px;
+          background: #fff;
+          border-radius: var(--radius);
+          border: 1px solid var(--border);
+          font-size: 13px;
+          font-weight: 500;
+          text-align: center;
+          line-height: 1.35;
+          transition: border-color .2s, box-shadow .2s, transform .2s;
+          cursor: default;
+        }
+        .use-case:hover {
+          border-color: var(--gold);
+          box-shadow: 0 6px 20px rgba(212,175,55,0.12);
+          transform: translateY(-3px);
+        }
+        .use-case .icon {
+          font-size: 30px;
+          line-height: 1;
+        }
+
+        /* ─── DLACZEGO ─── */
+        .dlaczego {
+          padding: 60px;
+          background: var(--bg-soft);
+        }
+
+        .dlaczego h2 {
+          font-family: 'Outfit', sans-serif;
+          font-size: 26px;
+          font-weight: 700;
+          margin-bottom: 24px;
+        }
+
+        .reason-list { list-style: none; }
+        .reason-list li {
+          display: flex;
+          align-items: flex-start;
+          gap: 12px;
+          font-size: 15px;
+          padding: 8px 0;
+          color: var(--text);
+          line-height: 1.5;
+        }
+
+        .reason-list li::before {
+          content: '→';
+          color: var(--gold);
+          font-weight: 700;
+          flex-shrink: 0;
+          margin-top: 1px;
+        }
+
+        /* ─── CONTACT ─── */
+        .contact {
+          padding: 60px;
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 60px;
+          align-items: start;
+        }
+
+        .contact h2 {
+          font-family: 'Outfit', sans-serif;
+          font-size: 26px;
+          font-weight: 700;
+          margin-bottom: 24px;
+        }
+
+        .contact-info { list-style: none; }
+        .contact-info li {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          font-size: 14px;
+          padding: 8px 0;
+          color: var(--text);
+        }
+        .contact-info li .ci { font-size: 16px; }
+
+        .contact-form {
+          display: flex;
+          flex-direction: column;
+          gap: 12px;
+        }
+
+        .form-row {
+          display: grid;
+          grid-template-columns: 1fr 1fr 1fr;
+          gap: 12px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+          padding: 12px 16px;
+          border: 1.5px solid var(--border);
+          border-radius: 8px;
+          font-family: 'Outfit', sans-serif;
+          font-size: 13px;
+          color: var(--text);
+          outline: none;
+          transition: border-color .2s;
+          background: var(--bg-soft);
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+          border-color: var(--gold);
+          background: #fff;
+        }
+
+        .contact-form input::placeholder,
+        .contact-form textarea::placeholder {
+          color: #aaa;
+        }
+
+        .contact-form textarea {
+          resize: vertical;
+          min-height: 100px;
+        }
+
+        .btn-send {
+          background: var(--gold);
+          color: #fff;
+          border: none;
+          padding: 14px 30px;
+          border-radius: 8px;
+          font-family: 'Outfit', sans-serif;
+          font-size: 14px;
+          font-weight: 600;
+          cursor: pointer;
+          align-self: flex-end;
+          transition: background .2s, transform .15s;
+          letter-spacing: 0.02em;
+        }
+        .btn-send:hover { background: #b8940f; transform: translateY(-1px); }
+
+        /* ─── FOOTER ─── */
+        footer {
+          text-align: center;
+          padding: 20px 60px;
+          border-top: 1px solid var(--border);
+          font-size: 12px;
+          color: var(--text-light);
+        }
+
+        /* ─── FADE IN ─── */
+        @keyframes fadeUp {
+          from { opacity: 0; transform: translateY(22px); }
+          to   { opacity: 1; transform: translateY(0); }
+        }
+
+        .hero-content { animation: fadeUp .7s ease both; }
+        .hero-image-anim { animation: fadeUp .7s ease .15s both; }
+
+        /* ─── RESPONSIVE ─── */
+        @media (max-width: 900px) {
+          nav, .hero, .benefits-strip, .product-card, .contact { padding: 20px; }
+          .hero, .section-poznaj, .contact { grid-template-columns: 1fr; }
+          .benefits-strip { grid-template-columns: 1fr 1fr; }
+          .steps-grid { grid-template-columns: repeat(3, 1fr); }
+          .tools-grid { grid-template-columns: 1fr 1fr; }
+          .form-row { grid-template-columns: 1fr; }
+          .product-card, .section-label, .section-poznaj, .how-it-works,
+          .shapes-section, .tools-section, .dlaczego, .contact { margin: 0; padding: 30px 20px; }
+          .hero h1 { font-size: 36px; }
+
+          /* Mobile use-cases: 2-column grid */
+          .zastosowania { padding: 40px 20px; }
+          .use-cases {
+            display: grid !important;
+            grid-template-columns: repeat(2, 1fr) !important;
+            flex-wrap: unset;
+            overflow-x: unset;
+            scroll-snap-type: unset;
+            padding: 0;
+            gap: 12px;
+          }
+          .use-case {
+            flex: unset;
+            scroll-snap-align: unset;
+            padding: 24px 16px 20px;
+            font-size: 14px;
+          }
+          .use-case .icon { font-size: 32px; }
+        }
+      `}</style>
+
+      {/* NAV */}
+      <nav>
+        <div className="logo">
+          <div className="logo-icon">SP</div>
+          <span>Smart</span>&nbsp;Promotion
+        </div>
+        <button className="btn-contact">Kontakt</button>
+      </nav>
+
+      {/* HERO */}
+      <section className="hero">
+        <div className="hero-content">
+          <div className="hero-label">iBrelok</div>
+          <h1>Zwykły gadżet.<br /><span className="accent">Niezwykłe możliwości.</span></h1>
+          <p>iBrelok to inteligentny brelok NFC, który jednym zbliżeniem prowadzi klienta do Twojej oferty, strony, social mediów, wideo, kontaktu lub kampanii.</p>
+        </div>
+        <div className="hero-image hero-image-anim">
+          <svg viewBox="0 0 280 320" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="kg" cx="50%" cy="40%">
+                <stop offset="0%" stopColor="#ffffff" />
+                <stop offset="100%" stopColor="#e0d8cf" />
+              </radialGradient>
+              <radialGradient id="rg" cx="50%" cy="40%">
+                <stop offset="0%" stopColor="#f5f0e8" />
+                <stop offset="100%" stopColor="#c8b08a" />
+              </radialGradient>
+            </defs>
+            <ellipse cx="140" cy="38" rx="28" ry="28" fill="none" stroke="#b8a070" strokeWidth="8" />
+            <ellipse cx="140" cy="38" rx="20" ry="20" fill="none" stroke="#d4bc90" strokeWidth="5" />
+            <line x1="140" y1="66" x2="140" y2="100" stroke="#c0a870" strokeWidth="6" strokeLinecap="round" />
+            <circle cx="140" cy="200" r="110" fill="url(#kg)" stroke="#d0c8be" strokeWidth="2" />
+            <circle cx="140" cy="200" r="95" fill="none" stroke="#e8e0d8" strokeWidth="1.5" />
+            <circle cx="140" cy="200" r="70" fill="none" stroke="url(#rg)" strokeWidth="12" />
+            <text x="140" y="195" textAnchor="middle" fontFamily="Outfit, sans-serif" fontSize="22" fontWeight="700" fill="#8a6820">i</text>
+            <text x="155" y="195" textAnchor="middle" fontFamily="Outfit, sans-serif" fontSize="22" fontWeight="700" fill="#333">Brelok</text>
+            <text x="140" y="218" textAnchor="middle" fontFamily="Outfit, sans-serif" fontSize="10" fill="#aaa" letterSpacing="2">NFC</text>
+          </svg>
+        </div>
+      </section>
+
+      {/* POZNAJ */}
+      <section style={{ padding: '0 60px 60px' }}>
+        <div className="section-poznaj">
+          <div>
+            <h2>Poznaj iBrelok</h2>
+            <p>Nowoczesny brelok NFC, który łączy branding z technologią i marketingiem cyfrowym.</p>
+            <ul className="check-list">
+              <li>Technologia NFC – działa natychmiast</li>
+              <li>Dowolny kształt i personalizacja</li>
+              <li>Wytrzymały i elegancki design</li>
+              <li>Idealny do kampanii marketingowych</li>
+              <li>Mierzalne efekty i nowe leady</li>
+            </ul>
+          </div>
+          <div className="video-thumb">
+            <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="300" fill="#f0ebe3" />
+              <circle cx="200" cy="150" r="120" fill="#e8e0d5" opacity="0.6" />
+              <circle cx="200" cy="150" r="80" fill="#ddd5c8" opacity="0.5" />
+              <text x="200" y="145" textAnchor="middle" fontFamily="Outfit, sans-serif" fontSize="28" fontWeight="700" fill="#c0a878">iBrelok</text>
+              <text x="200" y="168" textAnchor="middle" fontFamily="Outfit, sans-serif" fontSize="11" fill="#aaa" letterSpacing="2">NFC</text>
+            </svg>
+            <div className="play-btn"></div>
+          </div>
+        </div>
+      </section>
+
+      {/* BENEFITS STRIP */}
+      <section className="benefits-strip">
+        <div className="benefit-headline">
+          <h2>iBrelok zmienia sposób, w jaki marki nawiązują relacje z klientami.</h2>
+          <p>To nie tylko gadżet. To narzędzie sprzedażowe, marketingowe i brandingowe, które generuje ruch, leady i realne wyniki.</p>
+        </div>
+        <div className="benefit-item">
+          <div className="benefit-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="22" stroke="#D4AF37" strokeWidth="2" />
+              <path d="M16 24c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8-8 8" stroke="#D4AF37" strokeWidth="2" strokeLinecap="round" />
+              <path d="M24 20v8M20 24h8" stroke="#D4AF37" strokeWidth="2" strokeLinecap="round" />
+              <circle cx="32" cy="16" r="4" fill="#D4AF37" opacity=".3" />
+              <path d="M30 14l4 4" stroke="#D4AF37" strokeWidth="1.5" strokeLinecap="round" />
+            </svg>
+          </div>
+          <h4>Generuje ruch i leady</h4>
+          <p>Klient przyciąga iBrelokowi ruch tam, gdzie chcesz.</p>
+        </div>
+        <div className="benefit-item">
+          <div className="benefit-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8" y="28" width="8" height="14" rx="2" fill="#D4AF37" opacity=".4" />
+              <rect x="20" y="20" width="8" height="22" rx="2" fill="#D4AF37" opacity=".6" />
+              <rect x="32" y="12" width="8" height="30" rx="2" fill="#D4AF37" />
+              <path d="M8 26l12-8 8 6 12-14" stroke="#D4AF37" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          </div>
+          <h4>Buduje wizerunek marki</h4>
+          <p>Innowacyjny prezent – nowoczesny wizerunek Twojej firmy.</p>
+        </div>
+        <div className="benefit-item">
+          <div className="benefit-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="16" stroke="#D4AF37" strokeWidth="2" />
+              <path d="M24 14v10l6 4" stroke="#D4AF37" strokeWidth="2" strokeLinecap="round" />
+              <path d="M36 12l4-4M38 18h4M34 8l-2 4" stroke="#D4AF37" strokeWidth="1.5" strokeLinecap="round" />
+              <circle cx="36" cy="12" r="3" fill="#D4AF37" opacity=".3" />
+            </svg>
+          </div>
+          <h4>Mierzalne efekty</h4>
+          <p>Wiesz, ilu klientów zainteresowało się Twoją ofertą i przyniosło wyniki.</p>
+        </div>
+      </section>
+
+      {/* PRODUCT VERSIONS */}
+      <div className="section-label">Wersje produktu</div>
+
+      <div className="product-card">
+        <div>
+          <h3>iBrelok <span>BASIC</span></h3>
+          <div className="sub">1 chip NFC</div>
+          <ul className="check-list">
+            <li>1 aktywny link (ustawiony przez firmę)</li>
+            <li>Logo firmy z obu stron</li>
+            <li>Dowolny kształt i wielkość</li>
+            <li>Zabezpieczenie żywicą</li>
+            <li>Łańcuszek i ring metalowy</li>
+          </ul>
+        </div>
+        <svg viewBox="0 0 200 240" xmlns="http://www.w3.org/2000/svg" style={{ maxWidth: '200px', filter: 'drop-shadow(0 10px 25px rgba(0,0,0,0.12))' }}>
+          <defs>
+            <radialGradient id="bg1" cx="50%" cy="40%">
+              <stop offset="0%" stopColor="#fff" />
+              <stop offset="100%" stopColor="#e8e0d5" />
+            </radialGradient>
+          </defs>
+          <ellipse cx="100" cy="28" rx="20" ry="20" fill="none" stroke="#b8a070" strokeWidth="6" />
+          <line x1="100" y1="48" x2="100" y2="74" stroke="#c0a870" strokeWidth="5" strokeLinecap="round" />
+          <circle cx="100" cy="154" r="80" fill="url(#bg1)" stroke="#d8d0c8" strokeWidth="2" />
+          <circle cx="100" cy="154" r="58" fill="none" stroke="#d4bc90" strokeWidth="8" />
+          <text x="100" y="150" textAnchor="middle" fontFamily="Outfit, sans-serif" fontSize="16" fontWeight="700" fill="#8a6820">i</text>
+          <text x="112" y="150" textAnchor="middle" fontFamily="Outfit, sans-serif" fontSize="16" fontWeight="700" fill="#333">Brelok</text>
+          <text x="100" y="168" textAnchor="middle" fontFamily="Outfit, sans-serif" fontSize="8" fill="#aaa" letterSpacing="2">NFC</text>
+        </svg>
+      </div>
+
+      <div className="product-card" style={{ marginTop: 0 }}>
+        <div>
+          <h3>iBrelok <span>DUAL</span></h3>
+          <div className="sub">2 chipy NFC</div>
+          <ul className="check-list">
+            <li>2 aktywne linki (firma + klient)</li>
+            <li>Link firmowy + link prywatny</li>
+            <li>Możliwość zmiany linku przez klienta</li>
+            <li>Logo firmy z jednej strony</li>
+            <li>Idealny do networkingu i social media</li>
+          </ul>
+        </div>
+        <svg viewBox="0 0 280 240" xmlns="http://www.w3.org/2000/svg" style={{ maxWidth: '260px', filter: 'drop-shadow(0 10px 25px rgba(0,0,0,0.12))' }}>
+          <defs>
+            <radialGradient id="bg2" cx="50%" cy="40%">
+              <stop offset="0%" stopColor="#fff" />
+              <stop offset="100%" stopColor="#e8e0d5" />
+            </radialGradient>
+            <radialGradient id="bg3" cx="50%" cy="40%">
+              <stop offset="0%" stopColor="#2a2a2a" />
+              <stop offset="100%" stopColor="#111" />
+            </radialGradient>
+          </defs>
+          <ellipse cx="90" cy="148" rx="70" ry="88" fill="url(#bg2)" stroke="#d8d0c8" strokeWidth="2" />
+          <ellipse cx="90" cy="148" rx="52" ry="68" fill="none" stroke="#d4bc90" strokeWidth="7" />
+          <text x="90" y="144" textAnchor="middle" fontFamily="Outfit, sans-serif" fontSize="14" fontWeight="700" fill="#8a6820">i</text>
+          <text x="101" y="144" textAnchor="middle" fontFamily="Outfit, sans-serif" fontSize="14" fontWeight="700" fill="#333">Brelok</text>
+          <text x="90" y="160" textAnchor="middle" fontFamily="Outfit, sans-serif" fontSize="7" fill="#aaa" letterSpacing="2">NFC</text>
+          <ellipse cx="90" cy="26" rx="16" ry="16" fill="none" stroke="#b8a070" strokeWidth="5" />
+          <line x1="90" y1="42" x2="90" y2="58" stroke="#c0a870" strokeWidth="4" strokeLinecap="round" />
+          <circle cx="200" cy="148" r="65" fill="url(#bg3)" stroke="#555" strokeWidth="2" />
+          <circle cx="200" cy="148" r="46" fill="none" stroke="#D4AF37" strokeWidth="7" />
+          <text x="200" y="143" textAnchor="middle" fontFamily="Outfit, sans-serif" fontSize="9" fill="#D4AF37" letterSpacing="1.5">NFC</text>
+          <circle cx="200" cy="160" r="8" fill="#D4AF37" opacity=".7" />
+        </svg>
+      </div>
+
+      {/* HOW IT WORKS */}
+      <section className="how-it-works">
+        <h2>Jak to działa?</h2>
+        <div className="steps-grid">
+          <div className="step">
+            <div className="step-num">1</div>
+            <div className="step-icon">📱</div>
+            <h4>Zbliż iBrelok do telefonu</h4>
+            <p>Wystarczy jedno zbliżenie breloka NFC do smartfona.</p>
+          </div>
+          <div className="step">
+            <div className="step-num">2</div>
+            <div className="step-icon">🔗</div>
+            <h4>Telefon otwiera treść</h4>
+            <p>Telefon automatycznie otwiera zaprogramowany link.</p>
+          </div>
+          <div className="step">
+            <div className="step-num">3</div>
+            <div className="step-icon">🎯</div>
+            <h4>Klient trafia tam, gdzie chcesz</h4>
+            <p>Oferta, strona, social media, formularz, wideo i wiele więcej.</p>
+          </div>
+          <div className="step">
+            <div className="step-num">4</div>
+            <div className="step-icon">👤</div>
+            <h4>Klient podejmuje działanie</h4>
+            <p>Śledź zainteresowanie i konwertuj ruch na leady.</p>
+          </div>
+          <div className="step">
+            <div className="step-num">5</div>
+            <div className="step-icon">📊</div>
+            <h4>Mierzysz efekty</h4>
+            <p>Analizuj statystyki i optymalizuj działania marketingowe.</p>
+          </div>
+          <div className="step">
+            <div className="step-num">6</div>
+            <div className="step-icon">🤝</div>
+            <h4>Budujesz relacje i jakość</h4>
+            <p>Bądź zawsze blisko klienta i zwiększaj sprzedaż.</p>
+          </div>
+        </div>
+      </section>
+
+      {/* SHAPES */}
+      <section className="shapes-section">
+        <h2>Dowolne kształty i wielkości</h2>
+        <div className="shapes-grid">
+          <div className="shape-item">⭕</div>
+          <div className="shape-item">🔶</div>
+          <div className="shape-item">▭</div>
+          <div className="shape-item">❤️</div>
+          <div className="shape-item">🏠</div>
+          <div className="shape-item">🔷</div>
+        </div>
+      </section>
+
+      {/* TOOLS */}
+      <section className="tools-section">
+        <h2><span>iBrelok</span> to narzędzie, które pracuje dla Ciebie.</h2>
+        <div className="tools-grid">
+          <div className="tool-item">
+            <div className="icon">💼</div>
+            <h4>Narzędzie sprzedażowe</h4>
+            <p>Prowadzi klienta bezpośrednio do oferty, promocji, kontaktu, formularza czy katalogu.</p>
+          </div>
+          <div className="tool-item">
+            <div className="icon">📣</div>
+            <h4>Narzędzie marketingowe</h4>
+            <p>Zwiększa zainteresowanie ofertą, generuje ruch, nowe leady i zasięgi.</p>
+          </div>
+          <div className="tool-item">
+            <div className="icon">🏷️</div>
+            <h4>Narzędzie brandingowe</h4>
+            <p>Klient ma Twoje logo przy sobie – staje się nośnikiem Twojej marki.</p>
+          </div>
+        </div>
+      </section>
+
+      {/* ZASTOSOWANIA */}
+      <section className="zastosowania">
+        <h3>Zastosowania</h3>
+        <div className="use-cases">
+          <div className="use-case"><span className="icon">🎪</span>Eventy<br />i targi</div>
+          <div className="use-case"><span className="icon">🎓</span>Konferencje<br />i szkolenia</div>
+          <div className="use-case"><span className="icon">🎁</span>Programy<br />lojalnościowe</div>
+          <div className="use-case"><span className="icon">🍽️</span>Restauracje<br />i hotele</div>
+          <div className="use-case"><span className="icon">🛍️</span>Sprzedaż<br />i usługi</div>
+          <div className="use-case"><span className="icon">⚽</span>Kluby<br />sportowe</div>
+          <div className="use-case"><span className="icon">🛒</span>E-commerce<br />i retail</div>
+          <div className="use-case"><span className="icon">✦</span>I wiele<br />więcej</div>
+        </div>
+      </section>
+
+      {/* DLACZEGO */}
+      <section className="dlaczego">
+        <h2>Dlaczego warto?</h2>
+        <ul className="reason-list">
+          <li>By Twój klient reklamował Twoją markę nocą i w dzień.</li>
+          <li>By kampania promująca Twoją markę była mierzalna.</li>
+          <li>By nie wydawałeś budżetu na gadżety, które nie przynoszą efektów.</li>
+          <li>Bo każdy rozdany iBrelok może stać się nowym leadem i klientem.</li>
+          <li>Bo to inwestycja marketingowa – to narzędzie, które zwiększa rozpoznawalność marki i sprzedaż.</li>
+        </ul>
+      </section>
+
+      {/* CONTACT */}
+      <section className="contact">
+        <div>
+          <h2>Skontaktuj się z nami</h2>
+          <ul className="contact-info">
+            <li><span className="ci">✉️</span> biuro@smartpromotion.pl</li>
+            <li><span className="ci">📞</span> +48 123 456 789</li>
+            <li><span className="ci">📍</span> Warszawa</li>
+          </ul>
+        </div>
+        <div className="contact-form">
+          <div className="form-row">
+            <input type="text" placeholder="Imię i nazwisko" />
+            <input type="email" placeholder="Email" />
+            <input type="text" placeholder="Firma" />
+          </div>
+          <textarea placeholder="Wiadomość"></textarea>
+          <button className="btn-send">{'Wyślij zapytanie →'}</button>
+        </div>
+      </section>
+
+      {/* FOOTER */}
+      <footer>
+        © 2026 Smart Promotion. Wszelkie prawa zastrzeżone.
+      </footer>
+    </>
+  );
+}
