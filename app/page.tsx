@@ -202,6 +202,9 @@ export default function Home() {
 
         /* ─── POZNAJ ─── */
         .poznaj-wrapper {
+          max-width: 1400px;
+          margin: 0 auto;
+          padding: 0 48px;
           display: grid;
           grid-template-columns: 1fr 1fr;
           gap: 0;
