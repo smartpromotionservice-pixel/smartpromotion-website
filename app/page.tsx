@@ -17,9 +17,9 @@ export default function Home() {
           --bg-soft: #FFFFFF;
           --bg-card: #FBFBFD;
           --border: #e8e4df;
-          --r-lg: 27px;
-          --r-md: 18px;
-          --r-sm: 9px;
+          --r-lg: 24px;
+          --r-md: 16px;
+          --r-sm: 8px;
         }
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -34,7 +34,7 @@ export default function Home() {
 
         /* ─── GLOBAL CONTAINER ─── */
         .container {
-          max-width: 1600px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 0 54px;
         }
@@ -76,13 +76,12 @@ export default function Home() {
         /* ─── NAV ─── */
         nav {
           background: #fff;
-          border-bottom: 1px solid var(--border);
           position: sticky;
           top: 0;
           z-index: 100;
         }
         .nav-inner {
-          max-width: 1600px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 20px 54px;
           display: flex;
@@ -133,7 +132,7 @@ export default function Home() {
 
         /* ─── HERO ─── */
         .hero {
-          max-width: 1600px;
+          max-width: 1400px;
           margin: 0 auto;
           display: grid;
           grid-template-columns: 1fr 1fr;
@@ -167,9 +166,10 @@ export default function Home() {
 
         .hero h1 {
           font-family: 'Outfit', sans-serif;
-          font-size: 72px;
+          font-size: 56px;
           font-weight: 900;
-          line-height: 1.1;
+          line-height: 1.15;
+          letter-spacing: -0.02em;
           color: var(--dark);
           margin-bottom: 22px;
         }
@@ -202,20 +202,25 @@ export default function Home() {
 
         /* ─── POZNAJ ─── */
         .poznaj-wrapper {
-          max-width: 1600px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 0 54px 68px;
         }
 
         .section-poznaj {
-          background: var(--bg-soft);
+          background: #fff;
           border: 1.5px solid var(--border);
           border-radius: var(--r-lg);
-          padding: 56px;
+          padding: 56px 56px;
           display: grid;
           grid-template-columns: 1fr 1fr;
           gap: 56px;
           align-items: center;
+          width: 100%;
+        }
+        
+        .section-poznaj > div {
+          width: 100%;
         }
 
         .section-poznaj h2 {
@@ -334,7 +339,7 @@ export default function Home() {
           margin-bottom: 68px;
         }
         .benefits-strip-inner {
-          max-width: 1600px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 100px 54px;
           display: grid;
@@ -387,19 +392,19 @@ export default function Home() {
 
         /* ─── PRODUCT VERSIONS ─── */
         .section-label {
-          max-width: 1600px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 0 54px;
-          font-size: 15px;
-          font-weight: 600;
+          font-size: 18px;
+          font-weight: 700;
           letter-spacing: 0.06em;
           text-transform: uppercase;
-          color: var(--text-light);
-          margin-bottom: 22px;
+          color: var(--text);
+          margin-bottom: 24px;
         }
 
         .product-cards-wrapper {
-          max-width: 1600px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 0 54px;
           display: flex;
@@ -437,12 +442,12 @@ export default function Home() {
 
         /* ─── HOW IT WORKS ─── */
         .how-it-works {
-          background: var(--bg-soft);
+          background: var(--bg);
           padding: 78px 0;
           text-align: center;
         }
         .how-it-works-inner {
-          max-width: 1600px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 0 54px;
         }
@@ -463,51 +468,59 @@ export default function Home() {
         .step {
           background: #fff;
           border-radius: var(--r-lg);
-          padding: 27px 18px;
+          padding: 32px 20px;
           border: 1px solid var(--border);
           transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+          min-height: 240px;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
         }
-        .step:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+        .step:hover { transform: translateY(-6px); box-shadow: 0 12px 32px rgba(0,0,0,0.12); }
 
         .step-num {
-          width: 36px;
-          height: 36px;
+          width: 40px;
+          height: 40px;
           background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 50%, var(--gold-dark) 100%);
           color: #fff;
           border-radius: 50%;
           display: flex;
           align-items: center;
           justify-content: center;
-          font-size: 14px;
+          font-size: 16px;
           font-weight: 700;
-          margin: 0 auto 16px;
+          margin: 0 auto 18px;
         }
 
         .step-icon {
-          font-size: 29px;
-          margin-bottom: 14px;
+          font-size: 32px;
+          margin-bottom: 16px;
         }
 
         .step h4 {
-          font-size: 14px;
+          font-size: 15px;
           font-weight: 600;
-          margin-bottom: 7px;
+          margin-bottom: 8px;
           line-height: 1.3;
+          text-align: center;
         }
 
         .step p {
-          font-size: 13px;
+          font-size: 14px;
           color: var(--text-light);
           line-height: 1.5;
+          text-align: center;
         }
 
         /* ─── SHAPES ─── */
         .shapes-section {
+          background: var(--bg-soft);
           padding: 78px 0;
           text-align: center;
         }
         .shapes-section-inner {
-          max-width: 1600px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 0 54px;
         }
@@ -528,27 +541,28 @@ export default function Home() {
         .shape-item {
           background: #fff;
           border-radius: var(--r-lg);
-          padding: 27px 18px;
+          padding: 32px 20px;
           display: flex;
           align-items: center;
           justify-content: center;
-          font-size: 47px;
+          font-size: 48px;
           border: 1px solid var(--border);
           transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+          min-height: 140px;
         }
         .shape-item:hover { 
-          transform: translateY(-4px); 
-          box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+          transform: translateY(-6px); 
+          box-shadow: 0 12px 32px rgba(0,0,0,0.12);
         }
 
         /* ─── TOOLS ─── */
         .tools-section {
-          background: var(--bg-soft);
+          background: var(--bg);
           padding: 68px 0;
           text-align: center;
         }
         .tools-section-inner {
-          max-width: 1600px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 0 54px;
         }
@@ -603,7 +617,7 @@ export default function Home() {
           padding: 68px 0 78px;
         }
         .zastosowania-inner {
-          max-width: 1600px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 0 54px;
         }
@@ -656,7 +670,7 @@ export default function Home() {
           padding: 68px 0;
         }
         .dlaczego-inner {
-          max-width: 1600px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 0 54px;
         }
@@ -694,7 +708,7 @@ export default function Home() {
           padding: 68px 0;
         }
         .contact-inner {
-          max-width: 1600px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 0 54px;
           display: grid;
@@ -741,14 +755,14 @@ export default function Home() {
 
         .contact-form input,
         .contact-form textarea {
-          padding: 14px 18px;
+          padding: 16px 20px;
           border: 1.5px solid var(--border);
-          border-radius: var(--r-sm);
+          border-radius: var(--r-md);
           font-family: 'Outfit', sans-serif;
-          font-size: 15px;
+          font-size: 16px;
           color: var(--text);
           outline: none;
-          transition: border-color 0.3s ease-in-out, background 0.3s ease-in-out;
+          transition: border-color 0.3s ease-in-out, background 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
           background: var(--bg-soft);
         }
 
@@ -756,43 +770,44 @@ export default function Home() {
         .contact-form textarea:focus {
           border-color: var(--gold);
           background: #fff;
+          box-shadow: 0 0 0 3px rgba(212,175,55,0.1);
         }
 
         .contact-form input::placeholder,
         .contact-form textarea::placeholder {
-          color: #aaa;
+          color: #999;
         }
 
         .contact-form textarea {
           resize: vertical;
-          min-height: 112px;
+          min-height: 130px;
         }
 
         .btn-send {
           background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 50%, var(--gold-dark) 100%);
           color: #fff;
           border: none;
-          padding: 16px 34px;
-          border-radius: var(--r-sm);
+          padding: 18px 0;
+          width: 100%;
+          border-radius: var(--r-md);
           font-family: 'Outfit', sans-serif;
-          font-size: 16px;
-          font-weight: 600;
+          font-size: 17px;
+          font-weight: 700;
           cursor: pointer;
-          align-self: flex-end;
           transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
           letter-spacing: 0.02em;
         }
         .btn-send:hover { 
-          transform: translateY(-2px);
-          box-shadow: 0 6px 20px rgba(212,175,55,0.35);
+          transform: translateY(-3px);
+          box-shadow: 0 12px 28px rgba(212,175,55,0.4);
         }
 
         /* ─── FOOTER ─── */
         footer {
-          border-top: 1px solid var(--border);
+          background: var(--bg);
         }
         .footer-inner {
-          max-width: 1600px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 22px 54px;
           text-align: center;
