@@ -209,8 +209,10 @@ export default function Home() {
         }
 
         .section-poznaj {
-          background: var(--bg-soft);
-          padding: 60px 48px;
+          background: #fff;
+          border: 1.5px solid var(--border);
+          border-radius: var(--r-lg);
+          padding: 60px;
           display: grid;
           grid-template-columns: 1fr 1fr;
           gap: 60px;
@@ -530,17 +532,19 @@ export default function Home() {
         .shapes-grid {
           display: grid;
           grid-template-columns: repeat(6, 1fr);
-          gap: 20px;
+          gap: 30px;
+          width: 100%;
+          max-width: 900px;
         }
 
         .shape-item {
           background: #fff;
           border-radius: var(--r-lg);
-          padding: 24px 16px;
+          padding: 40px 24px;
           display: flex;
           align-items: center;
           justify-content: center;
-          font-size: 42px;
+          font-size: 56px;
           border: 1px solid var(--border);
           transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
         }
