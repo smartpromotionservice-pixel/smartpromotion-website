@@ -212,7 +212,7 @@ export default function Home() {
           background: #fff;
           border: 1.5px solid var(--border);
           border-radius: var(--r-lg);
-          padding: 60px;
+          padding: 60px 48px;
           display: grid;
           grid-template-columns: 1fr 1fr;
           gap: 60px;
