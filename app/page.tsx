@@ -11,9 +11,9 @@ export default function Home() {
           --dark: #1a1a1a;
           --text: #333333;
           --text-light: #666666;
-          --bg: #ffffff;
-          --bg-soft: #ffffff;
-          --bg-card: #ffffff;
+          --bg: #FBFBFD;
+          --bg-soft: #FBFBFD;
+          --bg-card: #FBFBFD;
           --border: #e8e4df;
           --r-lg: 24px;
           --r-md: 16px;
@@ -1033,7 +1033,7 @@ export default function Home() {
             <div className="step-num">1</div>
             <div className="step-icon">📱</div>
             <h4>Zbliż iBrelok do telefonu</h4>
-            <p>Wystarczy jedno zbliżenie breloka NFC do smartfona.</p>
+            <p>Wystarczy jedno zbli��enie breloka NFC do smartfona.</p>
           </div>
           <div className="step">
             <div className="step-num">2</div>
