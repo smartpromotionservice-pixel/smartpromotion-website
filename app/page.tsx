@@ -7,6 +7,7 @@ export default function Home() {
         :root {
           --gold: #D4AF37;
           --gold-light: #E8C84A;
+          --gold-dark: #B8960F;
           --dark: #1a1a1a;
           --text: #333333;
           --text-light: #666666;
@@ -14,10 +15,9 @@ export default function Home() {
           --bg-soft: #ffffff;
           --bg-card: #ffffff;
           --border: #e8e4df;
-          /* Rounding tiers */
-          --r-lg: 24px;   /* large containers */
-          --r-md: 16px;   /* medium elements  */
-          --r-sm: 8px;    /* inputs & buttons */
+          --r-lg: 24px;
+          --r-md: 16px;
+          --r-sm: 8px;
         }
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -30,7 +30,7 @@ export default function Home() {
           overflow-x: hidden;
         }
 
-        /* ─── CONTAINER ─── */
+        /* ─── GLOBAL CONTAINER ─── */
         .container {
           max-width: 1200px;
           margin: 0 auto;
@@ -38,8 +38,38 @@ export default function Home() {
         }
 
         @media (max-width: 900px) {
-          .container { padding: 0 20px; }
+          .container { padding: 0 24px; }
         }
+
+        /* ─── SCROLL ANIMATIONS ─── */
+        @keyframes fadeInUp {
+          from {
+            opacity: 0;
+            transform: translateY(30px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+
+        .animate-section {
+          opacity: 0;
+          animation: fadeInUp 0.6s ease-out forwards;
+        }
+
+        .animate-section:nth-child(1) { animation-delay: 0s; }
+        .animate-section:nth-child(2) { animation-delay: 0.1s; }
+        .animate-section:nth-child(3) { animation-delay: 0.2s; }
+        .animate-section:nth-child(4) { animation-delay: 0.3s; }
+        .animate-section:nth-child(5) { animation-delay: 0.4s; }
+        .animate-section:nth-child(6) { animation-delay: 0.5s; }
+        .animate-section:nth-child(7) { animation-delay: 0.6s; }
+        .animate-section:nth-child(8) { animation-delay: 0.7s; }
+        .animate-section:nth-child(9) { animation-delay: 0.8s; }
+        .animate-section:nth-child(10) { animation-delay: 0.9s; }
+        .animate-section:nth-child(11) { animation-delay: 1.0s; }
+        .animate-section:nth-child(12) { animation-delay: 1.1s; }
 
         /* ─── NAV ─── */
         nav {
@@ -73,7 +103,7 @@ export default function Home() {
         .logo-icon {
           width: 32px;
           height: 32px;
-          background: var(--gold);
+          background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 50%, var(--gold-dark) 100%);
           border-radius: 6px;
           display: flex;
           align-items: center;
@@ -94,7 +124,7 @@ export default function Home() {
           font-size: 13px;
           font-weight: 500;
           cursor: pointer;
-          transition: all .2s;
+          transition: all 0.3s ease-in-out;
           letter-spacing: 0.02em;
         }
         .btn-contact:hover { background: var(--dark); color: #fff; }
@@ -212,7 +242,7 @@ export default function Home() {
           content: '✓';
           width: 20px;
           height: 20px;
-          background: var(--gold);
+          background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 50%, var(--gold-dark) 100%);
           color: #fff;
           border-radius: 50%;
           display: flex;
@@ -239,38 +269,51 @@ export default function Home() {
           height: 100%;
           position: absolute;
           inset: 0;
+          border-radius: var(--r-lg);
         }
 
-        /* ─── PLAY BUTTON WITH PULSE ─── */
-        @keyframes pulse-ring {
+        /* ─── PLAY BUTTON WITH PULSE GLOW ─── */
+        @keyframes pulseGlow {
+          0% {
+            box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.5), 0 4px 20px rgba(0,0,0,0.15);
+          }
+          50% {
+            box-shadow: 0 0 20px 10px rgba(212, 175, 55, 0.3), 0 4px 20px rgba(0,0,0,0.15);
+          }
+          100% {
+            box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.5), 0 4px 20px rgba(0,0,0,0.15);
+          }
+        }
+
+        @keyframes pulseRing {
           0%   { transform: scale(1);   opacity: 0.6; }
-          70%  { transform: scale(1.6); opacity: 0; }
-          100% { transform: scale(1.6); opacity: 0; }
+          70%  { transform: scale(1.8); opacity: 0; }
+          100% { transform: scale(1.8); opacity: 0; }
         }
 
         .play-btn {
           position: absolute;
           width: 54px;
           height: 54px;
-          background: rgba(255,255,255,0.92);
+          background: rgba(255,255,255,0.95);
           border-radius: 50%;
           display: flex;
           align-items: center;
           justify-content: center;
           cursor: pointer;
-          box-shadow: 0 4px 20px rgba(0,0,0,0.15);
-          transition: transform .2s;
+          transition: transform 0.3s ease-in-out;
           z-index: 2;
+          animation: pulseGlow 2s ease-in-out infinite;
         }
-        .play-btn:hover { transform: scale(1.08); }
+        .play-btn:hover { transform: scale(1.1); }
         .play-btn::before {
           content: '';
           position: absolute;
           width: 54px;
           height: 54px;
           border-radius: 50%;
-          background: rgba(212,175,55,0.35);
-          animation: pulse-ring 1.8s ease-out infinite;
+          background: rgba(212,175,55,0.4);
+          animation: pulseRing 2s ease-out infinite;
         }
         .play-btn::after {
           content: '';
@@ -314,7 +357,12 @@ export default function Home() {
           line-height: 1.65;
         }
 
-        .benefit-item { text-align: center; padding: 0 10px; }
+        .benefit-item { 
+          text-align: center; 
+          padding: 0 10px;
+          transition: transform 0.3s ease-in-out;
+        }
+        .benefit-item:hover { transform: translateY(-4px); }
 
         .benefit-icon {
           width: 48px;
@@ -364,14 +412,13 @@ export default function Home() {
           border: 1.5px solid var(--border);
           border-radius: var(--r-lg);
           padding: 40px 50px;
-          display: grid;
-          grid-template-columns: 1fr auto;
-          gap: 40px;
-          align-items: center;
           background: #fff;
-          transition: box-shadow .2s;
+          transition: box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
         }
-        .product-card:hover { box-shadow: 0 8px 30px rgba(0,0,0,0.08); }
+        .product-card:hover { 
+          box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+          transform: translateY(-2px);
+        }
 
         .product-card h3 {
           font-family: 'Outfit', sans-serif;
@@ -386,11 +433,6 @@ export default function Home() {
           font-size: 13px;
           color: var(--text-light);
           margin-bottom: 20px;
-        }
-
-        .product-card img {
-          max-width: 220px;
-          filter: drop-shadow(0 10px 25px rgba(0,0,0,0.12));
         }
 
         /* ─── HOW IT WORKS ─── */
@@ -420,17 +462,17 @@ export default function Home() {
 
         .step {
           background: #fff;
-          border-radius: var(--r-md);
+          border-radius: var(--r-lg);
           padding: 24px 16px;
           border: 1px solid var(--border);
-          transition: transform .2s, box-shadow .2s;
+          transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
         }
         .step:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
 
         .step-num {
           width: 32px;
           height: 32px;
-          background: var(--gold);
+          background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 50%, var(--gold-dark) 100%);
           color: #fff;
           border-radius: 50%;
           display: flex;
@@ -486,7 +528,7 @@ export default function Home() {
 
         .shape-item {
           background: var(--bg-soft);
-          border-radius: var(--r-md);
+          border-radius: var(--r-lg);
           padding: 20px;
           width: 110px;
           height: 110px;
@@ -495,9 +537,12 @@ export default function Home() {
           justify-content: center;
           font-size: 42px;
           border: 1px solid var(--border);
-          transition: transform .2s;
+          transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
         }
-        .shape-item:hover { transform: scale(1.06); }
+        .shape-item:hover { 
+          transform: scale(1.06); 
+          box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+        }
 
         /* ─── TOOLS ─── */
         .tools-section {
@@ -537,7 +582,9 @@ export default function Home() {
         .tool-item {
           text-align: center;
           padding: 20px;
+          transition: transform 0.3s ease-in-out;
         }
+        .tool-item:hover { transform: translateY(-4px); }
 
         .tool-item .icon { font-size: 30px; margin-bottom: 12px; }
 
@@ -587,13 +634,13 @@ export default function Home() {
           gap: 10px;
           padding: 28px 12px 24px;
           background: #fff;
-          border-radius: var(--r-md);
+          border-radius: var(--r-lg);
           border: 1px solid var(--border);
           font-size: 13px;
           font-weight: 500;
           text-align: center;
           line-height: 1.35;
-          transition: border-color .2s, box-shadow .2s, transform .2s;
+          transition: border-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
           cursor: default;
         }
         .use-case:hover {
@@ -633,7 +680,9 @@ export default function Home() {
           padding: 8px 0;
           color: var(--text);
           line-height: 1.5;
+          transition: transform 0.3s ease-in-out;
         }
+        .reason-list li:hover { transform: translateX(4px); }
 
         .reason-list li::before {
           content: '→';
@@ -672,7 +721,9 @@ export default function Home() {
           font-size: 14px;
           padding: 8px 0;
           color: var(--text);
+          transition: transform 0.3s ease-in-out;
         }
+        .contact-info li:hover { transform: translateX(4px); }
         .contact-info li .ci { font-size: 16px; }
 
         .contact-form {
@@ -700,7 +751,7 @@ export default function Home() {
           font-size: 13px;
           color: var(--text);
           outline: none;
-          transition: border-color .2s;
+          transition: border-color 0.3s ease-in-out, background 0.3s ease-in-out;
           background: var(--bg-soft);
         }
 
@@ -721,7 +772,7 @@ export default function Home() {
         }
 
         .btn-send {
-          background: var(--gold);
+          background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 50%, var(--gold-dark) 100%);
           color: #fff;
           border: none;
           padding: 14px 30px;
@@ -731,10 +782,13 @@ export default function Home() {
           font-weight: 600;
           cursor: pointer;
           align-self: flex-end;
-          transition: background .2s, transform .15s;
+          transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
           letter-spacing: 0.02em;
         }
-        .btn-send:hover { background: #b8940f; transform: translateY(-1px); }
+        .btn-send:hover { 
+          transform: translateY(-2px);
+          box-shadow: 0 6px 20px rgba(212,175,55,0.35);
+        }
 
         /* ─── FOOTER ─── */
         footer {
@@ -760,25 +814,24 @@ export default function Home() {
 
         /* ─── RESPONSIVE ─── */
         @media (max-width: 900px) {
-          .nav-inner { padding: 16px 20px; }
+          .nav-inner { padding: 16px 24px; }
           .hero {
             grid-template-columns: 1fr;
-            padding: 40px 20px 30px;
+            padding: 40px 24px 30px;
           }
           .hero h1 { font-size: 36px; }
-          .poznaj-wrapper { padding: 0 20px 40px; }
+          .poznaj-wrapper { padding: 0 24px 40px; }
           .section-poznaj {
             grid-template-columns: 1fr;
             padding: 30px;
           }
           .benefits-strip-inner {
-            padding: 40px 20px;
+            padding: 40px 24px;
             grid-template-columns: 1fr 1fr;
           }
-          .section-label { padding: 0 20px; margin-bottom: 16px; }
-          .product-cards-wrapper { padding: 0 20px; margin-bottom: 40px; }
+          .section-label { padding: 0 24px; margin-bottom: 16px; }
+          .product-cards-wrapper { padding: 0 24px; margin-bottom: 40px; }
           .product-card {
-            grid-template-columns: 1fr;
             padding: 28px 24px;
           }
           .how-it-works-inner,
@@ -786,7 +839,7 @@ export default function Home() {
           .tools-section-inner,
           .zastosowania-inner,
           .dlaczego-inner,
-          .contact-inner { padding: 0 20px; }
+          .contact-inner { padding: 0 24px; }
           .how-it-works { padding: 50px 0; }
           .shapes-section { padding: 50px 0; }
           .tools-section { padding: 50px 0; }
@@ -794,18 +847,54 @@ export default function Home() {
           .contact { padding: 50px 0; }
           .contact-inner { grid-template-columns: 1fr; gap: 32px; }
           .contact-form { padding: 24px 20px; }
-          .steps-grid { grid-template-columns: repeat(3, 1fr); }
           .tools-grid { grid-template-columns: 1fr 1fr; }
           .form-row { grid-template-columns: 1fr; }
-          .footer-inner { padding: 20px; }
+          .footer-inner { padding: 20px 24px; }
 
-          /* Mobile use-cases: 2-column grid */
-          .zastosowania { padding: 40px 0; }
-          .use-cases {
-            grid-template-columns: repeat(2, 1fr);
-            gap: 12px;
+          /* Mobile: Horizontal snap-scroll for steps */
+          .how-it-works-inner {
+            padding: 0;
           }
-          .use-case { padding: 24px 16px 20px; font-size: 14px; }
+          .how-it-works h2 {
+            padding: 0 24px;
+          }
+          .steps-grid {
+            display: flex;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+            gap: 16px;
+            padding: 0 24px 20px;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+          }
+          .steps-grid::-webkit-scrollbar { display: none; }
+          .step {
+            flex: 0 0 160px;
+            scroll-snap-align: start;
+          }
+
+          /* Mobile: Horizontal snap-scroll for use-cases */
+          .zastosowania { padding: 40px 0; }
+          .zastosowania-inner { padding: 0; }
+          .zastosowania h3 { padding: 0 24px; }
+          .use-cases {
+            display: flex;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+            gap: 12px;
+            padding: 0 24px 20px;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+          }
+          .use-cases::-webkit-scrollbar { display: none; }
+          .use-case {
+            flex: 0 0 140px;
+            scroll-snap-align: start;
+            padding: 24px 16px 20px;
+            font-size: 14px;
+          }
           .use-case .icon { font-size: 32px; }
         }
       `}</style>
@@ -822,7 +911,7 @@ export default function Home() {
       </nav>
 
       {/* HERO */}
-      <section className="hero">
+      <section className="hero animate-section">
         <div className="hero-content">
           <div className="hero-label">iBrelok</div>
           <h1>Zwykły gadżet.<br /><span className="accent">Niezwykłe możliwości.</span></h1>
@@ -854,7 +943,7 @@ export default function Home() {
       </section>
 
       {/* POZNAJ */}
-      <section className="poznaj-wrapper">
+      <section className="poznaj-wrapper animate-section">
         <div className="section-poznaj">
           <div>
             <h2>Poznaj iBrelok</h2>
@@ -869,7 +958,7 @@ export default function Home() {
           </div>
           <div className="video-thumb">
             <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
-              <rect width="400" height="300" fill="#f0ebe3" />
+              <rect width="400" height="300" fill="#f0ebe3" rx="24" />
               <circle cx="200" cy="150" r="120" fill="#e8e0d5" opacity="0.6" />
               <circle cx="200" cy="150" r="80" fill="#ddd5c8" opacity="0.5" />
               <text x="200" y="145" textAnchor="middle" fontFamily="Outfit, sans-serif" fontSize="28" fontWeight="700" fill="#c0a878">iBrelok</text>
@@ -881,7 +970,7 @@ export default function Home() {
       </section>
 
       {/* BENEFITS STRIP */}
-      <section className="benefits-strip">
+      <section className="benefits-strip animate-section">
         <div className="benefits-strip-inner">
         <div className="benefit-headline">
           <h2>iBrelok zmienia sposób, w jaki marki nawiązują relacje z klientami.</h2>
@@ -928,9 +1017,9 @@ export default function Home() {
       </section>
 
       {/* PRODUCT VERSIONS */}
-      <div className="section-label">Wersje produktu</div>
+      <div className="section-label animate-section">Wersje produktu</div>
 
-      <div className="product-cards-wrapper">
+      <div className="product-cards-wrapper animate-section">
       <div className="product-card">
         <div>
           <h3>iBrelok <span>BASIC</span></h3>
@@ -943,21 +1032,6 @@ export default function Home() {
             <li>Łańcuszek i ring metalowy</li>
           </ul>
         </div>
-        <svg viewBox="0 0 200 240" xmlns="http://www.w3.org/2000/svg" style={{ maxWidth: '200px', filter: 'drop-shadow(0 10px 25px rgba(0,0,0,0.12))' }}>
-          <defs>
-            <radialGradient id="bg1" cx="50%" cy="40%">
-              <stop offset="0%" stopColor="#fff" />
-              <stop offset="100%" stopColor="#e8e0d5" />
-            </radialGradient>
-          </defs>
-          <ellipse cx="100" cy="28" rx="20" ry="20" fill="none" stroke="#b8a070" strokeWidth="6" />
-          <line x1="100" y1="48" x2="100" y2="74" stroke="#c0a870" strokeWidth="5" strokeLinecap="round" />
-          <circle cx="100" cy="154" r="80" fill="url(#bg1)" stroke="#d8d0c8" strokeWidth="2" />
-          <circle cx="100" cy="154" r="58" fill="none" stroke="#d4bc90" strokeWidth="8" />
-          <text x="100" y="150" textAnchor="middle" fontFamily="Outfit, sans-serif" fontSize="16" fontWeight="700" fill="#8a6820">i</text>
-          <text x="112" y="150" textAnchor="middle" fontFamily="Outfit, sans-serif" fontSize="16" fontWeight="700" fill="#333">Brelok</text>
-          <text x="100" y="168" textAnchor="middle" fontFamily="Outfit, sans-serif" fontSize="8" fill="#aaa" letterSpacing="2">NFC</text>
-        </svg>
       </div>
 
       <div className="product-card">
@@ -972,34 +1046,11 @@ export default function Home() {
             <li>Idealny do networkingu i social media</li>
           </ul>
         </div>
-        <svg viewBox="0 0 280 240" xmlns="http://www.w3.org/2000/svg" style={{ maxWidth: '260px', filter: 'drop-shadow(0 10px 25px rgba(0,0,0,0.12))' }}>
-          <defs>
-            <radialGradient id="bg2" cx="50%" cy="40%">
-              <stop offset="0%" stopColor="#fff" />
-              <stop offset="100%" stopColor="#e8e0d5" />
-            </radialGradient>
-            <radialGradient id="bg3" cx="50%" cy="40%">
-              <stop offset="0%" stopColor="#2a2a2a" />
-              <stop offset="100%" stopColor="#111" />
-            </radialGradient>
-          </defs>
-          <ellipse cx="90" cy="148" rx="70" ry="88" fill="url(#bg2)" stroke="#d8d0c8" strokeWidth="2" />
-          <ellipse cx="90" cy="148" rx="52" ry="68" fill="none" stroke="#d4bc90" strokeWidth="7" />
-          <text x="90" y="144" textAnchor="middle" fontFamily="Outfit, sans-serif" fontSize="14" fontWeight="700" fill="#8a6820">i</text>
-          <text x="101" y="144" textAnchor="middle" fontFamily="Outfit, sans-serif" fontSize="14" fontWeight="700" fill="#333">Brelok</text>
-          <text x="90" y="160" textAnchor="middle" fontFamily="Outfit, sans-serif" fontSize="7" fill="#aaa" letterSpacing="2">NFC</text>
-          <ellipse cx="90" cy="26" rx="16" ry="16" fill="none" stroke="#b8a070" strokeWidth="5" />
-          <line x1="90" y1="42" x2="90" y2="58" stroke="#c0a870" strokeWidth="4" strokeLinecap="round" />
-          <circle cx="200" cy="148" r="65" fill="url(#bg3)" stroke="#555" strokeWidth="2" />
-          <circle cx="200" cy="148" r="46" fill="none" stroke="#D4AF37" strokeWidth="7" />
-          <text x="200" y="143" textAnchor="middle" fontFamily="Outfit, sans-serif" fontSize="9" fill="#D4AF37" letterSpacing="1.5">NFC</text>
-          <circle cx="200" cy="160" r="8" fill="#D4AF37" opacity=".7" />
-        </svg>
       </div>
       </div>
 
       {/* HOW IT WORKS */}
-      <section className="how-it-works">
+      <section className="how-it-works animate-section">
         <div className="how-it-works-inner">
         <h2>Jak to działa?</h2>
         <div className="steps-grid">
@@ -1044,7 +1095,7 @@ export default function Home() {
       </section>
 
       {/* SHAPES */}
-      <section className="shapes-section">
+      <section className="shapes-section animate-section">
         <div className="shapes-section-inner">
         <h2>Dowolne kształty i wielkości</h2>
         <div className="shapes-grid">
@@ -1059,7 +1110,7 @@ export default function Home() {
       </section>
 
       {/* TOOLS */}
-      <section className="tools-section">
+      <section className="tools-section animate-section">
         <div className="tools-section-inner">
         <h2><span>iBrelok</span> to narzędzie, które pracuje dla Ciebie.</h2>
         <div className="tools-grid">
@@ -1083,7 +1134,7 @@ export default function Home() {
       </section>
 
       {/* ZASTOSOWANIA */}
-      <section className="zastosowania">
+      <section className="zastosowania animate-section">
         <div className="zastosowania-inner">
         <h3>Zastosowania</h3>
         <div className="use-cases">
@@ -1100,7 +1151,7 @@ export default function Home() {
       </section>
 
       {/* DLACZEGO */}
-      <section className="dlaczego">
+      <section className="dlaczego animate-section">
         <div className="dlaczego-inner">
         <h2>Dlaczego warto?</h2>
         <ul className="reason-list">
@@ -1114,7 +1165,7 @@ export default function Home() {
       </section>
 
       {/* CONTACT */}
-      <section className="contact">
+      <section className="contact animate-section">
         <div className="contact-inner">
         <div>
           <h2>Skontaktuj się z nami</h2>
