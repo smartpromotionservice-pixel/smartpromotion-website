@@ -215,13 +215,12 @@ export default function Home() {
           background: #fff;
           border: 1.5px solid var(--border);
           border-radius: var(--r-lg);
-          padding: 60px 48px;
+          padding: 60px;
           display: grid;
           grid-template-columns: 1fr 1fr;
           gap: 60px;
           align-items: center;
-          max-width: 1400px;
-          margin: 0 auto;
+          width: 100%;
         }
 
         .section-poznaj h2 {
