@@ -520,26 +520,21 @@ export default function Home() {
         }
 
         .shapes-grid {
-          display: flex;
-          justify-content: center;
+          display: grid;
+          grid-template-columns: repeat(6, 1fr);
           gap: 20px;
-          flex-wrap: wrap;
         }
 
         .shape-item {
           background: #fff;
-          border-radius: var(--r-md);
+          border-radius: var(--r-lg);
           padding: 24px 16px;
-          width: auto;
-          height: auto;
           display: flex;
           align-items: center;
           justify-content: center;
           font-size: 42px;
           border: 1px solid var(--border);
           transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
-          min-width: 110px;
-          min-height: 110px;
         }
         .shape-item:hover { 
           transform: translateY(-4px); 
