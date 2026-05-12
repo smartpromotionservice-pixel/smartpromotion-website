@@ -331,18 +331,16 @@ export default function Home() {
 
         /* ─── BENEFITS STRIP ─── */
         .benefits-strip {
-          border-top: 1px solid var(--border);
-          border-bottom: 1px solid var(--border);
           margin-bottom: 68px;
         }
         .benefits-strip-inner {
           max-width: 1600px;
           margin: 0 auto;
-          padding: 68px 54px;
+          padding: 100px 54px;
           display: grid;
           grid-template-columns: 1.5fr 1fr 1fr 1fr;
           gap: 45px;
-          align-items: start;
+          align-items: center;
         }
 
         .benefit-headline h2 {
