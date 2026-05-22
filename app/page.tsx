@@ -146,7 +146,7 @@ export default function Home() {
           grid-template-columns: 1fr 1fr;
           min-height: auto;
           align-items: center;
-          padding: 42px 54px 28px;
+          padding: 56px 54px 48px;
           gap: 45px;
           position: relative;
           overflow: hidden;
@@ -183,7 +183,7 @@ export default function Home() {
   font-weight: 400;
   line-height: 1.7;
   color: var(--text-light);
-  margin-bottom: 32px;
+  margin-bottom: 36px;
   letter-spacing: 0em;
   max-width: 520px;
   }
@@ -269,12 +269,27 @@ export default function Home() {
           background: var(--bg-card);
           border: 1.5px solid var(--border);
           border-radius: var(--r-lg);
-          padding: 56px 56px;
+          padding: 56px;
           display: grid;
           grid-template-columns: 1fr 1fr;
           gap: 56px;
-          align-items: center;
+          align-items: start;
           width: 100%;
+        }
+        
+        .section-poznaj h2 {
+          font-family: 'Outfit', sans-serif;
+          font-size: 28px;
+          font-weight: 700;
+          margin-bottom: 16px;
+          line-height: 1.4;
+        }
+        
+        .section-poznaj > div:first-child p {
+          font-size: 16px;
+          color: var(--text-light);
+          margin-bottom: 28px;
+          line-height: 1.6;
         }
         
         .section-poznaj > div {
@@ -294,14 +309,22 @@ export default function Home() {
           margin-bottom: 25px;
         }
 
-        .check-list { list-style: none; }
+        .check-list { 
+          list-style: none;
+        }
+        
         .check-list li {
           display: flex;
-          align-items: center;
-          gap: 11px;
-          font-size: 16px;
-          padding: 7px 0;
+          align-items: flex-start;
+          gap: 12px;
+          margin-bottom: 14px;
+          font-size: 15px;
+          line-height: 1.5;
           color: var(--text);
+        }
+        
+        .check-list li:last-child {
+          margin-bottom: 0;
         }
         .check-list li::before {
           content: '✓';
