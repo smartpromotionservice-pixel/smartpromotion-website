@@ -163,36 +163,64 @@ export default function Home() {
           border-radius: 50%;
         }
 
-        .hero-label {
-          font-size: 16px;
-          font-weight: 700;
-          line-height: 1.5;
-          color: var(--text);
-          margin-bottom: 28px;
-          letter-spacing: 0.02em;
-        }
-
-        .hero h1 {
-          font-family: 'Outfit', sans-serif;
-          font-size: 30px;
-          font-weight: 700;
-          line-height: 1.5;
-          letter-spacing: 0em;
-          color: var(--dark);
-          margin-bottom: 0;
-          margin-top: 0;
-          padding: 0;
-        }
-
-        .hero h1 .accent { 
-          color: var(--gold);
-          font-weight: 900;
-          font-size: 34px;
-          display: block;
-          margin-top: 20px;
-          line-height: 1.4;
-          letter-spacing: -0.01em;
-        }
+  .hero-label {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--dark);
+  margin-bottom: 32px;
+  letter-spacing: 0.01em;
+  }
+  
+  .hero-label .accent-text {
+    color: var(--gold);
+    font-weight: 600;
+  }
+  
+  .hero-description {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.65;
+  color: var(--text-light);
+  margin-bottom: 48px;
+  letter-spacing: 0em;
+  }
+  
+  .hero-statement {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--dark);
+  margin-top: 24px;
+  letter-spacing: 0.01em;
+  }
+  
+  .hero-statement .accent-text {
+    color: var(--gold);
+    font-weight: 600;
+  }
+  
+  .hero h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0em;
+  color: var(--dark);
+  margin-bottom: 0;
+  margin-top: 0;
+  padding: 0;
+  }
+  
+  .hero h1 .accent {
+  color: var(--gold);
+  font-weight: 900;
+  font-size: 34px;
+  display: block;
+  margin-top: 20px;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+  }
 
         .hero p {
           font-size: 17px;
@@ -1048,8 +1076,11 @@ export default function Home() {
       {/* HERO */}
       <section className="hero animate-section">
         <div className="hero-content">
-          <div className="hero-label">Zmieniamy zwykły gadżet reklamowy<br />w efektywne narzędzie marketingu cyfrowego.</div>
-          <h1>Firmy rozdają artykuły promocyjne.<br />Większość ląduje zapomniana w szufladzie.<br />Nikt ich nie pamięta.<span className="accent">My nie oferujemy gadżetów.<br />Oferujemy klientów.</span></h1>
+          <div className="hero-label">Zmieniamy zwykły gadżet reklamowy<br />w efektywne <span className="accent-text">narzędzie marketingu cyfrowego.</span></div>
+          <div className="hero-description">
+            Firmy rozdają artykuły promocyjne.<br />Większość ląduje zapomniana w szufladzie.<br />Nikt ich nie pamięta.
+          </div>
+          <div className="hero-statement"><span className="accent-text">My nie oferujemy gadżetów.</span><br />Oferujemy klientów.</div>
         </div>
       <div className="hero-image hero-image-anim"></div>
       </section>
