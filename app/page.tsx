@@ -144,9 +144,9 @@ export default function Home() {
           margin: 0 auto;
           display: grid;
           grid-template-columns: 1fr 1fr;
-          min-height: 540px;
+          min-height: auto;
           align-items: center;
-          padding: 68px 54px 45px;
+          padding: 42px 54px 28px;
           gap: 45px;
           position: relative;
           overflow: hidden;
@@ -164,12 +164,13 @@ export default function Home() {
         }
 
   .hero-label {
-  font-size: 18px;
-  font-weight: 600;
-  line-height: 1.6;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.5;
   color: var(--dark);
-  margin-bottom: 32px;
-  letter-spacing: 0.01em;
+  margin-bottom: 28px;
+  letter-spacing: -0.01em;
+  max-width: 580px;
   }
   
   .hero-label .accent-text {
@@ -178,26 +179,33 @@ export default function Home() {
   }
   
   .hero-description {
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 400;
-  line-height: 1.65;
+  line-height: 1.7;
   color: var(--text-light);
-  margin-bottom: 48px;
+  margin-bottom: 32px;
   letter-spacing: 0em;
+  max-width: 520px;
   }
   
   .hero-statement {
-  font-size: 18px;
-  font-weight: 600;
-  line-height: 1.6;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.5;
   color: var(--dark);
-  margin-top: 24px;
-  letter-spacing: 0.01em;
+  margin-top: 16px;
+  letter-spacing: -0.01em;
+  max-width: 520px;
   }
   
   .hero-statement .accent-text {
+    color: var(--dark);
+    font-weight: 700;
+  }
+  
+  .hero-statement .gold-text {
     color: var(--gold);
-    font-weight: 600;
+    font-weight: 700;
   }
   
   .hero h1 {
@@ -1080,7 +1088,7 @@ export default function Home() {
           <div className="hero-description">
             Firmy rozdają artykuły promocyjne.<br />Większość ląduje zapomniana w szufladzie.<br />Nikt ich nie pamięta.
           </div>
-          <div className="hero-statement"><span className="accent-text">My nie oferujemy gadżetów.</span><br />Oferujemy klientów.</div>
+          <div className="hero-statement"><span className="accent-text">My nie oferujemy gadżetów.</span><br /><span className="gold-text">Oferujemy klientów.</span></div>
         </div>
       <div className="hero-image hero-image-anim"></div>
       </section>
