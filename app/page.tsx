@@ -164,28 +164,19 @@ export default function Home() {
         }
 
         .hero-label {
-          color: var(--gold);
-          font-size: 15px;
-          font-weight: 600;
-          letter-spacing: 0.08em;
-          text-transform: uppercase;
-          margin-bottom: 16px;
-        }
-
-        .hero-label {
-          font-size: 18px;
+          font-size: 16px;
           font-weight: 700;
-          line-height: 1.6;
+          line-height: 1.5;
           color: var(--text);
-          margin-bottom: 36px;
+          margin-bottom: 28px;
           letter-spacing: 0.02em;
         }
 
         .hero h1 {
           font-family: 'Outfit', sans-serif;
-          font-size: 32px;
+          font-size: 30px;
           font-weight: 700;
-          line-height: 1.6;
+          line-height: 1.5;
           letter-spacing: 0em;
           color: var(--dark);
           margin-bottom: 0;
@@ -196,10 +187,10 @@ export default function Home() {
         .hero h1 .accent { 
           color: var(--gold);
           font-weight: 900;
-          font-size: 36px;
+          font-size: 34px;
           display: block;
-          margin-top: 28px;
-          line-height: 1.5;
+          margin-top: 20px;
+          line-height: 1.4;
           letter-spacing: -0.01em;
         }
 
@@ -391,10 +382,21 @@ export default function Home() {
           line-height: 1.65;
         }
 
-        .benefit-item { 
-          text-align: center; 
-          padding: 0 11px;
-          transition: transform 0.3s ease-in-out;
+        .benefit-item {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          text-align: center;
+          flex: 1;
+        }
+
+        .benefit-icon {
+          width: 56px;
+          height: 56px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-bottom: 10px;
         }
         .benefit-item:hover { transform: translateY(-4px); }
 
@@ -429,7 +431,7 @@ export default function Home() {
           letter-spacing: 0.06em;
           text-transform: uppercase;
           color: var(--text);
-          margin-bottom: 48px;
+          margin-bottom: 32px;
           text-align: right;
           margin-top: 0;
         }
@@ -447,7 +449,7 @@ export default function Home() {
         .product-card {
           border: 1.5px solid var(--border);
           border-radius: var(--r-lg);
-          padding: 45px 56px;
+          padding: 32px 40px;
           background: #fff;
           transition: box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
         }
@@ -457,10 +459,31 @@ export default function Home() {
         }
 
         .product-card h3 {
-          font-family: 'Outfit', sans-serif;
-          font-size: 29px;
+          font-size: 20px;
           font-weight: 700;
-          margin-bottom: 5px;
+          margin-bottom: 6px;
+          color: var(--text);
+        }
+
+        .product-card .sub {
+          font-size: 13px;
+          color: var(--text-light);
+          font-weight: 600;
+          margin-bottom: 16px;
+        }
+
+        .product-card ul {
+          list-style: none;
+        }
+
+        .product-card li {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          font-size: 14px;
+          padding: 5px 0;
+          color: var(--text);
+          line-height: 1.5;
         }
 
         .product-card h3 span { color: var(--gold); }
@@ -474,7 +497,7 @@ export default function Home() {
         /* ─── HOW IT WORKS ─── */
         .how-it-works {
           background: var(--bg);
-          padding: 96px 0;
+          padding: 60px 0;
           text-align: center;
           margin-bottom: 0;
         }
@@ -490,7 +513,7 @@ export default function Home() {
           letter-spacing: 0.06em;
           text-transform: uppercase;
           color: var(--text);
-          margin-bottom: 56px;
+          margin-bottom: 40px;
           text-align: right;
           padding: 0;
           margin-top: 0;
@@ -559,7 +582,7 @@ export default function Home() {
         /* ─── SHAPES ─── */
         .shapes-section {
           background: var(--bg-soft);
-          padding: 96px 0;
+          padding: 60px 0;
           text-align: center;
           margin-bottom: 0;
         }
@@ -575,7 +598,7 @@ export default function Home() {
           letter-spacing: 0.06em;
           text-transform: uppercase;
           color: var(--text);
-          margin-bottom: 56px;
+          margin-bottom: 40px;
           text-align: right;
           padding: 0;
           margin-top: 0;
@@ -607,7 +630,7 @@ export default function Home() {
         /* ─── TOOLS ─── */
         .tools-section {
           background: var(--bg);
-          padding: 96px 0;
+          padding: 60px 0;
           text-align: center;
           margin-bottom: 0;
         }
@@ -619,12 +642,15 @@ export default function Home() {
 
         .tools-section h2 {
           font-family: 'Outfit', sans-serif;
-          font-size: 31px;
+          font-size: 28px;
           font-weight: 700;
-          margin-bottom: 9px;
+          margin-bottom: 40px;
+          color: var(--dark);
         }
-
-        .tools-section h2 span { color: var(--gold); }
+        
+        .tools-section h2 strong {
+          font-weight: 900;
+        }
 
         .tools-section .sub {
           font-size: 16px;
@@ -664,7 +690,7 @@ export default function Home() {
         /* ─── ZASTOSOWANIA ─── */
         .zastosowania {
           background: var(--bg-soft);
-          padding: 96px 0;
+          padding: 60px 0;
           margin-bottom: 0;
         }
         .zastosowania-inner {
@@ -679,7 +705,7 @@ export default function Home() {
           letter-spacing: 0.06em;
           text-transform: uppercase;
           color: var(--text);
-          margin-bottom: 56px;
+          margin-bottom: 40px;
           text-align: right;
           padding: 0;
           margin-top: 0;
@@ -721,7 +747,7 @@ export default function Home() {
         /* ─── DLACZEGO ─── */
         .dlaczego {
           background: var(--bg-soft);
-          padding: 96px 0;
+          padding: 60px 0;
           margin-bottom: 0;
         }
         .dlaczego-inner {
@@ -736,7 +762,7 @@ export default function Home() {
           letter-spacing: 0.06em;
           text-transform: uppercase;
           color: var(--text);
-          margin-bottom: 56px;
+          margin-bottom: 40px;
           text-align: right;
           padding: 0;
           margin-top: 0;
@@ -790,7 +816,7 @@ export default function Home() {
 
         /* ─── CONTACT ─── */
         .contact {
-          padding: 96px 0;
+          padding: 60px 0;
           margin-bottom: 0;
         }
         .contact-inner {
@@ -1016,8 +1042,8 @@ export default function Home() {
       {/* HERO */}
       <section className="hero animate-section">
         <div className="hero-content">
-          <div className="hero-label">Zmieniamy zwykły gadżet reklamowy w efektywne narzędzie marketingu cyfrowego.</div>
-          <h1>Firmy rozdają artykuły promocyjne. Większość ląduje zapomniana w szufladzie. Nikt ich nie pamięta.<span className="accent">My nie oferujemy gadżetów. Oferujemy klientów.</span></h1>
+          <div className="hero-label">Zmieniamy zwykły gadżet reklamowy<br />w efektywne narzędzie marketingu cyfrowego.</div>
+          <h1>Firmy rozdają artykuły promocyjne.<br />Większość ląduje zapomniana w szufladzie.<br />Nikt ich nie pamięta.<span className="accent">My nie oferujemy gadżetów.<br />Oferujemy klientów.</span></h1>
         </div>
       <div className="hero-image hero-image-anim"></div>
       </section>
@@ -1101,7 +1127,7 @@ export default function Home() {
       </section>
 
       {/* PRODUCT VERSIONS */}
-      <div className="section-label animate-section"><strong>Produkt</strong></div>
+      <div className="section-label animate-section">Produkt</div>
 
       <div className="product-cards-wrapper animate-section">
       <div className="product-card">
@@ -1193,7 +1219,7 @@ export default function Home() {
       {/* TOOLS */}
       <section className="tools-section animate-section">
         <div className="tools-section-inner">
-        <h2><strong><span style={{color: '#1a1a1a'}}>iBrelok</span> to narzędzie, które pracuje dla Ciebie.</strong></h2>
+        <h2><strong>iBrelok to narzędzie, które pracuje dla Ciebie.</strong></h2>
         <div className="tools-grid">
           <div className="tool-item">
             <div className="icon">💼</div>
@@ -1237,11 +1263,10 @@ export default function Home() {
         <h2>Dlaczego warto</h2>
         <ul className="reason-list">
           <li><strong>Klient reklamuje markę</strong>Nosząc iBrelok codziennie przy sobie, klient staje się ambasadorem Twojej marki.</li>
-
-          <li><strong>Kampania mierzalna</strong>Wiesz dokładnie, ile osób skorzystało z linku i jakie są wyniki.</li>
-          <li><strong>Praktyczne użycie</strong>iBrelok to nie gadżet do szuflady – to codzienny przedmiot w kieszeni klienta.</li>
-          <li><strong>Nowe leady</strong>Każdy rozdany iBrelok może stać się nowym leadem, klientem lub partnerem biznesowym.</li>
-          <li><strong>Inwestycja w markę</strong>Zwiększasz rozpoznawalność, budujesz zaufanie i wspierasz sprzedaż poprzez cyfrową komunikację.</li>
+          <li><strong>Mierzalna kampania</strong>Kampania z gadżetami reklamowymi staje się możliwa do analizy.</li>
+          <li><strong>Realny ruch</strong>Inwestycja w promocję, która generuje realny ruch na Twojej stronie lub w sklepie.</li>
+          <li><strong>Każdy iBrelok to lead</strong>Każdy rozdany iBrelok może stać się nowym leadem i potencjalnym klientem.</li>
+          <li><strong>Narzędzie sprzedażowe</strong>To nie koszt marketingowy, to narzędzie zwiększające rozpoznawalność i sprzedaż.</li>
         </ul>
         </div>
       </section>
@@ -1251,6 +1276,7 @@ export default function Home() {
         <div className="contact-inner">
         <div>
           <h2>Skontaktuj się z nami</h2>
+
           <ul className="contact-info">
             <li><span className="ci">✉️</span> biuro@smartpromotion.pl</li>
             <li><span className="ci">📞</span> +48 690 006 698</li>
