@@ -899,10 +899,10 @@ export default function Home() {
         
         .reason-list li {
           display: grid;
-          grid-template-columns: 60px 1fr;
-          gap: 32px;
+          grid-template-columns: 80px 320px 1fr;
+          gap: 32px 48px;
           align-items: start;
-          padding: 28px 0;
+          padding: 36px 0;
           background: transparent;
           border-radius: 0;
           border: none;
@@ -924,30 +924,39 @@ export default function Home() {
         
         .reason-list li::before {
           content: counter(item, decimal);
-          position: absolute;
-          left: 0;
-          top: 28px;
           width: 50px;
           height: 50px;
           display: flex;
           align-items: center;
           justify-content: center;
           background: transparent;
-          border: 2px solid var(--border);
+          border: 2px solid var(--gold);
           border-radius: 50%;
           font-size: 16px;
           font-weight: 700;
-          color: var(--text);
+          color: var(--gold);
           flex-shrink: 0;
+          grid-column: 1;
+          grid-row: 1;
         }
-        
+
         .reason-list li strong {
           font-weight: 700;
           font-size: 16px;
           color: var(--dark);
           display: block;
-          margin-bottom: 6px;
           line-height: 1.4;
+          grid-column: 2;
+          grid-row: 1;
+          word-break: break-word;
+        }
+        
+        .reason-list li span {
+          color: var(--text-light);
+          font-weight: 400;
+          line-height: 1.6;
+          grid-column: 3;
+          grid-row: 1;
         }
         
         .reason-list li:hover {
