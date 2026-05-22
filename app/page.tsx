@@ -485,8 +485,9 @@ export default function Home() {
         /* ─── HOW IT WORKS ─── */
         .how-it-works {
           background: var(--bg);
-          padding: 78px 0;
+          padding: 96px 0;
           text-align: center;
+          margin-bottom: 0;
         }
         .how-it-works-inner {
           max-width: 1400px;
@@ -495,7 +496,6 @@ export default function Home() {
         }
 
         .how-it-works h2 {
-          font-family: 'Outfit', sans-serif;
           font-size: 18px;
           font-weight: 700;
           letter-spacing: 0.06em;
@@ -504,6 +504,7 @@ export default function Home() {
           margin-bottom: 56px;
           text-align: right;
           padding: 0;
+          margin-top: 0;
         }
 
         .steps-grid {
@@ -563,8 +564,9 @@ export default function Home() {
         /* ─── SHAPES ─── */
         .shapes-section {
           background: var(--bg-soft);
-          padding: 78px 0;
+          padding: 96px 0;
           text-align: center;
+          margin-bottom: 0;
         }
         .shapes-section-inner {
           max-width: 1400px;
@@ -573,7 +575,6 @@ export default function Home() {
         }
 
         .shapes-section h2 {
-          font-family: 'Outfit', sans-serif;
           font-size: 18px;
           font-weight: 700;
           letter-spacing: 0.06em;
@@ -582,6 +583,7 @@ export default function Home() {
           margin-bottom: 56px;
           text-align: right;
           padding: 0;
+          margin-top: 0;
         }
 
         .shapes-grid {
@@ -610,8 +612,9 @@ export default function Home() {
         /* ─── TOOLS ─── */
         .tools-section {
           background: var(--bg);
-          padding: 68px 0;
+          padding: 96px 0;
           text-align: center;
+          margin-bottom: 0;
         }
         .tools-section-inner {
           max-width: 1400px;
@@ -666,7 +669,8 @@ export default function Home() {
         /* ─── ZASTOSOWANIA ─── */
         .zastosowania {
           background: var(--bg-soft);
-          padding: 68px 0 78px;
+          padding: 96px 0;
+          margin-bottom: 0;
         }
         .zastosowania-inner {
           max-width: 1400px;
@@ -682,6 +686,8 @@ export default function Home() {
           color: var(--text);
           margin-bottom: 56px;
           text-align: right;
+          padding: 0;
+          margin-top: 0;
         }
 
         .use-cases {
@@ -720,7 +726,8 @@ export default function Home() {
         /* ─── DLACZEGO ─── */
         .dlaczego {
           background: var(--bg-soft);
-          padding: 68px 0;
+          padding: 96px 0;
+          margin-bottom: 0;
         }
         .dlaczego-inner {
           max-width: 1400px;
@@ -729,7 +736,6 @@ export default function Home() {
         }
 
         .dlaczego h2 {
-          font-family: 'Outfit', sans-serif;
           font-size: 18px;
           font-weight: 700;
           letter-spacing: 0.06em;
@@ -738,13 +744,14 @@ export default function Home() {
           margin-bottom: 56px;
           text-align: right;
           padding: 0;
+          margin-top: 0;
         }
 
         .reason-list { 
           list-style: none; 
           display: grid;
-          grid-template-columns: 1fr 1fr;
-          gap: 32px;
+          grid-template-columns: repeat(6, 1fr);
+          gap: 24px;
           max-width: 100%;
         }
         
@@ -752,8 +759,8 @@ export default function Home() {
           background: #fff;
           border: 1.5px solid var(--border);
           border-radius: var(--r-lg);
-          padding: 32px;
-          min-height: 180px;
+          padding: 36px;
+          min-height: 240px;
           display: flex;
           flex-direction: column;
           justify-content: flex-start;
@@ -762,19 +769,34 @@ export default function Home() {
           line-height: 1.6;
           color: var(--text);
           transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+          grid-column: span 3;
+        }
+        
+        .reason-list li:nth-child(1),
+        .reason-list li:nth-child(2) {
+          grid-column: span 3;
+          min-height: 220px;
+        }
+        
+        .reason-list li:nth-child(3),
+        .reason-list li:nth-child(4),
+        .reason-list li:nth-child(5) {
+          grid-column: span 2;
+          min-height: 220px;
         }
         
         .reason-list li:hover {
           transform: translateY(-4px);
-          box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+          box-shadow: 0 12px 32px rgba(0,0,0,0.12);
         }
 
         .reason-list li strong {
           font-weight: 700;
-          font-size: 17px;
+          font-size: 18px;
           color: var(--dark);
           display: block;
-          margin-bottom: 12px;
+          margin-bottom: 16px;
+          line-height: 1.3;
         }
 
         .reason-list li::before {
@@ -783,7 +805,8 @@ export default function Home() {
 
         /* ─── CONTACT ─── */
         .contact {
-          padding: 68px 0;
+          padding: 96px 0;
+          margin-bottom: 0;
         }
         .contact-inner {
           max-width: 1400px;
