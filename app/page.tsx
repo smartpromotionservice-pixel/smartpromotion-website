@@ -509,27 +509,32 @@ export default function Home() {
         .product-card {
           border: 1.5px solid var(--border);
           border-radius: var(--r-lg);
-          padding: 32px 40px;
+          padding: 40px;
           background: var(--bg-card);
           transition: box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
+          display: flex;
+          flex-direction: column;
+          height: 100%;
         }
+        
         .product-card:hover { 
           box-shadow: 0 8px 30px rgba(0,0,0,0.08);
           transform: translateY(-2px);
         }
 
         .product-card h3 {
-          font-size: 31px;
+          font-size: 26px;
           font-weight: 700;
-          margin-bottom: 6px;
+          margin-bottom: 8px;
           color: var(--text);
+          line-height: 1.3;
         }
 
         .product-card .sub {
-          font-size: 13px;
+          font-size: 14px;
           color: var(--text-light);
           font-weight: 600;
-          margin-bottom: 16px;
+          margin-bottom: 20px;
         }
 
         .product-card ul {
@@ -595,9 +600,58 @@ export default function Home() {
           justify-content: flex-start;
           align-items: center;
           text-align: center;
-          gap: 18px;
-          min-height: 320px;
+          gap: 16px;
+          min-height: 340px;
           position: relative;
+        }
+        
+        .step:hover { 
+          border-color: var(--gold);
+          box-shadow: 0 12px 32px rgba(212,175,55,0.15);
+          transform: translateY(-4px);
+        }
+
+        .step-num {
+          width: auto;
+          height: auto;
+          border: none;
+          border-radius: 0;
+          display: inline;
+          align-items: flex-start;
+          justify-content: flex-start;
+          font-size: 16px;
+          font-weight: 700;
+          color: var(--gold);
+          margin: 0;
+          flex-shrink: 0;
+          position: absolute;
+          top: 16px;
+          left: 16px;
+          background: transparent;
+          line-height: 1;
+        }
+
+        .step-icon {
+          font-size: 44px;
+          line-height: 1;
+          margin-bottom: 4px;
+        }
+
+        .step h4 {
+          font-size: 17px;
+          font-weight: 700;
+          margin-bottom: 8px;
+          line-height: 1.4;
+          text-align: center;
+          color: var(--dark);
+        }
+
+        .step p {
+          font-size: 15px;
+          color: var(--text-light);
+          line-height: 1.6;
+          text-align: center;
+          font-weight: 400;
         }
         .step:hover { 
           border-color: var(--gold);
