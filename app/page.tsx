@@ -164,7 +164,7 @@ export default function Home() {
         }
 
   .hero-label {
-  font-size: 28px;
+  font-size: 31px;
   font-weight: 700;
   line-height: 1.5;
   color: var(--dark);
@@ -189,7 +189,7 @@ export default function Home() {
   }
   
   .hero-statement {
-  font-size: 24px;
+  font-size: 31px;
   font-weight: 700;
   line-height: 1.5;
   color: var(--dark);
@@ -199,12 +199,14 @@ export default function Home() {
   }
   
   .hero-statement .accent-text {
+    font-size: 31px;
     color: var(--dark);
     font-weight: 700;
   }
   
   .hero-statement .gold-text {
-    color: var(--gold);
+    font-size: 31px;
+    color: var(--dark);
     font-weight: 700;
   }
   
@@ -462,7 +464,7 @@ export default function Home() {
           max-width: 1400px;
           margin: 0 auto;
           padding: 0 54px;
-          font-size: 18px;
+          font-size: 31px;
           font-weight: 700;
           letter-spacing: 0.06em;
           text-transform: uppercase;
@@ -495,7 +497,7 @@ export default function Home() {
         }
 
         .product-card h3 {
-          font-size: 20px;
+          font-size: 31px;
           font-weight: 700;
           margin-bottom: 6px;
           color: var(--text);
@@ -544,7 +546,7 @@ export default function Home() {
         }
 
         .how-it-works h2 {
-          font-size: 18px;
+          font-size: 31px;
           font-weight: 700;
           letter-spacing: 0.06em;
           text-transform: uppercase;
@@ -634,7 +636,7 @@ export default function Home() {
         }
 
         .shapes-section h2 {
-          font-size: 18px;
+          font-size: 31px;
           font-weight: 700;
           letter-spacing: 0.06em;
           text-transform: uppercase;
@@ -741,7 +743,7 @@ export default function Home() {
         }
 
         .zastosowania h3 {
-          font-size: 18px;
+          font-size: 31px;
           font-weight: 700;
           letter-spacing: 0.06em;
           text-transform: uppercase;
@@ -798,7 +800,7 @@ export default function Home() {
         }
 
         .dlaczego h2 {
-          font-size: 18px;
+          font-size: 31px;
           font-weight: 700;
           letter-spacing: 0.06em;
           text-transform: uppercase;
