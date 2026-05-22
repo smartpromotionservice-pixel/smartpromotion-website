@@ -583,18 +583,23 @@ export default function Home() {
         }
 
         .step-num {
-          width: 48px;
-          height: 48px;
-          border: 2.5px solid var(--gold);
-          border-radius: 50%;
-          display: flex;
-          align-items: center;
-          justify-content: center;
+          width: auto;
+          height: auto;
+          border: none;
+          border-radius: 0;
+          display: inline;
+          align-items: flex-start;
+          justify-content: flex-start;
           font-size: 18px;
           font-weight: 700;
           color: var(--gold);
           margin: 0;
           flex-shrink: 0;
+          position: absolute;
+          top: 20px;
+          left: 20px;
+          background: transparent;
+          line-height: 1;
         }
 
         .step-icon {
@@ -1232,31 +1237,31 @@ export default function Home() {
         <h2>Jak to działa</h2>
         <div className="steps-grid">
           <div className="step">
-            <span className="step-num">01</span>
+            <span className="step-num">1</span>
             <div className="step-icon">⚙️</div>
             <h4>Aktywujemy Twojego breloka</h4>
             <p>Programujemy iBrelok linkiem do Twojej oferty, strony lub dowolnej treści marketingowej.</p>
           </div>
           <div className="step">
-            <span className="step-num">02</span>
+            <span className="step-num">2</span>
             <div className="step-icon">🎁</div>
             <h4>Przekazujesz iBrelok klientowi</h4>
             <p>Wręczasz praktyczny gadżet, który od razu buduje pozytywne skojarzenie z Twoją marką.</p>
           </div>
           <div className="step">
-            <span className="step-num">03</span>
+            <span className="step-num">3</span>
             <div className="step-icon">📱</div>
             <h4>Klient zbliża iBrelok do telefonu</h4>
             <p>Jedno zbliżenie iBreloka do smartfona - szybko, wygodnie i bez aplikacji.</p>
           </div>
           <div className="step">
-            <span className="step-num">04</span>
+            <span className="step-num">4</span>
             <div className="step-icon">🌐</div>
             <h4>Telefon otwiera Twoją treść</h4>
             <p>Klient automatycznie trafia do Twojej oferty, promocji, formularza lub na dowolną wybraną stronę.</p>
           </div>
           <div className="step">
-            <span className="step-num">05</span>
+            <span className="step-num">5</span>
             <div className="step-icon">📈</div>
             <h4>Zyskujesz ruch, leady i sprzedaż</h4>
             <p>Każde użycie iBreloka to mierzalny ruch, nowy lead i realne wsparcie Twojej sprzedaży oraz wizerunku marki.</p>
