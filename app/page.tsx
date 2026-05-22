@@ -526,56 +526,61 @@ export default function Home() {
         }
 
         .step {
-          background: #fff;
+          background: #FDF9F3;
           border-radius: var(--r-lg);
-          padding: 28px 20px 24px;
-          border: 1px solid var(--border);
-          transition: border-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
+          padding: 40px 28px;
+          border: 1.5px solid var(--border);
+          transition: all 0.3s ease-in-out;
           display: flex;
           flex-direction: column;
           justify-content: flex-start;
-          align-items: flex-start;
-          gap: 12px;
-          min-height: 200px;
+          align-items: center;
+          text-align: center;
+          gap: 18px;
+          min-height: 320px;
           position: relative;
         }
         .step:hover { 
           border-color: var(--gold);
-          box-shadow: 0 6px 20px rgba(212,175,55,0.12);
-          transform: translateY(-3px);
+          box-shadow: 0 12px 32px rgba(212,175,55,0.15);
+          transform: translateY(-4px);
         }
 
         .step-num {
-          font-size: 24px;
+          width: 48px;
+          height: 48px;
+          border: 2.5px solid var(--gold);
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 18px;
           font-weight: 700;
           color: var(--gold);
-          position: absolute;
-          top: 16px;
-          left: 16px;
           margin: 0;
+          flex-shrink: 0;
         }
 
         .step-icon {
-          font-size: 36px;
+          font-size: 48px;
           line-height: 1;
-          margin-top: 24px;
-          margin-bottom: 8px;
+          margin-bottom: 4px;
         }
 
         .step h4 {
-          font-size: 16px;
-          font-weight: 600;
-          margin-bottom: 6px;
+          font-size: 17px;
+          font-weight: 700;
+          margin-bottom: 10px;
           line-height: 1.3;
-          text-align: left;
+          text-align: center;
           color: var(--dark);
         }
 
         .step p {
-          font-size: 14px;
+          font-size: 15px;
           color: var(--text-light);
-          line-height: 1.5;
-          text-align: left;
+          line-height: 1.65;
+          text-align: center;
           font-weight: 500;
         }
 
@@ -994,8 +999,9 @@ export default function Home() {
           }
           .steps-grid::-webkit-scrollbar { display: none; }
           .step {
-            flex: 0 0 160px;
+            flex: 0 0 220px;
             scroll-snap-align: start;
+            min-height: auto;
           }
 
           /* Mobile: Horizontal snap-scroll for use-cases */
@@ -1165,37 +1171,37 @@ export default function Home() {
       {/* HOW IT WORKS */}
       <section className="how-it-works animate-section">
         <div className="how-it-works-inner">
-        <h2>Jak to działa</h2>
+        <h2>JAK TO DZIAŁA</h2>
         <div className="steps-grid">
           <div className="step">
             <span className="step-num">01</span>
-            <div className="step-icon">📱</div>
-            <h4>Zbliżenie</h4>
-            <p>Klient przybliża telefon do iBreloka.</p>
+            <div className="step-icon">⚙️</div>
+            <h4>Aktywujemy Twojego breloka</h4>
+            <p>Programujemy iBrelok linkiem do Twojej oferty, strony lub dowolnej treści marketingowej.</p>
           </div>
           <div className="step">
             <span className="step-num">02</span>
-            <div className="step-icon">🔗</div>
-            <h4>Odczyt</h4>
-            <p>Telefon natychmiast odczytuje sygnał NFC.</p>
+            <div className="step-icon">🎁</div>
+            <h4>Przekazujesz iBrelok klientowi</h4>
+            <p>Wręczasz praktyczny gadżet, który od razu buduje pozytywne skojarzenie z Twoją marką.</p>
           </div>
           <div className="step">
             <span className="step-num">03</span>
-            <div className="step-icon">🎯</div>
-            <h4>Akcja</h4>
-            <p>Na ekranie smartfona automatycznie wyświetla się Twoja strona, wizytówka lub oferta.</p>
+            <div className="step-icon">📱</div>
+            <h4>Klient zbliża iBrelok do telefonu</h4>
+            <p>Jedno zbliżenie iBreloka do smartfona - szybko, wygodnie i bez aplikacji.</p>
           </div>
           <div className="step">
             <span className="step-num">04</span>
-            <div className="step-icon">💾</div>
-            <h4>Zapis</h4>
-            <p>Klient zapisuje kontakt lub korzysta z przygotowanej oferty.</p>
+            <div className="step-icon">🌐</div>
+            <h4>Telefon otwiera Twoją treść</h4>
+            <p>Klient automatycznie trafia do Twojej oferty, promocji, formularza lub na dowolną wybraną stronę.</p>
           </div>
           <div className="step">
             <span className="step-num">05</span>
-            <div className="step-icon">📊</div>
-            <h4>Analiza</h4>
-            <p>System rejestruje ruch, dając Ci wgląd w statystyki i efekty.</p>
+            <div className="step-icon">📈</div>
+            <h4>Zyskujesz ruch, leady i sprzedaż</h4>
+            <p>Każde użycie iBreloka to mierzalny ruch, nowy lead i realne wsparcie Twojej sprzedaży oraz wizerunku marki.</p>
           </div>
         </div>
         </div>
