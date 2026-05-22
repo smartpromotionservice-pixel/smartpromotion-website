@@ -498,56 +498,62 @@ export default function Home() {
 
         .steps-grid {
           display: grid;
-          grid-template-columns: repeat(6, 1fr);
-          gap: 22px;
+          grid-template-columns: repeat(5, 1fr);
+          gap: 20px;
         }
 
         .step {
           background: #fff;
           border-radius: var(--r-lg);
-          padding: 32px 20px;
+          padding: 28px 20px 24px;
           border: 1px solid var(--border);
-          transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
-          min-height: 240px;
+          transition: border-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
           display: flex;
           flex-direction: column;
-          justify-content: center;
-          align-items: center;
+          justify-content: flex-start;
+          align-items: flex-start;
+          gap: 12px;
+          min-height: 200px;
+          position: relative;
         }
-        .step:hover { transform: translateY(-6px); box-shadow: 0 12px 32px rgba(0,0,0,0.12); }
+        .step:hover { 
+          border-color: var(--gold);
+          box-shadow: 0 6px 20px rgba(212,175,55,0.12);
+          transform: translateY(-3px);
+        }
 
         .step-num {
-          width: 40px;
-          height: 40px;
-          background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 50%, var(--gold-dark) 100%);
-          color: #fff;
-          border-radius: 50%;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          font-size: 16px;
+          font-size: 24px;
           font-weight: 700;
-          margin: 0 auto 18px;
+          color: var(--gold);
+          position: absolute;
+          top: 16px;
+          left: 16px;
+          margin: 0;
         }
 
         .step-icon {
-          font-size: 32px;
-          margin-bottom: 16px;
+          font-size: 36px;
+          line-height: 1;
+          margin-top: 24px;
+          margin-bottom: 8px;
         }
 
         .step h4 {
-          font-size: 15px;
+          font-size: 16px;
           font-weight: 600;
-          margin-bottom: 8px;
+          margin-bottom: 6px;
           line-height: 1.3;
-          text-align: center;
+          text-align: left;
+          color: var(--dark);
         }
 
         .step p {
           font-size: 14px;
           color: var(--text-light);
           line-height: 1.5;
-          text-align: center;
+          text-align: left;
+          font-weight: 500;
         }
 
         /* ─── SHAPES ─── */
@@ -747,21 +753,20 @@ export default function Home() {
         .reason-list li {
           display: flex;
           flex-direction: column;
-          align-items: flex-start;
-          justify-content: flex-start;
-          gap: 12px;
-          padding: 28px 20px 24px;
+          align-items: center;
+          justify-content: center;
+          gap: 11px;
+          padding: 31px 14px 27px;
           background: #fff;
           border-radius: var(--r-lg);
           border: 1px solid var(--border);
-          font-size: 14px;
+          font-size: 15px;
           font-weight: 500;
-          text-align: left;
-          line-height: 1.5;
+          text-align: center;
+          line-height: 1.35;
           transition: border-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
           cursor: default;
           color: var(--text);
-          min-height: 200px;
         }
         
         .reason-list li:hover {
@@ -771,11 +776,11 @@ export default function Home() {
         }
 
         .reason-list li strong {
-          font-weight: 700;
-          font-size: 16px;
+          font-weight: 600;
+          font-size: 15px;
           color: var(--dark);
           display: block;
-          margin-bottom: 8px;
+          margin-bottom: 4px;
           line-height: 1.3;
         }
 
@@ -1137,40 +1142,36 @@ export default function Home() {
         <h2>Jak to działa</h2>
         <div className="steps-grid">
           <div className="step">
-            <div className="step-num">1</div>
+            <span className="step-num">01</span>
             <div className="step-icon">📱</div>
-            <h4>Zbliż iBrelok do telefonu</h4>
-            <p>Wystarczy jedno zbli����enie breloka NFC do smartfona.</p>
+            <h4>Zbliżenie</h4>
+            <p>Klient przybliża telefon do iBreloka.</p>
           </div>
           <div className="step">
-            <div className="step-num">2</div>
+            <span className="step-num">02</span>
             <div className="step-icon">🔗</div>
-            <h4>Telefon otwiera treść</h4>
-            <p>Telefon automatycznie otwiera zaprogramowany link.</p>
+            <h4>Odczyt</h4>
+            <p>Telefon natychmiast odczytuje sygnał NFC.</p>
           </div>
           <div className="step">
-            <div className="step-num">3</div>
+            <span className="step-num">03</span>
             <div className="step-icon">🎯</div>
-            <h4>Klient trafia tam, gdzie chcesz</h4>
+            <h4>Akcja</h4>
+            <p>Na ekranie smartfona automatycznie wyświetla się Twoja strona, wizytówka lub oferta.</p>
+          </div>
             <p>Oferta, strona, social media, formularz, wideo i wiele więcej.</p>
           </div>
           <div className="step">
-            <div className="step-num">4</div>
-            <div className="step-icon">👤</div>
-            <h4>Klient podejmuje działanie</h4>
-            <p>Śledź zainteresowanie i konwertuj ruch na leady.</p>
+            <span className="step-num">04</span>
+            <div className="step-icon">💾</div>
+            <h4>Zapis</h4>
+            <p>Klient zapisuje kontakt lub korzysta z przygotowanej oferty.</p>
           </div>
           <div className="step">
-            <div className="step-num">5</div>
+            <span className="step-num">05</span>
             <div className="step-icon">📊</div>
-            <h4>Mierzysz efekty</h4>
-            <p>Analizuj statystyki i optymalizuj działania marketingowe.</p>
-          </div>
-          <div className="step">
-            <div className="step-num">6</div>
-            <div className="step-icon">🤝</div>
-            <h4>Budujesz relacje i jakość</h4>
-            <p>Bądź zawsze blisko klienta i zwiększaj sprzedaż.</p>
+            <h4>Analiza</h4>
+            <p>System rejestruje ruch, dając Ci wgląd w statystyki i efekty.</p>
           </div>
         </div>
         </div>
@@ -1238,6 +1239,7 @@ export default function Home() {
         <h2>Dlaczego warto</h2>
         <ul className="reason-list">
           <li><strong>Klient reklamuje markę</strong>Nosząc iBrelok codziennie przy sobie, klient staje się ambasadorem Twojej marki.</li>
+
           <li><strong>Kampania mierzalna</strong>Wiesz dokładnie, ile osób skorzystało z linku i jakie są wyniki.</li>
           <li><strong>Praktyczne użycie</strong>iBrelok to nie gadżet do szuflady – to codzienny przedmiot w kieszeni klienta.</li>
           <li><strong>Nowe leady</strong>Każdy rozdany iBrelok może stać się nowym leadem, klientem lub partnerem biznesowym.</li>
