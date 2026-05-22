@@ -22,7 +22,13 @@ export default function Home() {
           --r-sm: 8px;
         }
 
-        * { margin: 0; padding: 0; box-sizing: border-box; }
+        * { 
+          margin: 0; 
+          padding: 0; 
+          box-sizing: border-box;
+          word-break: break-word;
+          overflow-wrap: break-word;
+        }
 
         body {
           font-family: 'Outfit', sans-serif;
@@ -30,6 +36,8 @@ export default function Home() {
           background: var(--bg);
           line-height: 1.6;
           overflow-x: hidden;
+          word-break: break-word;
+          overflow-wrap: break-word;
         }
 
         /* ─── GLOBAL CONTAINER ─── */
@@ -164,23 +172,44 @@ export default function Home() {
           margin-bottom: 16px;
         }
 
-        .hero h1 {
-          font-family: 'Outfit', sans-serif;
-          font-size: 56px;
-          font-weight: 900;
-          line-height: 1.15;
-          letter-spacing: -0.02em;
-          color: var(--dark);
-          margin-bottom: 22px;
+        .hero-label {
+          font-size: 18px;
+          font-weight: 700;
+          line-height: 1.6;
+          color: var(--text);
+          margin-bottom: 36px;
+          letter-spacing: 0.02em;
         }
 
-        .hero h1 .accent { color: var(--gold); }
+        .hero h1 {
+          font-family: 'Outfit', sans-serif;
+          font-size: 32px;
+          font-weight: 700;
+          line-height: 1.6;
+          letter-spacing: 0em;
+          color: var(--dark);
+          margin-bottom: 0;
+          margin-top: 0;
+          padding: 0;
+        }
+
+        .hero h1 .accent { 
+          color: var(--gold);
+          font-weight: 900;
+          font-size: 36px;
+          display: block;
+          margin-top: 28px;
+          line-height: 1.5;
+          letter-spacing: -0.01em;
+        }
 
         .hero p {
           font-size: 17px;
           color: var(--text-light);
           max-width: 426px;
           line-height: 1.7;
+          word-break: break-word;
+          overflow-wrap: break-word;
         }
 
         .hero-image {
@@ -400,7 +429,20 @@ export default function Home() {
           letter-spacing: 0.06em;
           text-transform: uppercase;
           color: var(--text);
-          margin-bottom: 24px;
+          margin-bottom: 48px;
+          text-align: right;
+        }
+
+        /* Unified Section Header Style */
+        .section-header {
+          font-size: 18px;
+          font-weight: 700;
+          letter-spacing: 0.06em;
+          text-transform: uppercase;
+          color: var(--text);
+          margin-bottom: 48px;
+          text-align: right;
+          padding: 0;
         }
 
         .product-cards-wrapper {
@@ -454,10 +496,14 @@ export default function Home() {
 
         .how-it-works h2 {
           font-family: 'Outfit', sans-serif;
-          font-size: 36px;
+          font-size: 18px;
           font-weight: 700;
+          letter-spacing: 0.06em;
+          text-transform: uppercase;
+          color: var(--text);
           margin-bottom: 56px;
           text-align: right;
+          padding: 0;
         }
 
         .steps-grid {
@@ -528,10 +574,14 @@ export default function Home() {
 
         .shapes-section h2 {
           font-family: 'Outfit', sans-serif;
-          font-size: 36px;
+          font-size: 18px;
           font-weight: 700;
-          margin-bottom: 45px;
+          letter-spacing: 0.06em;
+          text-transform: uppercase;
+          color: var(--text);
+          margin-bottom: 56px;
           text-align: right;
+          padding: 0;
         }
 
         .shapes-grid {
@@ -625,12 +675,12 @@ export default function Home() {
         }
 
         .zastosowania h3 {
-          font-size: 15px;
-          font-weight: 600;
-          letter-spacing: 0.08em;
+          font-size: 18px;
+          font-weight: 700;
+          letter-spacing: 0.06em;
           text-transform: uppercase;
-          color: var(--text-light);
-          margin-bottom: 36px;
+          color: var(--text);
+          margin-bottom: 56px;
           text-align: right;
         }
 
@@ -680,31 +730,55 @@ export default function Home() {
 
         .dlaczego h2 {
           font-family: 'Outfit', sans-serif;
-          font-size: 29px;
+          font-size: 18px;
           font-weight: 700;
-          margin-bottom: 27px;
+          letter-spacing: 0.06em;
+          text-transform: uppercase;
+          color: var(--text);
+          margin-bottom: 56px;
           text-align: right;
+          padding: 0;
         }
 
-        .reason-list { list-style: none; }
-        .reason-list li {
-          display: flex;
-          align-items: flex-start;
-          gap: 14px;
-          font-size: 17px;
-          padding: 9px 0;
-          color: var(--text);
-          line-height: 1.5;
-          transition: transform 0.3s ease-in-out;
+        .reason-list { 
+          list-style: none; 
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 32px;
+          max-width: 100%;
         }
-        .reason-list li:hover { transform: translateX(4px); }
+        
+        .reason-list li {
+          background: #fff;
+          border: 1.5px solid var(--border);
+          border-radius: var(--r-lg);
+          padding: 32px;
+          min-height: 180px;
+          display: flex;
+          flex-direction: column;
+          justify-content: flex-start;
+          align-items: flex-start;
+          font-size: 16px;
+          line-height: 1.6;
+          color: var(--text);
+          transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        
+        .reason-list li:hover {
+          transform: translateY(-4px);
+          box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+        }
+
+        .reason-list li strong {
+          font-weight: 700;
+          font-size: 17px;
+          color: var(--dark);
+          display: block;
+          margin-bottom: 12px;
+        }
 
         .reason-list li::before {
-          content: '→';
-          color: var(--gold);
-          font-weight: 700;
-          flex-shrink: 0;
-          margin-top: 2px;
+          content: '';
         }
 
         /* ─── CONTACT ─── */
@@ -934,9 +1008,8 @@ export default function Home() {
       {/* HERO */}
       <section className="hero animate-section">
         <div className="hero-content">
-          <div className="hero-label"><strong>Zmieniamy zwykły gadżet reklamowy w efektywne narzędzie marketingu cyfrowego.</strong></div>
-          <h1>Firmy rozdają artykuły promocyjne. Większość ląduje zapomniana w szufladzie. Nikt ich nie pamięta.<br /><span className="accent">My nie oferujemy gadżetów. Oferujemy klientów.</span></h1>
-          <p></p>
+          <div className="hero-label">Zmieniamy zwykły gadżet reklamowy w efektywne narzędzie marketingu cyfrowego.</div>
+          <h1>Firmy rozdają artykuły promocyjne. Większość ląduje zapomniana w szufladzie. Nikt ich nie pamięta.<span className="accent">My nie oferujemy gadżetów. Oferujemy klientów.</span></h1>
         </div>
       <div className="hero-image hero-image-anim"></div>
       </section>
@@ -1161,11 +1234,11 @@ export default function Home() {
         <div className="dlaczego-inner">
         <h2>Dlaczego warto</h2>
         <ul className="reason-list">
-          <li><strong>Klient reklamuje markę</strong><br />Nosząc iBrelok codziennie przy sobie, klient staje się ambasadorem Twojej marki.</li>
-          <li>By kampania promująca Twoją markę była mierzalna.</li>
-          <li>By nie wydawałeś budżetu na gadżety, które nie przynoszą efektów.</li>
-          <li>Bo każdy rozdany iBrelok może stać się nowym leadem i klientem.</li>
-          <li>Bo to inwestycja marketingowa – to narzędzie, które zwiększa rozpoznawalność marki i sprzedaż.</li>
+          <li><strong>Klient reklamuje markę</strong>Nosząc iBrelok codziennie przy sobie, klient staje się ambasadorem Twojej marki.</li>
+          <li><strong>Kampania mierzalna</strong>Wiesz dokładnie, ile osób skorzystało z linku i jakie są wyniki.</li>
+          <li><strong>Praktyczne użycie</strong>iBrelok to nie gadżet do szuflady – to codzienny przedmiot w kieszeni klienta.</li>
+          <li><strong>Nowe leady</strong>Każdy rozdany iBrelok może stać się nowym leadem, klientem lub partnerem biznesowym.</li>
+          <li><strong>Inwestycja w markę</strong>Zwiększasz rozpoznawalność, budujesz zaufanie i wspierasz sprzedaż poprzez cyfrową komunikację.</li>
         </ul>
         </div>
       </section>
