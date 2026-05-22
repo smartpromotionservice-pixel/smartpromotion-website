@@ -431,18 +431,7 @@ export default function Home() {
           color: var(--text);
           margin-bottom: 48px;
           text-align: right;
-        }
-
-        /* Unified Section Header Style */
-        .section-header {
-          font-size: 18px;
-          font-weight: 700;
-          letter-spacing: 0.06em;
-          text-transform: uppercase;
-          color: var(--text);
-          margin-bottom: 48px;
-          text-align: right;
-          padding: 0;
+          margin-top: 0;
         }
 
         .product-cards-wrapper {
@@ -750,52 +739,43 @@ export default function Home() {
         .reason-list { 
           list-style: none; 
           display: grid;
-          grid-template-columns: repeat(6, 1fr);
-          gap: 24px;
+          grid-template-columns: repeat(5, 1fr);
+          gap: 20px;
           max-width: 100%;
         }
         
         .reason-list li {
-          background: #fff;
-          border: 1.5px solid var(--border);
-          border-radius: var(--r-lg);
-          padding: 36px;
-          min-height: 240px;
           display: flex;
           flex-direction: column;
-          justify-content: flex-start;
           align-items: flex-start;
-          font-size: 16px;
-          line-height: 1.6;
+          justify-content: flex-start;
+          gap: 12px;
+          padding: 28px 20px 24px;
+          background: #fff;
+          border-radius: var(--r-lg);
+          border: 1px solid var(--border);
+          font-size: 14px;
+          font-weight: 500;
+          text-align: left;
+          line-height: 1.5;
+          transition: border-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
+          cursor: default;
           color: var(--text);
-          transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
-          grid-column: span 3;
-        }
-        
-        .reason-list li:nth-child(1),
-        .reason-list li:nth-child(2) {
-          grid-column: span 3;
-          min-height: 220px;
-        }
-        
-        .reason-list li:nth-child(3),
-        .reason-list li:nth-child(4),
-        .reason-list li:nth-child(5) {
-          grid-column: span 2;
-          min-height: 220px;
+          min-height: 200px;
         }
         
         .reason-list li:hover {
-          transform: translateY(-4px);
-          box-shadow: 0 12px 32px rgba(0,0,0,0.12);
+          border-color: var(--gold);
+          box-shadow: 0 6px 20px rgba(212,175,55,0.12);
+          transform: translateY(-3px);
         }
 
         .reason-list li strong {
           font-weight: 700;
-          font-size: 18px;
+          font-size: 16px;
           color: var(--dark);
           display: block;
-          margin-bottom: 16px;
+          margin-bottom: 8px;
           line-height: 1.3;
         }
 
