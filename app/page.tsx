@@ -14,8 +14,8 @@ export default function Home() {
           --text: #333333;
           --text-light: #666666;
           --bg: #FBFBFD;
-          --bg-soft: #FFFFFF;
-          --bg-card: #FBFBFD;
+          --bg-soft: #FBFBFD;
+          --bg-card: #FFFFFF;
           --border: #e8e4df;
           --r-lg: 24px;
           --r-md: 16px;
@@ -83,7 +83,7 @@ export default function Home() {
 
         /* ─── NAV ─── */
         nav {
-          background: #fff;
+          background: var(--bg);
           position: sticky;
           top: 0;
           z-index: 100;
@@ -228,7 +228,7 @@ export default function Home() {
         }
 
         .section-poznaj {
-          background: #fff;
+          background: var(--bg-card);
           border: 1.5px solid var(--border);
           border-radius: var(--r-lg);
           padding: 56px 56px;
@@ -450,7 +450,7 @@ export default function Home() {
           border: 1.5px solid var(--border);
           border-radius: var(--r-lg);
           padding: 32px 40px;
-          background: #fff;
+          background: var(--bg-card);
           transition: box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
         }
         .product-card:hover { 
@@ -526,7 +526,7 @@ export default function Home() {
         }
 
         .step {
-          background: #FDF9F3;
+          background: var(--bg-card);
           border-radius: var(--r-lg);
           padding: 40px 28px;
           border: 1.5px solid var(--border);
@@ -729,7 +729,7 @@ export default function Home() {
           justify-content: center;
           gap: 11px;
           padding: 31px 14px 27px;
-          background: #fff;
+          background: var(--bg-card);
           border-radius: var(--r-lg);
           border: 1px solid var(--border);
           font-size: 15px;
