@@ -846,7 +846,7 @@ export default function Home() {
         }
         
         .reason-list li::before {
-          content: counter(item, decimal-leading-zero);
+          content: counter(item, decimal);
           position: absolute;
           left: 0;
           top: 28px;
