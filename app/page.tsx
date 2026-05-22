@@ -262,7 +262,7 @@ export default function Home() {
         .poznaj-wrapper {
           max-width: 1400px;
           margin: 0 auto;
-          padding: 0 54px 68px;
+          padding: 56px 54px 56px;
         }
 
         .section-poznaj {
@@ -1091,10 +1091,13 @@ export default function Home() {
             grid-template-columns: 1fr;
             padding: 30px;
           }
-          .benefits-strip-inner {
-            padding: 40px 24px;
-            grid-template-columns: 1fr 1fr;
-          }
+        .benefits-strip-inner {
+          padding: 56px 54px;
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 56px;
+          align-items: center;
+        }
           .section-label { padding: 0 24px; margin-bottom: 16px; }
           .product-cards-wrapper { padding: 0 24px; margin-bottom: 40px; }
           .product-card {
