@@ -457,6 +457,7 @@ export default function Home() {
           font-size: 36px;
           font-weight: 700;
           margin-bottom: 56px;
+          text-align: right;
         }
 
         .steps-grid {
@@ -530,6 +531,7 @@ export default function Home() {
           font-size: 36px;
           font-weight: 700;
           margin-bottom: 45px;
+          text-align: right;
         }
 
         .shapes-grid {
@@ -629,6 +631,7 @@ export default function Home() {
           text-transform: uppercase;
           color: var(--text-light);
           margin-bottom: 36px;
+          text-align: right;
         }
 
         .use-cases {
@@ -680,6 +683,7 @@ export default function Home() {
           font-size: 29px;
           font-weight: 700;
           margin-bottom: 27px;
+          text-align: right;
         }
 
         .reason-list { list-style: none; }
@@ -930,9 +934,9 @@ export default function Home() {
       {/* HERO */}
       <section className="hero animate-section">
         <div className="hero-content">
-          <div className="hero-label">iBrelok</div>
-          <h1>Zwykły gadżet.<br /><span className="accent">Niezwykłe możliwości.</span></h1>
-          <p>iBrelok to inteligentny brelok NFC, który jednym zbliżeniem prowadzi klienta do Twojej oferty, strony, social mediów, wideo, kontaktu lub kampanii.</p>
+          <div className="hero-label"><strong>Zmieniamy zwykły gadżet reklamowy w efektywne narzędzie marketingu cyfrowego.</strong></div>
+          <h1>Firmy rozdają artykuły promocyjne. Większość ląduje zapomniana w szufladzie. Nikt ich nie pamięta.<br /><span className="accent">My nie oferujemy gadżetów. Oferujemy klientów.</span></h1>
+          <p></p>
         </div>
       <div className="hero-image hero-image-anim"></div>
       </section>
@@ -942,13 +946,17 @@ export default function Home() {
         <div className="section-poznaj">
           <div>
             <h2>Poznaj iBrelok</h2>
-            <p>Nowoczesny brelok NFC, który łączy branding z technologią i marketingiem cyfrowym.</p>
+            <p>iBrelok to innowacyjne rozwiązanie łączące gadżet reklamowy z technologią, marketingiem cyfrowym i funkcją praktyczną dla firmy i klienta.</p>
             <ul className="check-list">
-              <li>Technologia NFC – działa natychmiast</li>
-              <li>Dowolny kształt i personalizacja</li>
-              <li>Wytrzymały i elegancki design</li>
-              <li>Idealny do kampanii marketingowych</li>
-              <li>Mierzalne efekty i nowe leady</li>
+              <li>Technologia NFC — natychmiastowe działanie po zbliżeniu do telefonu</li>
+              <li>Połączenie funkcji marketingowej z praktycznym codziennym użyciem</li>
+              <li>Nowoczesny sposób budowania rozpoznawalności marki</li>
+              <li>Skuteczne narzędzie do promocji, sprzedaży i komunikacji</li>
+              <li>Szybki dostęp do ofert, katalogów, social mediów i formularzy</li>
+              <li>Personalizowany produkt dopasowany do identyfikacji firmy</li>
+              <li>Mierzalny ruch, nowe leady i realne wsparcie sprzedaży</li>
+              <li>Dowolny kształt, kolor i personalizacja pod markę</li>
+              <li>Jeden brelok, dwa światy — komunikacja firmowa i prywatna</li>
             </ul>
           </div>
           <div className="video-thumb">
@@ -969,7 +977,7 @@ export default function Home() {
         <div className="benefits-strip-inner">
         <div className="benefit-headline">
           <h2>iBrelok zmienia sposób, w jaki marki nawiązują relacje z klientami.</h2>
-          <p>To nie tylko gadżet. To narzędzie sprzedażowe, marketingowe i brandingowe, które generuje ruch, leady i realne wyniki.</p>
+          <p>To narzędzie sprzedażowe, marketingowe i brandingowe, które generuje realne wyniki - ruch, leady i sprzedaż.</p>
         </div>
         <div className="benefit-item">
           <div className="benefit-icon">
@@ -981,7 +989,7 @@ export default function Home() {
               <path d="M30 14l4 4" stroke="#D4AF37" strokeWidth="1.5" strokeLinecap="round" />
             </svg>
           </div>
-          <h4>Generuje ruch i leady</h4>
+          <h4>Generuje ruch</h4>
           <p>Klient przyciąga iBrelokowi ruch tam, gdzie chcesz.</p>
         </div>
         <div className="benefit-item">
@@ -993,7 +1001,7 @@ export default function Home() {
               <path d="M8 26l12-8 8 6 12-14" stroke="#D4AF37" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </div>
-          <h4>Buduje wizerunek marki</h4>
+          <h4>Buduje wizerunek</h4>
           <p>Innowacyjny prezent – nowoczesny wizerunek Twojej firmy.</p>
         </div>
         <div className="benefit-item">
@@ -1006,13 +1014,13 @@ export default function Home() {
             </svg>
           </div>
           <h4>Mierzalne efekty</h4>
-          <p>Wiesz, ilu klientów zainteresowało się Twoją ofertą i przyniosło wyniki.</p>
+          <p>Wiesz, ilu klientów zainteresowało się Twoją ofertą.</p>
         </div>
         </div>
       </section>
 
       {/* PRODUCT VERSIONS */}
-      <div className="section-label animate-section">Wersje produktu</div>
+      <div className="section-label animate-section"><strong>Produkt</strong></div>
 
       <div className="product-cards-wrapper animate-section">
       <div className="product-card">
@@ -1023,8 +1031,9 @@ export default function Home() {
             <li>1 aktywny link (ustawiony przez firmę)</li>
             <li>Logo firmy z obu stron</li>
             <li>Dowolny kształt i wielkość</li>
-            <li>Zabezpieczenie żywicą</li>
-            <li>Łańcuszek i ring metalowy</li>
+            <li>Zabezpieczenie żywicą z obu stron</li>
+            <li>Łańcuszek, ring – metal</li>
+            <li>obwódka plastikowa w różnych kolorach</li>
           </ul>
         </div>
       </div>
@@ -1035,10 +1044,12 @@ export default function Home() {
           <div className="sub">2 chipy NFC</div>
           <ul className="check-list">
             <li>2 aktywne linki (firma + klient)</li>
-            <li>Link firmowy + link prywatny</li>
+            <li>Logo firmy z jednej strony, dowolny obrazek z drugiej</li>
             <li>Możliwość zmiany linku przez klienta</li>
-            <li>Logo firmy z jednej strony</li>
-            <li>Idealny do networkingu i social media</li>
+            <li>Dowolny kształt i wielkość</li>
+            <li>Zabezpieczenie żywicą z obu stron</li>
+            <li>Łańcuszek, ring – metal</li>
+            <li>obwódka plastikowa w różnych kolorach</li>
           </ul>
         </div>
       </div>
@@ -1047,7 +1058,7 @@ export default function Home() {
       {/* HOW IT WORKS */}
       <section className="how-it-works animate-section">
         <div className="how-it-works-inner">
-        <h2>Jak to działa?</h2>
+        <h2>Jak to działa</h2>
         <div className="steps-grid">
           <div className="step">
             <div className="step-num">1</div>
@@ -1092,7 +1103,7 @@ export default function Home() {
       {/* SHAPES */}
       <section className="shapes-section animate-section">
         <div className="shapes-section-inner">
-        <h2>Dowolne kształty i wielkości</h2>
+        <h2>Dowolne kształty, wielkości i kolory</h2>
         <div className="shapes-grid">
           <div className="shape-item">⭕</div>
           <div className="shape-item">🔶</div>
@@ -1107,7 +1118,7 @@ export default function Home() {
       {/* TOOLS */}
       <section className="tools-section animate-section">
         <div className="tools-section-inner">
-        <h2><span>iBrelok</span> to narzędzie, które pracuje dla Ciebie.</h2>
+        <h2><strong><span style={{color: '#1a1a1a'}}>iBrelok</span> to narzędzie, które pracuje dla Ciebie.</strong></h2>
         <div className="tools-grid">
           <div className="tool-item">
             <div className="icon">💼</div>
@@ -1131,15 +1142,15 @@ export default function Home() {
       {/* ZASTOSOWANIA */}
       <section className="zastosowania animate-section">
         <div className="zastosowania-inner">
-        <h3>Zastosowania</h3>
+        <h3>Dla Kogo</h3>
         <div className="use-cases">
-          <div className="use-case"><span className="icon">🎪</span>Eventy<br />i targi</div>
-          <div className="use-case"><span className="icon">🎓</span>Konferencje<br />i szkolenia</div>
-          <div className="use-case"><span className="icon">🎁</span>Programy<br />lojalnościowe</div>
-          <div className="use-case"><span className="icon">🍽️</span>Restauracje<br />i hotele</div>
-          <div className="use-case"><span className="icon">🛍️</span>Sprzedaż<br />i usługi</div>
-          <div className="use-case"><span className="icon">⚽</span>Kluby<br />sportowe</div>
-          <div className="use-case"><span className="icon">🛒</span>E-commerce<br />i retail</div>
+          <div className="use-case"><span className="icon">🏢</span>Firmy i<br />korporacje</div>
+          <div className="use-case"><span className="icon">🏛️</span>Miejsca<br />publiczne</div>
+          <div className="use-case"><span className="icon">🛒</span>e-commerce<br />i retail</div>
+          <div className="use-case"><span className="icon">🎓</span>instytucje<br />kultury i edukacji</div>
+          <div className="use-case"><span className="icon">❤️</span>fundacje i<br />stowarzyszenia</div>
+          <div className="use-case"><span className="icon">🎉</span>Eventy, imprezy,<br />wydarzenia</div>
+          <div className="use-case"><span className="icon">🎪</span>Targi, wystawy<br />i konferencje</div>
           <div className="use-case"><span className="icon">✦</span>I wiele<br />więcej</div>
         </div>
         </div>
@@ -1148,9 +1159,9 @@ export default function Home() {
       {/* DLACZEGO */}
       <section className="dlaczego animate-section">
         <div className="dlaczego-inner">
-        <h2>Dlaczego warto?</h2>
+        <h2>Dlaczego warto</h2>
         <ul className="reason-list">
-          <li>By Twój klient reklamował Twoją markę nocą i w dzień.</li>
+          <li><strong>Klient reklamuje markę</strong><br />Nosząc iBrelok codziennie przy sobie, klient staje się ambasadorem Twojej marki.</li>
           <li>By kampania promująca Twoją markę była mierzalna.</li>
           <li>By nie wydawałeś budżetu na gadżety, które nie przynoszą efektów.</li>
           <li>Bo każdy rozdany iBrelok może stać się nowym leadem i klientem.</li>
@@ -1166,7 +1177,7 @@ export default function Home() {
           <h2>Skontaktuj się z nami</h2>
           <ul className="contact-info">
             <li><span className="ci">✉️</span> biuro@smartpromotion.pl</li>
-            <li><span className="ci">📞</span> +48 123 456 789</li>
+            <li><span className="ci">📞</span> +48 690 006 698</li>
             <li><span className="ci">📍</span> Warszawa</li>
           </ul>
         </div>
