@@ -1159,8 +1159,6 @@ export default function Home() {
             <h4>Akcja</h4>
             <p>Na ekranie smartfona automatycznie wyświetla się Twoja strona, wizytówka lub oferta.</p>
           </div>
-            <p>Oferta, strona, social media, formularz, wideo i wiele więcej.</p>
-          </div>
           <div className="step">
             <span className="step-num">04</span>
             <div className="step-icon">💾</div>
