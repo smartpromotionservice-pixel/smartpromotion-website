@@ -147,7 +147,7 @@ export default function Home() {
           align-items: center;
           justify-content: center;
           min-height: auto;
-          padding: 80px 54px 64px;
+          padding: 60px 54px 48px;
           gap: 0;
           position: relative;
           overflow: hidden;
@@ -164,14 +164,24 @@ export default function Home() {
           border-radius: 50%;
         }
 
+        .hero-content {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 0;
+          position: relative;
+          z-index: 1;
+          width: 100%;
+        }
+
   .hero-label {
-  font-size: 42px;
+  font-size: 36px;
   font-weight: 700;
-  line-height: 1.15;
+  line-height: 1.2;
   color: var(--dark);
-  margin-bottom: 20px;
+  margin-bottom: 16px;
   letter-spacing: -0.01em;
-  max-width: 900px;
+  max-width: 950px;
   text-align: center;
   }
   
@@ -181,35 +191,35 @@ export default function Home() {
   }
   
   .hero-description {
-  font-size: 22px;
+  font-size: 18px;
   font-weight: 400;
-  line-height: 1.75;
+  line-height: 1.7;
   color: var(--text-light);
-  margin-bottom: 12px;
+  margin-bottom: 8px;
   letter-spacing: 0em;
   max-width: 700px;
   text-align: center;
   }
   
   .hero-statement {
-  font-size: 32px;
+  font-size: 28px;
   font-weight: 700;
   line-height: 1.3;
   color: var(--dark);
-  margin-top: 12px;
+  margin-top: 8px;
   letter-spacing: -0.01em;
   max-width: 700px;
   text-align: center;
   }
   
   .hero-statement .accent-text {
-    font-size: 32px;
+    font-size: 28px;
     color: var(--dark);
     font-weight: 700;
   }
   
   .hero-statement .gold-text {
-    font-size: 32px;
+    font-size: 28px;
     color: var(--dark);
     font-weight: 700;
   }
@@ -1109,20 +1119,23 @@ export default function Home() {
         @media (max-width: 900px) {
           .nav-inner { padding: 16px 24px; }
           .hero {
-            padding: 60px 24px 48px;
+            padding: 48px 24px 40px;
           }
           .hero-label {
-            font-size: 32px;
+            font-size: 28px;
             line-height: 1.2;
             max-width: 100%;
+            margin-bottom: 12px;
           }
           .hero-description {
             font-size: 16px;
             max-width: 100%;
+            margin-bottom: 6px;
           }
           .hero-statement {
-            font-size: 24px;
+            font-size: 22px;
             max-width: 100%;
+            margin-top: 6px;
           }
           .hero h1 { font-size: 36px; }
           .poznaj-wrapper { padding: 0 24px 40px; }
