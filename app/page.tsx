@@ -882,7 +882,7 @@ export default function Home() {
           letter-spacing: 0.06em;
           color: var(--text);
           margin-bottom: 50px;
-          text-align: left;
+          text-align: right;
           padding: 0;
           margin-top: 0;
         }
@@ -891,7 +891,7 @@ export default function Home() {
           list-style: none;
           display: flex;
           flex-direction: column;
-          gap: 24px;
+          gap: 32px;
           max-width: 100%;
           counter-reset: item;
         }
@@ -904,11 +904,8 @@ export default function Home() {
           background: transparent;
           border-radius: 0;
           border: none;
-          font-size: 15px;
-          font-weight: 400;
           text-align: left;
           line-height: 1.6;
-          transition: none;
           cursor: default;
           color: var(--text);
           counter-increment: item;
@@ -921,8 +918,8 @@ export default function Home() {
         
         .reason-list li::before {
           content: '→';
-          width: 20px;
-          height: auto;
+          width: 16px;
+          height: 20px;
           display: flex;
           align-items: center;
           justify-content: center;
@@ -934,22 +931,44 @@ export default function Home() {
           color: var(--gold);
           flex-shrink: 0;
           margin-top: 2px;
+          transition: transform 250ms ease-out, color 250ms ease-out;
         }
 
-        .reason-list li strong {
+        .reason-list li:hover::before {
+          transform: translateX(4px);
+          color: var(--gold);
+        }
+
+        .reason-list li:hover .reason-title {
+          opacity: 0.9;
+        }
+
+        .reason-list li:hover .reason-description {
+          opacity: 0.85;
+        }
+
+        .reason-content {
+          display: flex;
+          flex-direction: column;
+          gap: 6px;
+          flex: 1;
+        }
+
+        .reason-title {
           font-weight: 600;
           font-size: 15px;
           color: var(--text);
-          display: inline;
-          line-height: 1.6;
+          line-height: 1.5;
           word-break: break-word;
+          transition: opacity 250ms ease-out;
         }
         
-        .reason-list li span {
+        .reason-description {
           color: var(--text-light);
           font-weight: 400;
-          line-height: 1.6;
-          display: none;
+          font-size: 13px;
+          line-height: 1.5;
+          transition: opacity 250ms ease-out;
         }
         
         .reason-list li:hover {
@@ -1413,11 +1432,36 @@ export default function Home() {
         <div className="dlaczego-inner">
         <h2>Dlaczego warto</h2>
   <ul className="reason-list">
-  <li><strong>Klient reklamuje markę</strong></li>
-  <li><strong>Mierzalna kampania</strong></li>
-  <li><strong>Realny ruch</strong></li>
-  <li><strong>Każdy iBrelok to lead</strong></li>
-  <li><strong>Narzędzie sprzedażowe</strong></li>
+  <li>
+    <div className="reason-content">
+      <div className="reason-title">Klient reklamuje markę</div>
+      <div className="reason-description">Nosząc iBrelok codziennie przy sobie, klient staje się ambasadorem Twojej marki.</div>
+    </div>
+  </li>
+  <li>
+    <div className="reason-content">
+      <div className="reason-title">Mierzalna kampania</div>
+      <div className="reason-description">Kampania z gadżetami reklamowymi staje się możliwa do analizy.</div>
+    </div>
+  </li>
+  <li>
+    <div className="reason-content">
+      <div className="reason-title">Realny ruch</div>
+      <div className="reason-description">Inwestycja w promocję, która generuje realny ruch na Twojej stronie lub w sklepie.</div>
+    </div>
+  </li>
+  <li>
+    <div className="reason-content">
+      <div className="reason-title">Każdy iBrelok to lead</div>
+      <div className="reason-description">Każdy rozdany iBrelok może stać się nowym leadem i potencjalnym klientem.</div>
+    </div>
+  </li>
+  <li>
+    <div className="reason-content">
+      <div className="reason-title">Narzędzie sprzedażowe</div>
+      <div className="reason-description">To nie koszt marketingowy, to narzędzie zwiększające rozpoznawalność i sprzedaż.</div>
+    </div>
+  </li>
   </ul>
         </div>
       </section>
