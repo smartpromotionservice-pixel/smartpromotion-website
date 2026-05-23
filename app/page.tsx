@@ -636,8 +636,8 @@ export default function Home() {
           justify-content: flex-start;
           align-items: center;
           text-align: center;
-          gap: 16px;
-          min-height: 340px;
+          gap: 12px;
+          min-height: 580px;
           position: relative;
         }
         
@@ -670,12 +670,12 @@ export default function Home() {
         .step-icon {
           font-size: 44px;
           line-height: 1;
-          margin-bottom: 32px;
+          margin-bottom: 8px;
           display: flex;
           justify-content: center;
           align-items: center;
-          height: 340px;
-          width: 340px;
+          height: 160px;
+          width: 160px;
           margin-left: auto;
           margin-right: auto;
         }
@@ -689,10 +689,11 @@ export default function Home() {
         .step h4 {
           font-size: 17px;
           font-weight: 700;
-          margin-bottom: 8px;
+          margin-bottom: 6px;
           line-height: 1.4;
           text-align: center;
           color: var(--dark);
+          margin-top: 4px;
         }
 
         .step p {
@@ -708,60 +709,28 @@ export default function Home() {
           transform: translateY(-4px);
         }
 
-        .step-num {
-          width: auto;
-          height: auto;
-          border: none;
-          border-radius: 0;
-          display: inline;
-          align-items: flex-start;
-          justify-content: flex-start;
-          font-size: 18px;
-          font-weight: 700;
-          color: var(--gold);
-          margin: 0;
-          flex-shrink: 0;
-          position: absolute;
-          top: 20px;
-          left: 20px;
-          background: transparent;
-          line-height: 1;
-        }
+        /* ─── RESPONSIVE ─── */
+        @media (max-width: 900px) {
+          .step {
+            min-height: 480px;
+            gap: 10px;
+          }
 
-        .step-icon {
-          font-size: 48px;
-          line-height: 1;
-          margin-bottom: 24px;
-          display: flex;
-          justify-content: center;
-          align-items: center;
-          height: 200px;
-          width: 200px;
-          margin-left: auto;
-          margin-right: auto;
-        }
+          .step-icon {
+            height: 120px;
+            width: 120px;
+            margin-bottom: 4px;
+          }
 
-        .step-icon img {
-          width: 100%;
-          height: 100%;
-          object-fit: contain;
-        }
+          .step h4 {
+            margin-bottom: 4px;
+            margin-top: 2px;
+          }
 
-        .step h4 {
-          font-size: 17px;
-          font-weight: 700;
-          margin-bottom: 10px;
-          line-height: 1.3;
-          text-align: center;
-          color: var(--dark);
-        }
-
-        .step p {
-          font-size: 15px;
-          color: var(--text-light);
-          line-height: 1.65;
-          text-align: center;
-          font-weight: 500;
+          .steps-grid {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+          }
         }
 
         /* ─── SHAPES ─── */
