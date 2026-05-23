@@ -171,7 +171,7 @@ export default function Home() {
   color: var(--dark);
   margin-bottom: 24px;
   letter-spacing: -0.01em;
-  max-width: 720px;
+  max-width: 800px;
   text-align: center;
   }
   
@@ -181,13 +181,13 @@ export default function Home() {
   }
   
   .hero-description {
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 400;
-  line-height: 1.7;
+  line-height: 1.8;
   color: var(--text-light);
   margin-bottom: 24px;
   letter-spacing: 0em;
-  max-width: 600px;
+  max-width: 650px;
   text-align: center;
   }
   
