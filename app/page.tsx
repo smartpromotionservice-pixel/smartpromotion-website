@@ -142,13 +142,12 @@ export default function Home() {
         .hero {
           max-width: 1400px;
           margin: 0 auto;
-          display: flex;
-          flex-direction: column;
+          display: grid;
+          grid-template-columns: 1fr 1fr;
           align-items: center;
-          justify-content: center;
           min-height: auto;
           padding: 60px 54px 48px;
-          gap: 0;
+          gap: 64px;
           position: relative;
           overflow: hidden;
         }
@@ -167,7 +166,7 @@ export default function Home() {
         .hero-content {
           display: flex;
           flex-direction: column;
-          align-items: center;
+          align-items: flex-start;
           gap: 0;
           position: relative;
           z-index: 1;
@@ -181,8 +180,8 @@ export default function Home() {
   color: var(--dark);
   margin-bottom: 16px;
   letter-spacing: -0.01em;
-  max-width: 950px;
-  text-align: center;
+  max-width: 100%;
+  text-align: left;
   }
   
   .hero-label .accent-text {
@@ -197,8 +196,8 @@ export default function Home() {
   color: var(--text-light);
   margin-bottom: 8px;
   letter-spacing: 0em;
-  max-width: 700px;
-  text-align: center;
+  max-width: 100%;
+  text-align: left;
   }
   
   .hero-statement {
@@ -208,8 +207,8 @@ export default function Home() {
   color: var(--dark);
   margin-top: 8px;
   letter-spacing: -0.01em;
-  max-width: 700px;
-  text-align: center;
+  max-width: 100%;
+  text-align: left;
   }
   
   .hero-statement .accent-text {
@@ -258,16 +257,37 @@ export default function Home() {
         }
 
         .hero-image {
-          display: none;
+          display: flex;
           justify-content: center;
           align-items: center;
-          margin-top: 64px;
+          width: 100%;
+          height: 500px;
+          background: linear-gradient(135deg, rgba(255,255,255,0.4) 0%, rgba(255,255,255,0.2) 100%);
+          border: 1px solid rgba(212, 175, 55, 0.15);
+          border-radius: 20px;
+          backdrop-filter: blur(10px);
+          position: relative;
+          overflow: hidden;
+        }
+
+        .hero-image::before {
+          content: '';
+          position: absolute;
+          top: -50%;
+          right: -50%;
+          width: 400px;
+          height: 400px;
+          background: radial-gradient(circle, rgba(212,175,55,0.1) 0%, transparent 70%);
+          border-radius: 50%;
         }
 
         .hero-image svg {
-          max-width: 314px;
-          filter: drop-shadow(0 20px 40px rgba(0,0,0,0.2));
+          max-width: 100%;
+          height: auto;
+          filter: drop-shadow(0 20px 40px rgba(0,0,0,0.08));
           animation: float 4s ease-in-out infinite;
+          position: relative;
+          z-index: 1;
         }
 
         @keyframes float {
@@ -1119,7 +1139,12 @@ export default function Home() {
         @media (max-width: 900px) {
           .nav-inner { padding: 16px 24px; }
           .hero {
+            grid-template-columns: 1fr;
+            gap: 40px;
             padding: 48px 24px 40px;
+          }
+          .hero-image {
+            height: 350px;
           }
           .hero-label {
             font-size: 28px;
