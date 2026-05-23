@@ -142,12 +142,13 @@ export default function Home() {
         .hero {
           max-width: 1400px;
           margin: 0 auto;
-          display: grid;
-          grid-template-columns: 1fr 1fr;
-          min-height: auto;
+          display: flex;
+          flex-direction: column;
           align-items: center;
-          padding: 56px 54px 48px;
-          gap: 45px;
+          justify-content: center;
+          min-height: auto;
+          padding: 80px 54px 64px;
+          gap: 0;
           position: relative;
           overflow: hidden;
         }
@@ -164,18 +165,19 @@ export default function Home() {
         }
 
   .hero-label {
-  font-size: 31px;
+  font-size: 42px;
   font-weight: 700;
-  line-height: 1.5;
+  line-height: 1.2;
   color: var(--dark);
-  margin-bottom: 28px;
+  margin-bottom: 24px;
   letter-spacing: -0.01em;
-  max-width: 580px;
+  max-width: 720px;
+  text-align: center;
   }
   
   .hero-label .accent-text {
     color: var(--gold);
-    font-weight: 600;
+    font-weight: 700;
   }
   
   .hero-description {
@@ -183,30 +185,32 @@ export default function Home() {
   font-weight: 400;
   line-height: 1.7;
   color: var(--text-light);
-  margin-bottom: 36px;
+  margin-bottom: 24px;
   letter-spacing: 0em;
-  max-width: 520px;
+  max-width: 600px;
+  text-align: center;
   }
   
   .hero-statement {
-  font-size: 31px;
+  font-size: 32px;
   font-weight: 700;
-  line-height: 1.5;
+  line-height: 1.3;
   color: var(--dark);
-  margin-top: 16px;
+  margin-top: 0;
   letter-spacing: -0.01em;
-  max-width: 520px;
+  max-width: 700px;
+  text-align: center;
   }
   
   .hero-statement .accent-text {
-    font-size: 31px;
+    font-size: 32px;
     color: var(--dark);
     font-weight: 700;
   }
   
   .hero-statement .gold-text {
-    font-size: 31px;
-    color: var(--dark);
+    font-size: 32px;
+    color: var(--gold);
     font-weight: 700;
   }
   
@@ -214,12 +218,13 @@ export default function Home() {
   font-family: 'Outfit', sans-serif;
   font-size: 30px;
   font-weight: 700;
-  line-height: 1.5;
+  line-height: 1.3;
   letter-spacing: 0em;
   color: var(--dark);
   margin-bottom: 0;
   margin-top: 0;
   padding: 0;
+  text-align: center;
   }
   
   .hero h1 .accent {
@@ -228,23 +233,25 @@ export default function Home() {
   font-size: 34px;
   display: block;
   margin-top: 20px;
-  line-height: 1.4;
+  line-height: 1.3;
   letter-spacing: -0.01em;
   }
 
         .hero p {
           font-size: 17px;
           color: var(--text-light);
-          max-width: 426px;
+          max-width: 600px;
           line-height: 1.7;
           word-break: break-word;
           overflow-wrap: break-word;
+          text-align: center;
         }
 
         .hero-image {
-          display: flex;
-          justify-content: flex-end;
+          display: none;
+          justify-content: center;
           align-items: center;
+          margin-top: 64px;
         }
 
         .hero-image svg {
@@ -1102,8 +1109,20 @@ export default function Home() {
         @media (max-width: 900px) {
           .nav-inner { padding: 16px 24px; }
           .hero {
-            grid-template-columns: 1fr;
-            padding: 40px 24px 30px;
+            padding: 60px 24px 48px;
+          }
+          .hero-label {
+            font-size: 32px;
+            line-height: 1.2;
+            max-width: 100%;
+          }
+          .hero-description {
+            font-size: 16px;
+            max-width: 100%;
+          }
+          .hero-statement {
+            font-size: 24px;
+            max-width: 100%;
           }
           .hero h1 { font-size: 36px; }
           .poznaj-wrapper { padding: 0 24px 40px; }
