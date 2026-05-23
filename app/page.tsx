@@ -1364,12 +1364,12 @@ export default function Home() {
         <div className="shapes-section-inner">
         <h2>Dowolne kształty, wielkości i kolory</h2>
         <div className="shapes-grid">
-          <div className="shape-item">⭕</div>
-          <div className="shape-item">🔶</div>
+          <div className="shape-item">●</div>
+          <div className="shape-item">◆</div>
           <div className="shape-item">▭</div>
-          <div className="shape-item">❤️</div>
-          <div className="shape-item">🏠</div>
-          <div className="shape-item">🔷</div>
+          <div className="shape-item">♡</div>
+          <div className="shape-item">⌂</div>
+          <div className="shape-item">◇</div>
         </div>
         </div>
       </section>
@@ -1380,17 +1380,17 @@ export default function Home() {
         <h2><strong>iBrelok to narzędzie, które pracuje dla Ciebie.</strong></h2>
         <div className="tools-grid">
           <div className="tool-item">
-            <div className="icon">💼</div>
+            <div className="icon">◉</div>
             <h4>Narzędzie sprzedażowe</h4>
             <p>Prowadzi klienta bezpośrednio do oferty, promocji, kontaktu, formularza czy katalogu.</p>
           </div>
           <div className="tool-item">
-            <div className="icon">📣</div>
+            <div className="icon">△</div>
             <h4>Narzędzie marketingowe</h4>
             <p>Zwiększa zainteresowanie ofertą, generuje ruch, nowe leady i zasięgi.</p>
           </div>
           <div className="tool-item">
-            <div className="icon">🏷️</div>
+            <div className="icon">◆</div>
             <h4>Narzędzie brandingowe</h4>
             <p>Klient ma Twoje logo przy sobie – staje się nośnikiem Twojej marki.</p>
           </div>
@@ -1403,13 +1403,13 @@ export default function Home() {
         <div className="zastosowania-inner">
         <h3>Dla kogo</h3>
         <div className="use-cases">
-          <div className="use-case"><span className="icon">🏢</span>Firmy i<br />korporacje</div>
-          <div className="use-case"><span className="icon">🏛️</span>Miejsca<br />publiczne</div>
-          <div className="use-case"><span className="icon">🛒</span>e-commerce<br />i retail</div>
-          <div className="use-case"><span className="icon">🎓</span>instytucje<br />kultury i edukacji</div>
-          <div className="use-case"><span className="icon">❤️</span>fundacje i<br />stowarzyszenia</div>
-          <div className="use-case"><span className="icon">🎉</span>Eventy, imprezy,<br />wydarzenia</div>
-          <div className="use-case"><span className="icon">🎪</span>Targi, wystawy<br />i konferencje</div>
+          <div className="use-case"><span className="icon">◆</span>Firmy i<br />korporacje</div>
+          <div className="use-case"><span className="icon">⌂</span>Miejsca<br />publiczne</div>
+          <div className="use-case"><span className="icon">⊗</span>e-commerce<br />i retail</div>
+          <div className="use-case"><span className="icon">♡</span>instytucje<br />kultury i edukacji</div>
+          <div className="use-case"><span className="icon">❤</span>fundacje i<br />stowarzyszenia</div>
+          <div className="use-case"><span className="icon">✦</span>Eventy, imprezy,<br />wydarzenia</div>
+          <div className="use-case"><span className="icon">◇</span>Targi, wystawy<br />i konferencje</div>
           <div className="use-case"><span className="icon">✦</span>I wiele<br />więcej</div>
         </div>
         </div>
