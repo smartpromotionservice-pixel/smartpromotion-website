@@ -179,11 +179,11 @@ export default function Home() {
   }
   
   .hero-description {
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 400;
-  line-height: 1.7;
+  line-height: 1.75;
   color: var(--text-light);
-  margin-bottom: 36px;
+  margin-bottom: 40px;
   letter-spacing: 0em;
   max-width: 520px;
   }
@@ -899,10 +899,10 @@ export default function Home() {
         
         .reason-list li {
           display: grid;
-          grid-template-columns: 80px 320px 1fr;
-          gap: 32px 48px;
-          align-items: start;
-          padding: 36px 0;
+          grid-template-columns: 1fr 1fr;
+          gap: 48px;
+          align-items: center;
+          padding: 32px 0;
           background: transparent;
           border-radius: 0;
           border: none;
@@ -921,32 +921,14 @@ export default function Home() {
         .reason-list li:last-child {
           border-bottom: none;
         }
-        
-        .reason-list li::before {
-          content: counter(item, decimal);
-          width: 50px;
-          height: 50px;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          background: transparent;
-          border: 2px solid var(--gold);
-          border-radius: 50%;
-          font-size: 16px;
-          font-weight: 700;
-          color: var(--gold);
-          flex-shrink: 0;
-          grid-column: 1;
-          grid-row: 1;
-        }
 
         .reason-list li strong {
-          font-weight: 700;
-          font-size: 16px;
+          font-weight: 600;
+          font-size: 17px;
           color: var(--dark);
           display: block;
           line-height: 1.4;
-          grid-column: 2;
+          grid-column: 1;
           grid-row: 1;
           word-break: break-word;
         }
@@ -954,8 +936,9 @@ export default function Home() {
         .reason-list li span {
           color: var(--text-light);
           font-weight: 400;
+          font-size: 16px;
           line-height: 1.6;
-          grid-column: 3;
+          grid-column: 2;
           grid-row: 1;
         }
         
