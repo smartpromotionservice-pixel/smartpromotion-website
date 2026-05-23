@@ -628,7 +628,7 @@ export default function Home() {
         .step {
           background: var(--bg-card);
           border-radius: var(--r-lg);
-          padding: 40px 28px;
+          padding: 32px 24px;
           border: 1.5px solid var(--border);
           transition: all 0.3s ease-in-out;
           display: flex;
@@ -637,7 +637,7 @@ export default function Home() {
           align-items: center;
           text-align: center;
           gap: 12px;
-          min-height: 580px;
+          min-height: 450px;
           position: relative;
         }
         
@@ -712,7 +712,7 @@ export default function Home() {
         /* ─── RESPONSIVE ─── */
         @media (max-width: 900px) {
           .step {
-            min-height: 480px;
+            min-height: 370px;
             gap: 10px;
           }
 
