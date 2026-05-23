@@ -881,8 +881,8 @@ export default function Home() {
           font-weight: 700;
           letter-spacing: 0.06em;
           color: var(--text);
-          margin-bottom: 40px;
-          text-align: right;
+          margin-bottom: 50px;
+          text-align: left;
           padding: 0;
           margin-top: 0;
         }
@@ -891,22 +891,20 @@ export default function Home() {
           list-style: none;
           display: flex;
           flex-direction: column;
-          gap: 0;
+          gap: 24px;
           max-width: 100%;
           counter-reset: item;
         }
         
         .reason-list li {
-          display: grid;
-          grid-template-columns: 80px 320px 1fr;
-          gap: 32px 48px;
-          align-items: start;
-          padding: 36px 0;
+          display: flex;
+          gap: 16px;
+          align-items: flex-start;
+          padding: 0;
           background: transparent;
           border-radius: 0;
           border: none;
-          border-bottom: 1px solid var(--border);
-          font-size: 16px;
+          font-size: 15px;
           font-weight: 400;
           text-align: left;
           line-height: 1.6;
@@ -922,31 +920,28 @@ export default function Home() {
         }
         
         .reason-list li::before {
-          content: counter(item, decimal);
-          width: 50px;
-          height: 50px;
+          content: '→';
+          width: 20px;
+          height: auto;
           display: flex;
           align-items: center;
           justify-content: center;
           background: transparent;
-          border: 2px solid var(--gold);
-          border-radius: 50%;
-          font-size: 16px;
-          font-weight: 700;
+          border: none;
+          border-radius: 0;
+          font-size: 14px;
+          font-weight: 400;
           color: var(--gold);
           flex-shrink: 0;
-          grid-column: 1;
-          grid-row: 1;
+          margin-top: 2px;
         }
 
         .reason-list li strong {
-          font-weight: 700;
-          font-size: 16px;
-          color: var(--dark);
-          display: block;
-          line-height: 1.4;
-          grid-column: 2;
-          grid-row: 1;
+          font-weight: 600;
+          font-size: 15px;
+          color: var(--text);
+          display: inline;
+          line-height: 1.6;
           word-break: break-word;
         }
         
@@ -954,8 +949,7 @@ export default function Home() {
           color: var(--text-light);
           font-weight: 400;
           line-height: 1.6;
-          grid-column: 3;
-          grid-row: 1;
+          display: none;
         }
         
         .reason-list li:hover {
@@ -1419,11 +1413,11 @@ export default function Home() {
         <div className="dlaczego-inner">
         <h2>Dlaczego warto</h2>
   <ul className="reason-list">
-  <li><strong>Klient reklamuje markę</strong><span>Nosząc iBrelok codziennie przy sobie, klient staje się ambasadorem Twojej marki.</span></li>
-  <li><strong>Mierzalna kampania</strong><span>Kampania z gadżetami reklamowymi staje się możliwa do analizy.</span></li>
-  <li><strong>Realny ruch</strong><span>Inwestycja w promocję, która generuje realny ruch na Twojej stronie lub w sklepie.</span></li>
-  <li><strong>Każdy iBrelok to lead</strong><span>Każdy rozdany iBrelok może stać się nowym leadem i potencjalnym klientem.</span></li>
-  <li><strong>Narzędzie sprzedażowe</strong><span>To nie koszt marketingowy, to narzędzie zwiększające rozpoznawalność i sprzedaż.</span></li>
+  <li><strong>Klient reklamuje markę</strong></li>
+  <li><strong>Mierzalna kampania</strong></li>
+  <li><strong>Realny ruch</strong></li>
+  <li><strong>Każdy iBrelok to lead</strong></li>
+  <li><strong>Narzędzie sprzedażowe</strong></li>
   </ul>
         </div>
       </section>
