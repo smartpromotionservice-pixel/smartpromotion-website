@@ -670,21 +670,19 @@ export default function Home() {
         .step-icon {
           font-size: 44px;
           line-height: 1;
-          margin-bottom: 4px;
+          margin-bottom: 32px;
           display: flex;
           justify-content: center;
           align-items: center;
-          height: 100px;
-          width: 100px;
+          height: 340px;
+          width: 340px;
           margin-left: auto;
           margin-right: auto;
         }
 
         .step-icon img {
-          max-width: 100%;
-          max-height: 100%;
-          width: auto;
-          height: auto;
+          width: 100%;
+          height: 100%;
           object-fit: contain;
         }
 
@@ -733,21 +731,19 @@ export default function Home() {
         .step-icon {
           font-size: 48px;
           line-height: 1;
-          margin-bottom: 4px;
+          margin-bottom: 24px;
           display: flex;
           justify-content: center;
           align-items: center;
-          height: 80px;
-          width: 80px;
+          height: 200px;
+          width: 200px;
           margin-left: auto;
           margin-right: auto;
         }
 
         .step-icon img {
-          max-width: 100%;
-          max-height: 100%;
-          width: auto;
-          height: auto;
+          width: 100%;
+          height: 100%;
           object-fit: contain;
         }
 
