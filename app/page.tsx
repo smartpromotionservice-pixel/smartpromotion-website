@@ -598,7 +598,7 @@ export default function Home() {
         /* ─── HOW IT WORKS ─── */
         .how-it-works {
           background: var(--bg);
-          padding: 60px 0;
+          padding: 60px 0 32px;
           text-align: center;
           margin-bottom: 0;
         }
@@ -613,7 +613,7 @@ export default function Home() {
           font-weight: 700;
           letter-spacing: 0.06em;
           color: var(--text);
-          margin-bottom: 40px;
+          margin-bottom: 32px;
           text-align: right;
           padding: 0;
           margin-top: 0;
@@ -622,7 +622,7 @@ export default function Home() {
         .steps-grid {
           display: grid;
           grid-template-columns: repeat(5, 1fr);
-          gap: 20px;
+          gap: 16px;
         }
 
         .step {
@@ -1181,7 +1181,7 @@ export default function Home() {
           .zastosowania-inner,
           .dlaczego-inner,
           .contact-inner { padding: 0 24px; }
-          .how-it-works { padding: 50px 0; }
+          .how-it-works { padding: 50px 0 28px; }
           .shapes-section { padding: 50px 0; }
           .tools-section { padding: 50px 0; }
           .dlaczego { padding: 50px 0; }
