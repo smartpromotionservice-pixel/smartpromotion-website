@@ -327,18 +327,17 @@ export default function Home() {
           margin-bottom: 0;
         }
         .check-list li::before {
-          content: '✓';
+          content: '';
           width: 22px;
           height: 22px;
-          background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 50%, var(--gold-dark) 100%);
-          color: #fff;
+          background: transparent;
+          border: 1.5px solid var(--gold);
           border-radius: 50%;
           display: flex;
           align-items: center;
           justify-content: center;
-          font-size: 12px;
-          font-weight: 700;
           flex-shrink: 0;
+          margin-top: 2px;
         }
 
         .video-thumb {
