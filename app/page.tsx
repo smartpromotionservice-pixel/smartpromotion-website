@@ -795,14 +795,16 @@ export default function Home() {
 
         .tools-section h2 {
           font-family: 'Outfit', sans-serif;
-          font-size: 28px;
+          font-size: 31px;
           font-weight: 700;
           margin-bottom: 40px;
-          color: var(--dark);
+          color: var(--text);
+          letter-spacing: 0.06em;
+          text-align: right;
         }
         
         .tools-section h2 strong {
-          font-weight: 900;
+          font-weight: 700;
         }
 
         .tools-section .sub {
@@ -826,7 +828,23 @@ export default function Home() {
         }
         .tool-item:hover { transform: translateY(-4px); }
 
-        .tool-item .icon { font-size: 34px; margin-bottom: 14px; }
+        .tool-item .icon {
+          font-size: 34px;
+          margin-bottom: 14px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          height: 160px;
+          width: 160px;
+          margin-left: auto;
+          margin-right: auto;
+        }
+
+        .tool-item .icon img {
+          width: 100%;
+          height: 100%;
+          object-fit: contain;
+        }
 
         .tool-item h4 {
           font-size: 16px;
@@ -1184,11 +1202,11 @@ export default function Home() {
           .how-it-works { padding: 50px 0 28px; }
           .shapes-section { padding: 50px 0; }
           .tools-section { padding: 50px 0; }
-          .dlaczego { padding: 50px 0; }
-          .contact { padding: 50px 0; }
-          .contact-inner { grid-template-columns: 1fr; gap: 32px; }
-          .contact-form { padding: 24px 20px; }
           .tools-grid { grid-template-columns: 1fr 1fr; }
+          .tool-item .icon {
+            height: 120px;
+            width: 120px;
+          }
           .form-row { grid-template-columns: 1fr; }
           .footer-inner { padding: 20px 24px; }
 
@@ -1453,17 +1471,23 @@ export default function Home() {
         <h2><strong>iBrelok to narzędzie, które pracuje dla Ciebie.</strong></h2>
         <div className="tools-grid">
           <div className="tool-item">
-            <div className="icon">💼</div>
+            <div className="icon">
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/111-TeiMNguxGGq7PozvvDS5SLFNXnZBvN.png" alt="Narzędzie sprzedażowe" />
+            </div>
             <h4>Narzędzie sprzedażowe</h4>
             <p>Prowadzi klienta bezpośrednio do oferty, promocji, kontaktu, formularza czy katalogu.</p>
           </div>
           <div className="tool-item">
-            <div className="icon">📣</div>
+            <div className="icon">
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/222-6kd77bXZhFKlA8f206k9BxH9tuVG0q.png" alt="Narzędzie marketingowe" />
+            </div>
             <h4>Narzędzie marketingowe</h4>
             <p>Zwiększa zainteresowanie ofertą, generuje ruch, nowe leady i zasięgi.</p>
           </div>
           <div className="tool-item">
-            <div className="icon">🏷️</div>
+            <div className="icon">
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/333-UBVxwx5hhA72fHL9phDt1WN8oQgCoH.png" alt="Narzędzie brandingowe" />
+            </div>
             <h4>Narzędzie brandingowe</h4>
             <p>Klient ma Twoje logo przy sobie – staje się nośnikiem Twojej marki.</p>
           </div>
