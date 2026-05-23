@@ -800,7 +800,7 @@ export default function Home() {
           margin-bottom: 40px;
           color: var(--text);
           letter-spacing: 0.06em;
-          text-align: right;
+          text-align: center;
         }
         
         .tools-section h2 strong {
@@ -1468,7 +1468,7 @@ export default function Home() {
       {/* TOOLS */}
       <section className="tools-section animate-section">
         <div className="tools-section-inner">
-        <h2><strong>iBrelok to narzędzie, które pracuje dla Ciebie.</strong></h2>
+        <h2><strong>iBrelok to narzędzie, które pracuje dla Ciebie</strong></h2>
         <div className="tools-grid">
           <div className="tool-item">
             <div className="icon">
