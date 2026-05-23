@@ -910,6 +910,7 @@ export default function Home() {
           color: var(--text);
           counter-increment: item;
           position: relative;
+          transition: opacity 250ms ease-out;
         }
         
         .reason-list li:last-child {
@@ -931,20 +932,15 @@ export default function Home() {
           color: var(--gold);
           flex-shrink: 0;
           margin-top: 2px;
-          transition: transform 250ms ease-out, color 250ms ease-out;
+          transition: transform 250ms ease-out;
         }
 
         .reason-list li:hover::before {
           transform: translateX(4px);
-          color: var(--gold);
         }
 
-        .reason-list li:hover .reason-title {
-          opacity: 0.9;
-        }
-
-        .reason-list li:hover .reason-description {
-          opacity: 0.85;
+        .reason-list li:hover {
+          opacity: 0.95;
         }
 
         .reason-content {
@@ -952,23 +948,26 @@ export default function Home() {
           flex-direction: column;
           gap: 6px;
           flex: 1;
+          transition: opacity 250ms ease-out;
+        }
+
+        .reason-list li:hover .reason-content {
+          opacity: 0.9;
         }
 
         .reason-title {
-          font-weight: 600;
-          font-size: 15px;
-          color: var(--text);
-          line-height: 1.5;
+          font-size: 17px;
+          font-weight: 700;
+          color: var(--dark);
+          line-height: 1.4;
           word-break: break-word;
-          transition: opacity 250ms ease-out;
         }
         
         .reason-description {
           color: var(--text-light);
           font-weight: 400;
-          font-size: 13px;
-          line-height: 1.5;
-          transition: opacity 250ms ease-out;
+          font-size: 15px;
+          line-height: 1.6;
         }
         
         .reason-list li:hover {
