@@ -1117,26 +1117,27 @@ export default function Home() {
         .contact-form {
           display: flex;
           flex-direction: column;
-          gap: 14px;
+          gap: 18px;
           background: #fff;
           border: 1.5px solid var(--border);
           border-radius: var(--r-lg);
-          padding: 40px;
+          padding: 48px;
         }
 
         .form-row {
           display: grid;
           grid-template-columns: 1fr 1fr 1fr;
-          gap: 14px;
+          gap: 18px;
         }
 
         .contact-form input,
         .contact-form textarea {
-          padding: 16px 20px;
+          padding: 18px 22px;
           border: 1.5px solid var(--border);
           border-radius: var(--r-md);
           font-family: 'Outfit', sans-serif;
           font-size: 16px;
+          line-height: 1.5;
           color: var(--text);
           outline: none;
           transition: border-color 0.3s ease-in-out, background 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
@@ -1152,19 +1153,20 @@ export default function Home() {
 
         .contact-form input::placeholder,
         .contact-form textarea::placeholder {
-          color: #999;
+          color: #888;
         }
 
         .contact-form textarea {
           resize: vertical;
-          min-height: 130px;
+          min-height: 160px;
+          grid-column: 1 / -1;
         }
 
         .btn-send {
           background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 50%, var(--gold-dark) 100%);
           color: #fff;
           border: none;
-          padding: 18px 0;
+          padding: 20px 0;
           width: 100%;
           border-radius: var(--r-md);
           font-family: 'Outfit', sans-serif;
@@ -1173,6 +1175,7 @@ export default function Home() {
           cursor: pointer;
           transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
           letter-spacing: 0.02em;
+          margin-top: 8px;
         }
         .btn-send:hover { 
           transform: translateY(-3px);
@@ -1622,7 +1625,7 @@ export default function Home() {
         <div className="contact-form">
           {showSuccess && <div style={{ color: 'var(--gold)', marginBottom: '16px', fontWeight: '500' }}>Dziękujemy! Twoja wiadomość została wysłana.</div>}
           {error && <div style={{ color: '#e74c3c', marginBottom: '16px', fontWeight: '500' }}>{error}</div>}
-          <form onSubmit={handleSubmit}>
+          <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '18px' }}>
             <div className="form-row">
               <input 
                 type="text" 
