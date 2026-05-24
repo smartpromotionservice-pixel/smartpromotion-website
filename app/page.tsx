@@ -4,12 +4,13 @@ export default function Home() {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
         :root {
-          --gold: #D4AF37;
-          --gold-light: #E8C84A;
-          --gold-dark: #B8960F;
+          --gold: #C8A96B;
+          --gold-light: #D8C08F;
+          --gold-dark: #B89555;
+          --gold-bg: #F4EBDD;
           --dark: #1a1a1a;
           --text: #333333;
           --text-light: #666666;
@@ -31,13 +32,14 @@ export default function Home() {
         }
 
         body {
-          font-family: 'Outfit', sans-serif;
+          font-family: 'Inter', sans-serif;
           color: var(--text);
           background: var(--bg);
           line-height: 1.6;
           overflow-x: hidden;
           word-break: break-word;
           overflow-wrap: break-word;
+          font-weight: 400;
         }
 
         /* ─── GLOBAL CONTAINER ─── */
@@ -545,7 +547,7 @@ export default function Home() {
         .product-card {
           border: 1.5px solid var(--border);
           border-radius: var(--r-lg);
-          padding: 40px;
+          padding: 32px 36px;
           background: var(--bg-card);
           transition: box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
           display: flex;
@@ -598,7 +600,7 @@ export default function Home() {
         /* ─── HOW IT WORKS ─── */
         .how-it-works {
           background: var(--bg);
-          padding: 60px 0 32px;
+          padding: 40px 0 24px;
           text-align: center;
           margin-bottom: 0;
         }
@@ -614,9 +616,10 @@ export default function Home() {
           letter-spacing: 0.06em;
           color: var(--text);
           margin-bottom: 32px;
-          text-align: right;
+          text-align: left;
           padding: 0;
           margin-top: 0;
+          font-family: 'Inter', sans-serif;
         }
 
         .steps-grid {
@@ -752,9 +755,10 @@ export default function Home() {
           letter-spacing: 0.06em;
           color: var(--text);
           margin-bottom: 40px;
-          text-align: right;
+          text-align: left;
           padding: 0;
           margin-top: 0;
+          font-family: 'Inter', sans-serif;
         }
 
         .shapes-grid {
@@ -794,13 +798,13 @@ export default function Home() {
         }
 
         .tools-section h2 {
-          font-family: 'Outfit', sans-serif;
+          font-family: 'Inter', sans-serif;
           font-size: 31px;
           font-weight: 700;
           margin-bottom: 40px;
           color: var(--text);
           letter-spacing: 0.06em;
-          text-align: center;
+          text-align: left;
         }
         
         .tools-section h2 strong {
@@ -861,7 +865,7 @@ export default function Home() {
         /* ─── ZASTOSOWANIA ─── */
         .zastosowania {
           background: var(--bg-soft);
-          padding: 60px 0;
+          padding: 40px 0 36px;
           margin-bottom: 0;
         }
         .zastosowania-inner {
@@ -876,9 +880,10 @@ export default function Home() {
           letter-spacing: 0.06em;
           color: var(--text);
           margin-bottom: 40px;
-          text-align: right;
+          text-align: left;
           padding: 0;
           margin-top: 0;
+          font-family: 'Inter', sans-serif;
         }
 
         .use-cases {
@@ -917,7 +922,7 @@ export default function Home() {
         /* ─── DLACZEGO ─── */
         .dlaczego {
           background: var(--bg-soft);
-          padding: 60px 0;
+          padding: 36px 0 32px;
           margin-bottom: 0;
         }
         .dlaczego-inner {
@@ -931,10 +936,11 @@ export default function Home() {
           font-weight: 700;
           letter-spacing: 0.06em;
           color: var(--text);
-          margin-bottom: 50px;
-          text-align: right;
+          margin-bottom: 40px;
+          text-align: left;
           padding: 0;
           margin-top: 0;
+          font-family: 'Inter', sans-serif;
         }
 
         .reason-list {
@@ -1028,7 +1034,7 @@ export default function Home() {
 
         /* ─── CONTACT ─── */
         .contact {
-          padding: 60px 0;
+          padding: 36px 0 32px;
           margin-bottom: 0;
         }
         .contact-inner {
@@ -1042,10 +1048,13 @@ export default function Home() {
         }
 
         .contact h2 {
-          font-family: 'Outfit', sans-serif;
-          font-size: 29px;
+          font-family: 'Inter', sans-serif;
+          font-size: 31px;
           font-weight: 700;
-          margin-bottom: 27px;
+          margin-bottom: 40px;
+          letter-spacing: 0.06em;
+          text-align: left;
+          color: var(--text);
         }
 
         .contact-info { list-style: none; }
@@ -1200,8 +1209,8 @@ export default function Home() {
           .dlaczego-inner,
           .contact-inner { padding: 0 24px; }
           .how-it-works { padding: 50px 0 28px; }
-          .shapes-section { padding: 50px 0; }
-          .tools-section { padding: 50px 0; }
+          .shapes-section { padding: 32px 0 32px; }
+          .tools-section { padding: 32px 0 32px; }
           .tools-grid { grid-template-columns: 1fr 1fr; }
           .tool-item .icon {
             height: 120px;
