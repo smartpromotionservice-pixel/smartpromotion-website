@@ -226,7 +226,7 @@ export default function Home() {
   color: var(--dark);
   margin-bottom: 16px;
   letter-spacing: -0.01em;
-  max-width: 700px;
+  max-width: 850px;
   text-align: left;
   }
   
