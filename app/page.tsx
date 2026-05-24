@@ -222,11 +222,11 @@ export default function Home() {
   .hero-label {
   font-size: 36px;
   font-weight: 700;
-  line-height: 1.25;
+  line-height: 1.3;
   color: var(--dark);
   margin-bottom: 16px;
   letter-spacing: -0.01em;
-  max-width: 520px;
+  max-width: 700px;
   text-align: left;
   }
   
