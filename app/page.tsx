@@ -1,6 +1,50 @@
 'use client';
 
+import { useState } from 'react';
+
 export default function Home() {
+  const [formData, setFormData] = useState({ name: '', email: '', company: '', message: '' });
+  const [isLoading, setIsLoading] = useState(false);
+  const [showSuccess, setShowSuccess] = useState(false);
+  const [error, setError] = useState('');
+
+  const handleInputChange = (e) => {
+    const { name, value } = e.target;
+    setFormData(prev => ({ ...prev, [name]: value }));
+    setError('');
+  };
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    
+    // Validate required fields
+    if (!formData.name.trim() || !formData.email.trim() || !formData.message.trim()) {
+      setError('Proszę wypełnić wszystkie wymagane pola');
+      return;
+    }
+
+    setIsLoading(true);
+    setError('');
+
+    try {
+      const response = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData),
+      });
+
+      if (!response.ok) throw new Error('Błąd wysłania wiadomości');
+
+      setShowSuccess(true);
+      setFormData({ name: '', email: '', company: '', message: '' });
+      setTimeout(() => setShowSuccess(false), 5000);
+    } catch (err) {
+      setError(err.message || 'Błąd wysłania wiadomości. Spróbuj ponownie.');
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
   return (
     <>
       <style>{`
@@ -178,11 +222,11 @@ export default function Home() {
   .hero-label {
   font-size: 36px;
   font-weight: 700;
-  line-height: 1.2;
+  line-height: 1.25;
   color: var(--dark);
   margin-bottom: 16px;
   letter-spacing: -0.01em;
-  max-width: 100%;
+  max-width: 520px;
   text-align: left;
   }
   
@@ -1573,13 +1617,45 @@ export default function Home() {
           </ul>
         </div>
         <div className="contact-form">
-          <div className="form-row">
-            <input type="text" placeholder="Imię i nazwisko" />
-            <input type="email" placeholder="Email" />
-            <input type="text" placeholder="Firma" />
-          </div>
-          <textarea placeholder="Wiadomość"></textarea>
-          <button className="btn-send">{'Wyślij zapytanie →'}</button>
+          {showSuccess && <div style={{ color: 'var(--gold)', marginBottom: '16px', fontWeight: '500' }}>Dziękujemy! Twoja wiadomość została wysłana.</div>}
+          {error && <div style={{ color: '#e74c3c', marginBottom: '16px', fontWeight: '500' }}>{error}</div>}
+          <form onSubmit={handleSubmit}>
+            <div className="form-row">
+              <input 
+                type="text" 
+                name="name"
+                placeholder="Imię i nazwisko" 
+                value={formData.name}
+                onChange={handleInputChange}
+                required
+              />
+              <input 
+                type="email" 
+                name="email"
+                placeholder="Email" 
+                value={formData.email}
+                onChange={handleInputChange}
+                required
+              />
+              <input 
+                type="text" 
+                name="company"
+                placeholder="Firma" 
+                value={formData.company}
+                onChange={handleInputChange}
+              />
+            </div>
+            <textarea 
+              name="message"
+              placeholder="Wiadomość"
+              value={formData.message}
+              onChange={handleInputChange}
+              required
+            ></textarea>
+            <button type="submit" className="btn-send" disabled={isLoading}>
+              {isLoading ? 'Wysyłanie...' : 'Wyślij zapytanie →'}
+            </button>
+          </form>
         </div>
         </div>
       </section>
