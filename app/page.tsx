@@ -226,7 +226,7 @@ export default function Home() {
   color: var(--dark);
   margin-bottom: 16px;
   letter-spacing: -0.01em;
-  max-width: 850px;
+  max-width: 650px;
   text-align: left;
   }
   
@@ -1334,7 +1334,7 @@ export default function Home() {
       {/* HERO */}
       <section className="hero animate-section">
         <div className="hero-content">
-          <div className="hero-label">Zmieniamy zwykły gadżet reklamowy<br />w efektywne <span className="accent-text">narzędzie marketingu cyfrowego.</span></div>
+          <div className="hero-label">Zmieniamy zwykły gadżet<br />reklamowy w efektywne<br /><span className="accent-text">narzędzie marketingu cyfrowego.</span></div>
           <div className="hero-description">
             Firmy rozdają artykuły promocyjne.<br />Większość ląduje zapomniana w szufladzie.<br />Nikt ich nie pamięta.
           </div>
