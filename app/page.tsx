@@ -842,18 +842,9 @@ export default function Home() {
         }
 
         /* ─── TOOLS ─── */
-        .tools-section {
-          background: var(--bg);
-          padding: 46px 0;
-          text-align: center;
+        .tools-strip {
           margin-bottom: 0;
         }
-        .tools-section-inner {
-          max-width: 1400px;
-          margin: 0 auto;
-          padding: 0 54px;
-        }
-
         .tools-strip-inner {
           max-width: 1400px;
           margin: 0 auto;
@@ -873,69 +864,34 @@ export default function Home() {
           padding-left: 28px;
         }
 
-        .tools-section h2 {
-          font-family: 'Inter', sans-serif;
-          font-size: 31px;
-          font-weight: 700;
-          margin-bottom: 40px;
-          color: var(--text);
-          letter-spacing: 0.06em;
-          text-align: left;
-          padding-left: 28px;
-          max-width: calc(100% - 28px);
-        }
-        
-        .tools-section h2 strong {
-          font-weight: 700;
-        }
-
-        .tools-section .sub {
-          font-size: 16px;
-          color: var(--text-light);
-          margin-bottom: 45px;
-        }
-
-        .tools-grid {
-          display: grid;
-          grid-template-columns: repeat(3, 1fr);
-          gap: 34px;
-          max-width: 785px;
-          margin: 0 auto;
-        }
-
         .tool-item {
-          text-align: center;
-          padding: 22px;
-          transition: transform 0.3s ease-in-out;
           display: flex;
           flex-direction: column;
           align-items: center;
+          text-align: center;
           flex: 1;
         }
         .tool-item:hover { transform: translateY(-4px); }
 
-        .tool-item .icon {
-          font-size: 34px;
-          margin-bottom: 14px;
+        .tool-icon {
+          width: 54px;
+          height: 54px;
+          margin: 0 auto 14px;
+          color: var(--gold);
           display: flex;
-          justify-content: center;
           align-items: center;
-          height: 160px;
-          width: 160px;
-          margin-left: auto;
-          margin-right: auto;
+          justify-content: center;
         }
 
-        .tool-item .icon img {
-          width: 100%;
-          height: 100%;
-          object-fit: contain;
+        .tool-icon img {
+          width: 54px;
+          height: 54px;
         }
 
         .tool-item h4 {
           font-size: 16px;
           font-weight: 600;
-          margin-bottom: 9px;
+          margin-bottom: 7px;
         }
 
         .tool-item p {
@@ -1454,6 +1410,36 @@ export default function Home() {
         </div>
       </section>
 
+      {/* TOOLS */}
+      <section className="tools-strip animate-section">
+        <div className="tools-strip-inner">
+          <div className="tools-headline">
+            <h2>iBrelok to narzędzie, które pracuje dla Ciebie</h2>
+          </div>
+          <div className="tool-item">
+            <div className="tool-icon">
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/111-TeiMNguxGGq7PozvvDS5SLFNXnZBvN.png" alt="Narzędzie sprzedażowe" />
+            </div>
+            <h4>Narzędzie sprzedażowe</h4>
+            <p>Prowadzi klienta bezpośrednio do oferty, promocji, kontaktu, formularza czy katalogu.</p>
+          </div>
+          <div className="tool-item">
+            <div className="tool-icon">
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/222-6kd77bXZhFKlA8f206k9BxH9tuVG0q.png" alt="Narzędzie marketingowe" />
+            </div>
+            <h4>Narzędzie marketingowe</h4>
+            <p>Zwiększa zainteresowanie ofertą, generuje ruch, nowe leady i zasięgi.</p>
+          </div>
+          <div className="tool-item">
+            <div className="tool-icon">
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/333-UBVxwx5hhA72fHL9phDt1WN8oQgCoH.png" alt="Narzędzie brandingowe" />
+            </div>
+            <h4>Narzędzie brandingowe</h4>
+            <p>Klient ma Twoje logo przy sobie – staje się nośnikiem Twojej marki.</p>
+          </div>
+        </div>
+      </section>
+
       {/* PRODUCT VERSIONS */}
       <div className="section-label animate-section">Produkt</div>
 
@@ -1550,38 +1536,6 @@ export default function Home() {
           <div className="shape-item">❤️</div>
           <div className="shape-item">🏠</div>
           <div className="shape-item">🔷</div>
-        </div>
-        </div>
-      </section>
-
-      {/* TOOLS */}
-      <section className="tools-section animate-section">
-        <div className="tools-section-inner">
-        <div className="tools-strip-inner">
-          <div className="tools-headline">
-            <h2>iBrelok to narzędzie, które pracuje dla Ciebie</h2>
-          </div>
-          <div className="tool-item">
-            <div className="icon">
-              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/111-TeiMNguxGGq7PozvvDS5SLFNXnZBvN.png" alt="Narzędzie sprzedażowe" />
-            </div>
-            <h4>Narzędzie sprzedażowe</h4>
-            <p>Prowadzi klienta bezpośrednio do oferty, promocji, kontaktu, formularza czy katalogu.</p>
-          </div>
-          <div className="tool-item">
-            <div className="icon">
-              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/222-6kd77bXZhFKlA8f206k9BxH9tuVG0q.png" alt="Narzędzie marketingowe" />
-            </div>
-            <h4>Narzędzie marketingowe</h4>
-            <p>Zwiększa zainteresowanie ofertą, generuje ruch, nowe leady i zasięgi.</p>
-          </div>
-          <div className="tool-item">
-            <div className="icon">
-              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/333-UBVxwx5hhA72fHL9phDt1WN8oQgCoH.png" alt="Narzędzie brandingowe" />
-            </div>
-            <h4>Narzędzie brandingowe</h4>
-            <p>Klient ma Twoje logo przy sobie – staje się nośnikiem Twojej marki.</p>
-          </div>
         </div>
         </div>
       </section>
