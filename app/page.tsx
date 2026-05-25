@@ -51,9 +51,9 @@ export default function Home() {
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
         :root {
-          --gold: #C8A96B;
-          --gold-light: #D8C08F;
-          --gold-dark: #B89555;
+          --gold: #d2ab64;
+          --gold-light: #e0c284;
+          --gold-dark: #c4984e;
           --gold-bg: #F4EBDD;
           --dark: #1a1a1a;
           --text: #333333;
@@ -192,7 +192,7 @@ export default function Home() {
           grid-template-columns: 1fr 1fr;
           align-items: center;
           min-height: auto;
-          padding: 36px 54px 32px;
+          padding: 28px 54px 24px;
           gap: 64px;
           position: relative;
           overflow: hidden;
@@ -205,7 +205,7 @@ export default function Home() {
           top: -100px;
           width: 560px;
           height: 560px;
-          background: radial-gradient(circle, rgba(212,175,55,0.08) 0%, transparent 70%);
+          background: radial-gradient(circle, rgba(210,171,100,0.08) 0%, transparent 70%);
           border-radius: 50%;
         }
 
@@ -265,7 +265,7 @@ export default function Home() {
   
   .hero-statement .gold-text {
     font-size: 28px;
-    color: #C8A96B;
+    color: #d2ab64;
     font-weight: 700;
   }
   
@@ -309,11 +309,11 @@ export default function Home() {
           width: 100%;
           height: 500px;
           background: linear-gradient(135deg, rgba(255,255,255,0.4) 0%, rgba(255,255,255,0.2) 100%);
-          border: 1px solid rgba(212, 175, 55, 0.15);
+          border: 1px solid rgba(210, 171, 100, 0.15);
           border-radius: 20px;
           backdrop-filter: blur(10px);
           position: relative;
-          overflow: hidden;
+          overflow: visible;
         }
 
         .hero-image::before {
@@ -323,8 +323,18 @@ export default function Home() {
           right: -50%;
           width: 400px;
           height: 400px;
-          background: radial-gradient(circle, rgba(212,175,55,0.1) 0%, transparent 70%);
+          background: radial-gradient(circle, rgba(210,171,100,0.1) 0%, transparent 70%);
           border-radius: 50%;
+        }
+
+        .hero-image img {
+          max-width: 90%;
+          height: auto;
+          filter: drop-shadow(0 30px 60px rgba(0,0,0,0.12)) drop-shadow(0 8px 16px rgba(0,0,0,0.08));
+          animation: float 4s ease-in-out infinite;
+          position: relative;
+          z-index: 1;
+          transform: rotate(12deg);
         }
 
         .hero-image svg {
@@ -337,15 +347,15 @@ export default function Home() {
         }
 
         @keyframes float {
-          0%, 100% { transform: translateY(0px); }
-          50% { transform: translateY(-14px); }
+          0%, 100% { transform: translateY(0px) rotate(12deg); }
+          50% { transform: translateY(-14px) rotate(12deg); }
         }
 
         /* ─── POZNAJ ─── */
         .poznaj-wrapper {
           max-width: 1400px;
           margin: 0 auto;
-          padding: 60px 54px 60px;
+          padding: 52px 54px 52px;
         }
 
         .section-poznaj {
@@ -482,7 +492,7 @@ export default function Home() {
           width: 54px;
           height: 54px;
           border-radius: 50%;
-          background: rgba(212,175,55,0.4);
+          background: rgba(210,171,100,0.4);
           animation: pulseRing 2s ease-out infinite;
         }
         .play-btn::after {
@@ -504,7 +514,7 @@ export default function Home() {
         .benefits-strip-inner {
           max-width: 1400px;
           margin: 0 auto;
-          padding: 60px 54px;
+          padding: 52px 54px;
           display: grid;
           grid-template-columns: 1.5fr 1fr 1fr 1fr;
           gap: 45px;
@@ -568,12 +578,12 @@ export default function Home() {
         .section-label {
           max-width: 1400px;
           margin: 0 auto;
-          padding: 60px 54px 0 54px;
+          padding: 52px 54px 0 54px;
           font-size: 31px;
           font-weight: 700;
           letter-spacing: 0.06em;
           color: var(--text);
-          margin-bottom: 24px;
+          margin-bottom: 20px;
           text-align: left;
           margin-top: 0;
         }
@@ -581,7 +591,7 @@ export default function Home() {
         .product-cards-wrapper {
           max-width: 1400px;
           margin: 0 auto;
-          padding: 0 54px 60px 54px;
+          padding: 0 54px 52px 54px;
           display: flex;
           flex-direction: column;
           gap: 22px;
@@ -644,7 +654,7 @@ export default function Home() {
         /* ─── HOW IT WORKS ─── */
         .how-it-works {
           background: var(--bg);
-          padding: 60px 0;
+          padding: 52px 0;
           text-align: center;
           margin-bottom: 0;
         }
@@ -690,7 +700,7 @@ export default function Home() {
         
         .step:hover { 
           border-color: var(--gold);
-          box-shadow: 0 12px 32px rgba(212,175,55,0.15);
+          box-shadow: 0 12px 32px rgba(210,171,100,0.15);
           transform: translateY(-4px);
         }
 
@@ -752,7 +762,7 @@ export default function Home() {
         }
         .step:hover { 
           border-color: var(--gold);
-          box-shadow: 0 12px 32px rgba(212,175,55,0.15);
+          box-shadow: 0 12px 32px rgba(210,171,100,0.15);
           transform: translateY(-4px);
         }
 
@@ -783,7 +793,7 @@ export default function Home() {
         /* ─── SHAPES ─── */
         .shapes-section {
           background: var(--bg-soft);
-          padding: 60px 0;
+          padding: 52px 0;
           text-align: center;
           margin-bottom: 0;
         }
@@ -831,7 +841,7 @@ export default function Home() {
         /* ─── TOOLS ─── */
         .tools-section {
           background: var(--bg);
-          padding: 60px 0;
+          padding: 52px 0;
           text-align: center;
           margin-bottom: 0;
         }
@@ -909,7 +919,7 @@ export default function Home() {
         /* ─── ZASTOSOWANIA ─── */
         .zastosowania {
           background: var(--bg-soft);
-          padding: 60px 0;
+          padding: 52px 0;
           margin-bottom: 0;
         }
         .zastosowania-inner {
@@ -955,7 +965,7 @@ export default function Home() {
         }
         .use-case:hover {
           border-color: var(--gold);
-          box-shadow: 0 6px 20px rgba(212,175,55,0.12);
+          box-shadow: 0 6px 20px rgba(210,171,100,0.12);
           transform: translateY(-3px);
         }
         .use-case .icon {
@@ -966,7 +976,7 @@ export default function Home() {
         /* ─── DLACZEGO ─── */
         .dlaczego {
           background: var(--bg-soft);
-          padding: 60px 0;
+          padding: 52px 0;
           margin-bottom: 0;
         }
         .dlaczego-inner {
@@ -1067,7 +1077,7 @@ export default function Home() {
 
         /* ─── CONTACT ─── */
         .contact {
-          padding: 60px 0;
+          padding: 52px 0;
           margin-bottom: 0;
         }
         .contact-inner {
@@ -1137,7 +1147,7 @@ export default function Home() {
         .contact-form textarea:focus {
           border-color: var(--gold);
           background: #fff;
-          box-shadow: 0 0 0 3px rgba(212,175,55,0.1);
+          box-shadow: 0 0 0 3px rgba(210,171,100,0.1);
         }
 
         .contact-form input::placeholder,
@@ -1168,7 +1178,7 @@ export default function Home() {
         }
         .btn-send:hover { 
           transform: translateY(-3px);
-          box-shadow: 0 12px 28px rgba(212,175,55,0.4);
+          box-shadow: 0 12px 28px rgba(210,171,100,0.4);
         }
 
         /* ─── FOOTER ─── */
@@ -1332,7 +1342,7 @@ export default function Home() {
           </div>
           <div className="hero-statement"><span className="accent-text">My nie oferujemy gadżetów.</span><br /><span className="gold-text">Oferujemy klientów.</span></div>
         </div>
-      <div className="hero-image hero-image-anim"></div>
+      <div className="hero-image hero-image-anim"><img src="/keychain.png" alt="iBrelok keychain" /></div>
       </section>
 
       {/* POZNAJ */}
