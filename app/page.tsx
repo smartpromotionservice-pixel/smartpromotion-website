@@ -156,20 +156,11 @@ export default function Home() {
           color: var(--dark);
         }
 
-        .logo-icon {
-          width: 36px;
+        .logo-image {
           height: 36px;
-          background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 50%, var(--gold-dark) 100%);
-          border-radius: 7px;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          color: #fff;
-          font-size: 16px;
-          font-weight: 800;
+          width: auto;
+          display: block;
         }
-
-        .logo span { color: var(--gold); }
 
         .btn-contact {
           background: transparent;
@@ -1318,8 +1309,7 @@ export default function Home() {
       <nav>
         <div className="nav-inner">
           <div className="logo">
-            <div className="logo-icon">SP</div>
-            <span>Smart</span>&nbsp;Promotion
+            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/ChatGPT_Image_May_25__2026__06_03_32_PM-removebg-preview-4btz3EJ5ku7NER6jERXt9aNAlnjkyK.png" alt="Smart Promotion Logo" className="logo-image" />
           </div>
           <button className="btn-contact" onClick={() => {
             const contactSection = document.getElementById('contact');
