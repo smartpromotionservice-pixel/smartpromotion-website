@@ -1342,7 +1342,7 @@ export default function Home() {
           </div>
           <div className="hero-statement"><span className="accent-text">My nie oferujemy gadżetów.</span><br /><span className="gold-text">Oferujemy klientów.</span></div>
         </div>
-      <div className="hero-image hero-image-anim"><img src="/keychain.png" alt="iBrelok keychain" /></div>
+      <div className="hero-image hero-image-anim"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Keychain-VCKh1kpEnM8VU3G1wLwLQ2MEfOkJ03.png" alt="iBrelok keychain premium" /></div>
       </section>
 
       {/* POZNAJ */}
