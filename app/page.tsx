@@ -523,12 +523,14 @@ export default function Home() {
           font-weight: 700;
           line-height: 1.3;
           margin-bottom: 11px;
+          padding-left: calc(54px + 28px);
         }
 
         .benefit-headline p {
           font-size: 15px;
           color: var(--text-light);
           line-height: 1.65;
+          padding-left: calc(54px + 28px);
         }
 
         .benefit-item {
@@ -1563,7 +1565,7 @@ export default function Home() {
           <div className="use-case"><span className="icon">🎓</span>instytucje<br />kultury i edukacji</div>
           <div className="use-case"><span className="icon">❤️</span>fundacje i<br />stowarzyszenia</div>
           <div className="use-case"><span className="icon">🎉</span>Eventy, imprezy,<br />wydarzenia</div>
-          <div className="use-case"><span className="icon">🎪</span>Targi, wystawy<br />i konferencje</div>
+          <div className="use-case"><span className="icon">���</span>Targi, wystawy<br />i konferencje</div>
           <div className="use-case"><span className="icon">✦</span>I wiele<br />więcej</div>
         </div>
         </div>
