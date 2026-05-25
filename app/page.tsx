@@ -523,14 +523,14 @@ export default function Home() {
           font-weight: 700;
           line-height: 1.3;
           margin-bottom: 11px;
-          padding-left: calc(54px + 28px);
+          padding-left: 28px;
         }
 
         .benefit-headline p {
           font-size: 15px;
           color: var(--text-light);
           line-height: 1.65;
-          padding-left: calc(54px + 28px);
+          padding-left: 28px;
         }
 
         .benefit-item {
@@ -1214,7 +1214,7 @@ export default function Home() {
         .hero-content { animation: fadeUp .7s ease both; }
         .hero-image-anim { animation: fadeUp .7s ease .15s both; }
 
-        /* ─── RESPONSIVE ─── */
+        /* ─��─ RESPONSIVE ─── */
         @media (max-width: 900px) {
           .nav-inner { padding: 16px 24px; }
           .hero {
