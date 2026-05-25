@@ -133,6 +133,7 @@ export default function Home() {
           position: sticky;
           top: 0;
           z-index: 100;
+          box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
         }
         .nav-inner {
           max-width: 1400px;
@@ -323,10 +324,10 @@ export default function Home() {
         .hero-image img {
           max-width: 60%;
           height: auto;
-          filter: drop-shadow(0 20px 40px rgba(0,0,0,0.1));
+          filter: drop-shadow(0 40px 80px rgba(0,0,0,0.08));
           animation: float 4s ease-in-out infinite;
           position: relative;
-          z-index: 1;
+          z-index: 50;
           transform: rotate(12deg) translateY(-40px);
           margin-left: 60px;
         }
