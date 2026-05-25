@@ -372,7 +372,6 @@ export default function Home() {
           font-weight: 700;
           margin-bottom: 16px;
           line-height: 1.4;
-          padding-left: 28px;
         }
         
         .section-poznaj > div:first-child p {
@@ -380,7 +379,6 @@ export default function Home() {
           color: var(--text-light);
           margin-bottom: 28px;
           line-height: 1.6;
-          padding-left: 28px;
         }
         
         .section-poznaj > div {
@@ -943,6 +941,8 @@ export default function Home() {
           padding: 0;
           margin-top: 0;
           font-family: 'Inter', sans-serif;
+          padding-left: 28px;
+          max-width: calc(100% - 28px);
         }
 
         .use-cases {
