@@ -229,6 +229,7 @@ export default function Home() {
   letter-spacing: -0.01em;
   max-width: 650px;
   text-align: left;
+  padding-left: 28px;
   }
   
   .hero-label .accent-text {
@@ -245,17 +246,17 @@ export default function Home() {
   letter-spacing: 0em;
   max-width: 100%;
   text-align: left;
+  padding-left: 28px;
   }
   
   .hero-statement {
-  font-size: 28px;
-  font-weight: 700;
-  line-height: 1.3;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.5;
   color: var(--dark);
-  margin-top: 8px;
-  letter-spacing: -0.01em;
-  max-width: 100%;
+  margin-top: 12px;
   text-align: left;
+  padding-left: 28px;
   }
   
   .hero-statement .accent-text {
@@ -322,9 +323,9 @@ export default function Home() {
         }
 
         .hero-image img {
-          max-width: 50%;
+          max-width: 55%;
           height: auto;
-          filter: drop-shadow(0 40px 80px rgba(0,0,0,0.08));
+          filter: drop-shadow(0 50px 100px rgba(0,0,0,0.08));
           animation: float 4s ease-in-out infinite;
           position: relative;
           z-index: 50;
@@ -371,6 +372,7 @@ export default function Home() {
           font-weight: 700;
           margin-bottom: 16px;
           line-height: 1.4;
+          padding-left: 28px;
         }
         
         .section-poznaj > div:first-child p {
@@ -378,6 +380,7 @@ export default function Home() {
           color: var(--text-light);
           margin-bottom: 28px;
           line-height: 1.6;
+          padding-left: 28px;
         }
         
         .section-poznaj > div {
@@ -581,6 +584,7 @@ export default function Home() {
           margin-bottom: 20px;
           text-align: left;
           margin-top: 0;
+          padding-left: calc(54px + 28px);
         }
 
         .product-cards-wrapper {
@@ -669,6 +673,8 @@ export default function Home() {
           padding: 0;
           margin-top: 0;
           font-family: 'Inter', sans-serif;
+          padding-left: 28px;
+          max-width: calc(100% - 28px);
         }
 
         .steps-grid {
@@ -808,6 +814,8 @@ export default function Home() {
           padding: 0;
           margin-top: 0;
           font-family: 'Inter', sans-serif;
+          padding-left: 28px;
+          max-width: calc(100% - 28px);
         }
 
         .shapes-grid {
@@ -854,6 +862,8 @@ export default function Home() {
           color: var(--text);
           letter-spacing: 0.06em;
           text-align: left;
+          padding-left: 28px;
+          max-width: calc(100% - 28px);
         }
         
         .tools-section h2 strong {
@@ -990,6 +1000,8 @@ export default function Home() {
           padding: 0;
           margin-top: 0;
           font-family: 'Inter', sans-serif;
+          padding-left: 28px;
+          max-width: calc(100% - 28px);
         }
 
         .reason-list {
@@ -1093,6 +1105,8 @@ export default function Home() {
           letter-spacing: 0.06em;
           text-align: left;
           color: var(--text);
+          padding-left: 28px;
+          max-width: calc(100% - 28px);
         }
 
         .contact-info { list-style: none; }
