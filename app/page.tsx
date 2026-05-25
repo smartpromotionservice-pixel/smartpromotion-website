@@ -316,7 +316,7 @@ export default function Home() {
         .hero-image img {
           max-width: 55%;
           height: auto;
-          filter: drop-shadow(0 60px 140px rgba(0,0,0,0.12));
+          filter: drop-shadow(0 50px 170px rgba(0,0,0,0.07));
           animation: float 4s ease-in-out infinite;
           position: relative;
           z-index: 50;
