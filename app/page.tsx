@@ -192,7 +192,7 @@ export default function Home() {
           grid-template-columns: 1fr 1fr;
           align-items: center;
           min-height: auto;
-          padding: 48px 54px 40px;
+          padding: 36px 54px 32px;
           gap: 64px;
           position: relative;
           overflow: hidden;
@@ -265,7 +265,7 @@ export default function Home() {
   
   .hero-statement .gold-text {
     font-size: 28px;
-    color: var(--dark);
+    color: #C8A96B;
     font-weight: 700;
   }
   
