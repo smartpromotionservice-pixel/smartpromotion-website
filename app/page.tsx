@@ -216,7 +216,7 @@ export default function Home() {
   font-weight: 700;
   line-height: 1.3;
   color: var(--dark);
-  margin-bottom: 16px;
+  margin-bottom: 48px;
   letter-spacing: -0.01em;
   max-width: 650px;
   text-align: left;
@@ -335,7 +335,7 @@ export default function Home() {
 
         @keyframes float {
           0%, 100% { transform: rotate(12deg) translateY(-40px); }
-          50% { transform: rotate(12deg) translateY(-54px); }
+          50% { transform: rotate(12deg) translateY(-62px); }
         }
 
         /* ─── POZNAJ ─── */
