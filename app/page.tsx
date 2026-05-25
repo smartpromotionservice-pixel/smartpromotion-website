@@ -870,7 +870,6 @@ export default function Home() {
           font-weight: 700;
           line-height: 1.3;
           margin-bottom: 0;
-          padding-left: 28px;
         }
 
         .tools-section h2 {
