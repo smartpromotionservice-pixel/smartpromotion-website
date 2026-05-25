@@ -610,6 +610,7 @@ export default function Home() {
           margin-bottom: 8px;
           color: var(--text);
           line-height: 1.3;
+          padding-left: 20px;
         }
 
         .product-card .sub {
@@ -617,10 +618,12 @@ export default function Home() {
           color: var(--text-light);
           font-weight: 600;
           margin-bottom: 20px;
+          padding-left: 20px;
         }
 
         .product-card ul {
           list-style: none;
+          padding-left: 20px;
         }
 
         .product-card li {
