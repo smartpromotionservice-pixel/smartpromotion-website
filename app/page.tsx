@@ -680,7 +680,7 @@ export default function Home() {
         .step {
           background: var(--bg-card);
           border-radius: var(--r-lg);
-          padding: 17px 20px;
+          padding: 24px 20px;
           border: 1.5px solid var(--border);
           transition: all 0.3s ease-in-out;
           display: flex;
@@ -727,8 +727,8 @@ export default function Home() {
           display: flex;
           justify-content: center;
           align-items: center;
-          height: 72px;
-          width: 72px;
+          height: 80px;
+          width: 80px;
           margin-left: auto;
           margin-right: auto;
         }
@@ -1545,7 +1545,7 @@ export default function Home() {
           <div className="use-case"><span className="icon">🏛️</span>Miejsca<br />publiczne</div>
           <div className="use-case"><span className="icon">🛒</span>e-commerce<br />i retail</div>
           <div className="use-case"><span className="icon">🎓</span>instytucje<br />kultury i edukacji</div>
-          <div className="use-case"><span className="icon">��️</span>fundacje i<br />stowarzyszenia</div>
+          <div className="use-case"><span className="icon">���️</span>fundacje i<br />stowarzyszenia</div>
           <div className="use-case"><span className="icon">🎉</span>Eventy, imprezy,<br />wydarzenia</div>
           <div className="use-case"><span className="icon">���</span>Targi, wystawy<br />i konferencje</div>
           <div className="use-case"><span className="icon">✦</span>I wiele<br />więcej</div>
