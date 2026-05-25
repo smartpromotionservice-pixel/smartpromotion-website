@@ -854,6 +854,25 @@ export default function Home() {
           padding: 0 54px;
         }
 
+        .tools-strip-inner {
+          max-width: 1400px;
+          margin: 0 auto;
+          padding: 46px 54px;
+          display: grid;
+          grid-template-columns: 1.5fr 1fr 1fr 1fr;
+          gap: 45px;
+          align-items: center;
+        }
+
+        .tools-headline h2 {
+          font-family: 'Outfit', sans-serif;
+          font-size: 29px;
+          font-weight: 700;
+          line-height: 1.3;
+          margin-bottom: 0;
+          padding-left: 28px;
+        }
+
         .tools-section h2 {
           font-family: 'Inter', sans-serif;
           font-size: 31px;
@@ -888,6 +907,10 @@ export default function Home() {
           text-align: center;
           padding: 22px;
           transition: transform 0.3s ease-in-out;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          flex: 1;
         }
         .tool-item:hover { transform: translateY(-4px); }
 
@@ -1214,7 +1237,7 @@ export default function Home() {
         .hero-content { animation: fadeUp .7s ease both; }
         .hero-image-anim { animation: fadeUp .7s ease .15s both; }
 
-        /* ─��─ RESPONSIVE ─── */
+        /* ─��─ RESPONSIVE ──��� */
         @media (max-width: 900px) {
           .nav-inner { padding: 16px 24px; }
           .hero {
@@ -1248,6 +1271,13 @@ export default function Home() {
             padding: 30px;
           }
           .benefits-strip-inner {
+            padding: 44px 24px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 56px;
+            align-items: center;
+          }
+          .tools-strip-inner {
             padding: 44px 24px;
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -1527,8 +1557,10 @@ export default function Home() {
       {/* TOOLS */}
       <section className="tools-section animate-section">
         <div className="tools-section-inner">
-        <h2><strong>iBrelok to narzędzie, które pracuje dla Ciebie</strong></h2>
-        <div className="tools-grid">
+        <div className="tools-strip-inner">
+          <div className="tools-headline">
+            <h2>iBrelok to narzędzie, które pracuje dla Ciebie</h2>
+          </div>
           <div className="tool-item">
             <div className="icon">
               <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/111-TeiMNguxGGq7PozvvDS5SLFNXnZBvN.png" alt="Narzędzie sprzedażowe" />
