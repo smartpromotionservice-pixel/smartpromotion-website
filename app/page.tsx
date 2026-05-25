@@ -308,33 +308,27 @@ export default function Home() {
           align-items: center;
           width: 100%;
           height: 500px;
-          background: linear-gradient(135deg, rgba(255,255,255,0.4) 0%, rgba(255,255,255,0.2) 100%);
-          border: 1px solid rgba(210, 171, 100, 0.15);
-          border-radius: 20px;
-          backdrop-filter: blur(10px);
+          background: transparent;
+          border: none;
+          border-radius: 0;
+          backdrop-filter: none;
           position: relative;
           overflow: visible;
         }
 
         .hero-image::before {
-          content: '';
-          position: absolute;
-          top: -50%;
-          right: -50%;
-          width: 400px;
-          height: 400px;
-          background: radial-gradient(circle, rgba(210,171,100,0.1) 0%, transparent 70%);
-          border-radius: 50%;
+          display: none;
         }
 
         .hero-image img {
-          max-width: 90%;
+          max-width: 60%;
           height: auto;
-          filter: drop-shadow(0 30px 60px rgba(0,0,0,0.12)) drop-shadow(0 8px 16px rgba(0,0,0,0.08));
+          filter: drop-shadow(0 20px 40px rgba(0,0,0,0.1));
           animation: float 4s ease-in-out infinite;
           position: relative;
           z-index: 1;
-          transform: rotate(12deg);
+          transform: rotate(12deg) translateY(-40px);
+          margin-left: 60px;
         }
 
         .hero-image svg {
@@ -347,8 +341,8 @@ export default function Home() {
         }
 
         @keyframes float {
-          0%, 100% { transform: translateY(0px) rotate(12deg); }
-          50% { transform: translateY(-14px) rotate(12deg); }
+          0%, 100% { transform: rotate(12deg) translateY(-40px); }
+          50% { transform: rotate(12deg) translateY(-54px); }
         }
 
         /* ─── POZNAJ ─── */
