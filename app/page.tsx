@@ -322,7 +322,7 @@ export default function Home() {
         }
 
         .hero-image img {
-          max-width: 60%;
+          max-width: 50%;
           height: auto;
           filter: drop-shadow(0 40px 80px rgba(0,0,0,0.08));
           animation: float 4s ease-in-out infinite;
@@ -350,7 +350,7 @@ export default function Home() {
         .poznaj-wrapper {
           max-width: 1400px;
           margin: 0 auto;
-          padding: 52px 54px 52px;
+          padding: 46px 54px 46px;
         }
 
         .section-poznaj {
@@ -359,8 +359,8 @@ export default function Home() {
           border-radius: var(--r-lg);
           padding: 56px;
           display: grid;
-          grid-template-columns: 1fr 1fr;
-          gap: 56px;
+          grid-template-columns: 1fr;
+          gap: 0;
           align-items: start;
           width: 100%;
         }
@@ -509,7 +509,7 @@ export default function Home() {
         .benefits-strip-inner {
           max-width: 1400px;
           margin: 0 auto;
-          padding: 52px 54px;
+          padding: 46px 54px;
           display: grid;
           grid-template-columns: 1.5fr 1fr 1fr 1fr;
           gap: 45px;
@@ -573,7 +573,7 @@ export default function Home() {
         .section-label {
           max-width: 1400px;
           margin: 0 auto;
-          padding: 52px 54px 0 54px;
+          padding: 46px 54px 0 54px;
           font-size: 31px;
           font-weight: 700;
           letter-spacing: 0.06em;
@@ -586,7 +586,7 @@ export default function Home() {
         .product-cards-wrapper {
           max-width: 1400px;
           margin: 0 auto;
-          padding: 0 54px 52px 54px;
+          padding: 0 54px 46px 54px;
           display: flex;
           flex-direction: column;
           gap: 22px;
@@ -649,7 +649,7 @@ export default function Home() {
         /* ─── HOW IT WORKS ─── */
         .how-it-works {
           background: var(--bg);
-          padding: 52px 0;
+          padding: 46px 0;
           text-align: center;
           margin-bottom: 0;
         }
@@ -680,7 +680,7 @@ export default function Home() {
         .step {
           background: var(--bg-card);
           border-radius: var(--r-lg);
-          padding: 32px 24px;
+          padding: 24px 20px;
           border: 1.5px solid var(--border);
           transition: all 0.3s ease-in-out;
           display: flex;
@@ -688,8 +688,8 @@ export default function Home() {
           justify-content: flex-start;
           align-items: center;
           text-align: center;
-          gap: 12px;
-          min-height: 450px;
+          gap: 10px;
+          min-height: 380px;
           position: relative;
         }
         
@@ -722,12 +722,12 @@ export default function Home() {
         .step-icon {
           font-size: 44px;
           line-height: 1;
-          margin-bottom: 8px;
+          margin-bottom: 6px;
           display: flex;
           justify-content: center;
           align-items: center;
-          height: 160px;
-          width: 160px;
+          height: 140px;
+          width: 140px;
           margin-left: auto;
           margin-right: auto;
         }
@@ -788,7 +788,7 @@ export default function Home() {
         /* ─── SHAPES ─── */
         .shapes-section {
           background: var(--bg-soft);
-          padding: 52px 0;
+          padding: 46px 0;
           text-align: center;
           margin-bottom: 0;
         }
@@ -836,7 +836,7 @@ export default function Home() {
         /* ─── TOOLS ─── */
         .tools-section {
           background: var(--bg);
-          padding: 52px 0;
+          padding: 46px 0;
           text-align: center;
           margin-bottom: 0;
         }
@@ -914,7 +914,7 @@ export default function Home() {
         /* ─── ZASTOSOWANIA ─── */
         .zastosowania {
           background: var(--bg-soft);
-          padding: 52px 0;
+          padding: 46px 0;
           margin-bottom: 0;
         }
         .zastosowania-inner {
@@ -971,7 +971,7 @@ export default function Home() {
         /* ─── DLACZEGO ─── */
         .dlaczego {
           background: var(--bg-soft);
-          padding: 52px 0;
+          padding: 46px 0;
           margin-bottom: 0;
         }
         .dlaczego-inner {
@@ -1072,7 +1072,7 @@ export default function Home() {
 
         /* ─── CONTACT ─── */
         .contact {
-          padding: 52px 0;
+          padding: 46px 0;
           margin-bottom: 0;
         }
         .contact-inner {
@@ -1358,16 +1358,6 @@ export default function Home() {
               <li>Jeden brelok, dwa światy — komunikacja firmowa i prywatna</li>
             </ul>
           </div>
-          <div className="video-thumb">
-            <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
-              <rect width="400" height="300" fill="#f0ebe3" rx="24" />
-              <circle cx="200" cy="150" r="120" fill="#e8e0d5" opacity="0.6" />
-              <circle cx="200" cy="150" r="80" fill="#ddd5c8" opacity="0.5" />
-              <text x="200" y="145" textAnchor="middle" fontFamily="Outfit, sans-serif" fontSize="28" fontWeight="700" fill="#c0a878">iBrelok</text>
-              <text x="200" y="168" textAnchor="middle" fontFamily="Outfit, sans-serif" fontSize="11" fill="#aaa" letterSpacing="2">NFC</text>
-            </svg>
-            <div className="play-btn"></div>
-          </div>
         </div>
       </section>
 
@@ -1375,7 +1365,7 @@ export default function Home() {
       <section className="benefits-strip animate-section">
         <div className="benefits-strip-inner">
         <div className="benefit-headline">
-          <h2>iBrelok zmienia sposób, w jaki marki nawiązują relacje z klientami.</h2>
+          <h2>iBrelok zmienia sposób,<br />w jaki marki nawiązują<br />relacje z klientami.</h2>
           <p>To narzędzie sprzedażowe, marketingowe i brandingowe, które generuje realne wyniki - ruch, leady i sprzedaż.</p>
         </div>
         <div className="benefit-item">
@@ -1497,7 +1487,7 @@ export default function Home() {
               <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/5-6IN5rcLkqOUPICe6dMVMji4RLiFg4M.png" alt="Wzrost i rezultaty" />
             </div>
             <h4>Zyskujesz ruch, leady i sprzedaż</h4>
-            <p>Każde użycie iBreloka to mierzalny ruch, nowy lead i realne wsparcie Twojej sprzedaży oraz wizerunku marki.</p>
+            <p>Każde użycie iBreloka to mierzalny ruch, nowy lead i wsparcie Twojej sprzedaży oraz wizerunku marki.</p>
           </div>
         </div>
         </div>
