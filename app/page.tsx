@@ -874,8 +874,8 @@ export default function Home() {
         .tool-item:hover { transform: translateY(-4px); }
 
         .tool-icon {
-          width: 80px;
-          height: 80px;
+          width: 48px;
+          height: 48px;
           margin: 0 auto 14px;
           color: var(--gold);
           display: flex;
@@ -884,8 +884,8 @@ export default function Home() {
         }
 
         .tool-icon img {
-          width: 80px;
-          height: 80px;
+          width: 48px;
+          height: 48px;
         }
 
         .tool-item h4 {
@@ -1549,7 +1549,7 @@ export default function Home() {
           <div className="use-case"><span className="icon">🏛️</span>Miejsca<br />publiczne</div>
           <div className="use-case"><span className="icon">🛒</span>e-commerce<br />i retail</div>
           <div className="use-case"><span className="icon">🎓</span>instytucje<br />kultury i edukacji</div>
-          <div className="use-case"><span className="icon">❤️</span>fundacje i<br />stowarzyszenia</div>
+          <div className="use-case"><span className="icon">��️</span>fundacje i<br />stowarzyszenia</div>
           <div className="use-case"><span className="icon">🎉</span>Eventy, imprezy,<br />wydarzenia</div>
           <div className="use-case"><span className="icon">���</span>Targi, wystawy<br />i konferencje</div>
           <div className="use-case"><span className="icon">✦</span>I wiele<br />więcej</div>
