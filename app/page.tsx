@@ -685,10 +685,10 @@ export default function Home() {
           transition: all 0.3s ease-in-out;
           display: flex;
           flex-direction: column;
-          justify-content: space-between;
+          justify-content: center;
           align-items: center;
           text-align: center;
-          gap: 10px;
+          gap: 0;
           min-height: 380px;
           position: relative;
         }
@@ -723,7 +723,7 @@ export default function Home() {
           font-size: 44px;
           line-height: 1;
           margin-top: 12px;
-          margin-bottom: 14px;
+          margin-bottom: 18px;
           display: flex;
           justify-content: center;
           align-items: center;
@@ -742,11 +742,11 @@ export default function Home() {
         .step h4 {
           font-size: 17px;
           font-weight: 700;
-          margin-bottom: 6px;
+          margin-bottom: 4px;
           line-height: 1.4;
           text-align: center;
           color: var(--dark);
-          margin-top: 4px;
+          margin-top: 0;
         }
 
         .step p {
@@ -755,6 +755,7 @@ export default function Home() {
           line-height: 1.6;
           text-align: center;
           font-weight: 400;
+          margin-bottom: 16px;
         }
         .step:hover { 
           border-color: var(--gold);
