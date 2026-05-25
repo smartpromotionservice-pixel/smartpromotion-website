@@ -722,6 +722,7 @@ export default function Home() {
         .step-icon {
           font-size: 44px;
           line-height: 1;
+          margin-top: 12px;
           margin-bottom: 14px;
           display: flex;
           justify-content: center;
