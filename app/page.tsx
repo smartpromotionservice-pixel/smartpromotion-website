@@ -408,8 +408,8 @@ export default function Home() {
         }
         .check-list li::before {
           content: '';
-          width: 22px;
-          height: 22px;
+          width: 18px;
+          height: 18px;
           background: transparent;
           border: 1.5px solid var(--gold);
           border-radius: 50%;
@@ -1337,7 +1337,7 @@ export default function Home() {
         <div className="section-poznaj">
           <div>
             <h2>Poznaj iBrelok</h2>
-            <p>iBrelok to innowacyjne rozwiązanie łączące gadżet reklamowy z technologią, marketingiem cyfrowym i funkcją praktyczną dla firmy i klienta.</p>
+            <p>iBrelok to innowacyjne rozwiązanie łączące gadżet reklamowy z technologią,<br />marketingiem cyfrowym i funkcją praktyczną dla firmy i klienta.</p>
             <ul className="check-list">
               <li>Technologia NFC — natychmiastowe działanie po zbliżeniu do telefonu</li>
               <li>Połączenie funkcji marketingowej z praktycznym codziennym użyciem</li>
