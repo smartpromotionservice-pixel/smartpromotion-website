@@ -187,7 +187,7 @@ export default function Home() {
           padding: 28px 54px 24px;
           gap: 64px;
           position: relative;
-          overflow: hidden;
+          overflow: visible;
         }
 
         .hero::before {
@@ -316,7 +316,7 @@ export default function Home() {
         .hero-image img {
           max-width: 55%;
           height: auto;
-          filter: drop-shadow(0 50px 100px rgba(0,0,0,0.08));
+          filter: drop-shadow(0 60px 140px rgba(0,0,0,0.12));
           animation: float 4s ease-in-out infinite;
           position: relative;
           z-index: 50;
@@ -335,7 +335,7 @@ export default function Home() {
 
         @keyframes float {
           0%, 100% { transform: rotate(12deg) translateY(-40px); }
-          50% { transform: rotate(12deg) translateY(-62px); }
+          50% { transform: rotate(12deg) translateY(-70px); }
         }
 
         /* ─── POZNAJ ─── */
