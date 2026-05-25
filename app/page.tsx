@@ -986,6 +986,7 @@ export default function Home() {
           gap: 0;
           max-width: 100%;
           counter-reset: item;
+          padding-left: 28px;
         }
         
         .reason-list li {
@@ -1084,7 +1085,7 @@ export default function Home() {
           max-width: calc(100% - 28px);
         }
 
-        .contact-info { list-style: none; }
+        .contact-info { list-style: none; padding-left: 28px; }
         .contact-info li {
           display: flex;
           align-items: center;
