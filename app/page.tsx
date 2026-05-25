@@ -192,7 +192,7 @@ export default function Home() {
           grid-template-columns: 1fr 1fr;
           align-items: center;
           min-height: auto;
-          padding: 60px 54px 48px;
+          padding: 48px 54px 40px;
           gap: 64px;
           position: relative;
           overflow: hidden;
@@ -345,7 +345,7 @@ export default function Home() {
         .poznaj-wrapper {
           max-width: 1400px;
           margin: 0 auto;
-          padding: 64px 54px 64px;
+          padding: 60px 54px 60px;
         }
 
         .section-poznaj {
@@ -504,7 +504,7 @@ export default function Home() {
         .benefits-strip-inner {
           max-width: 1400px;
           margin: 0 auto;
-          padding: 64px 54px;
+          padding: 60px 54px;
           display: grid;
           grid-template-columns: 1.5fr 1fr 1fr 1fr;
           gap: 45px;
@@ -568,20 +568,20 @@ export default function Home() {
         .section-label {
           max-width: 1400px;
           margin: 0 auto;
-          padding: 64px 54px 0 54px;
+          padding: 60px 54px 0 54px;
           font-size: 31px;
           font-weight: 700;
           letter-spacing: 0.06em;
           color: var(--text);
-          margin-bottom: 32px;
-          text-align: right;
+          margin-bottom: 24px;
+          text-align: left;
           margin-top: 0;
         }
 
         .product-cards-wrapper {
           max-width: 1400px;
           margin: 0 auto;
-          padding: 0 54px 64px 54px;
+          padding: 0 54px 60px 54px;
           display: flex;
           flex-direction: column;
           gap: 22px;
@@ -644,7 +644,7 @@ export default function Home() {
         /* ─── HOW IT WORKS ─── */
         .how-it-works {
           background: var(--bg);
-          padding: 64px 0;
+          padding: 60px 0;
           text-align: center;
           margin-bottom: 0;
         }
@@ -783,7 +783,7 @@ export default function Home() {
         /* ─── SHAPES ─── */
         .shapes-section {
           background: var(--bg-soft);
-          padding: 64px 0;
+          padding: 60px 0;
           text-align: center;
           margin-bottom: 0;
         }
@@ -831,7 +831,7 @@ export default function Home() {
         /* ─── TOOLS ─── */
         .tools-section {
           background: var(--bg);
-          padding: 64px 0;
+          padding: 60px 0;
           text-align: center;
           margin-bottom: 0;
         }
@@ -909,7 +909,7 @@ export default function Home() {
         /* ─── ZASTOSOWANIA ─── */
         .zastosowania {
           background: var(--bg-soft);
-          padding: 64px 0;
+          padding: 60px 0;
           margin-bottom: 0;
         }
         .zastosowania-inner {
@@ -966,7 +966,7 @@ export default function Home() {
         /* ─── DLACZEGO ─── */
         .dlaczego {
           background: var(--bg-soft);
-          padding: 64px 0;
+          padding: 60px 0;
           margin-bottom: 0;
         }
         .dlaczego-inner {
@@ -980,7 +980,7 @@ export default function Home() {
           font-weight: 700;
           letter-spacing: 0.06em;
           color: var(--text);
-          margin-bottom: 40px;
+          margin-bottom: 32px;
           text-align: left;
           padding: 0;
           margin-top: 0;
@@ -991,19 +991,20 @@ export default function Home() {
           list-style: none;
           display: flex;
           flex-direction: column;
-          gap: 32px;
+          gap: 0;
           max-width: 100%;
           counter-reset: item;
         }
         
         .reason-list li {
           display: flex;
-          gap: 16px;
+          gap: 0;
           align-items: flex-start;
-          padding: 0;
+          padding: 24px 0;
           background: transparent;
           border-radius: 0;
           border: none;
+          border-bottom: 1px solid var(--border);
           text-align: left;
           line-height: 1.6;
           cursor: default;
@@ -1011,6 +1012,7 @@ export default function Home() {
           counter-increment: item;
           position: relative;
           transition: opacity 250ms ease-out;
+          flex-direction: column;
         }
         
         .reason-list li:last-child {
@@ -1018,45 +1020,32 @@ export default function Home() {
         }
         
         .reason-list li::before {
-          content: '→';
-          width: 16px;
-          height: 20px;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          background: transparent;
-          border: none;
-          border-radius: 0;
-          font-size: 14px;
-          font-weight: 400;
-          color: var(--gold);
-          flex-shrink: 0;
-          margin-top: 2px;
-          transition: transform 250ms ease-out;
+          content: '';
+          display: none;
         }
 
         .reason-list li:hover::before {
-          transform: translateX(4px);
+          transform: none;
         }
 
         .reason-list li:hover {
-          opacity: 0.95;
+          opacity: 1;
         }
 
         .reason-content {
           display: flex;
           flex-direction: column;
-          gap: 6px;
+          gap: 8px;
           flex: 1;
           transition: opacity 250ms ease-out;
         }
 
         .reason-list li:hover .reason-content {
-          opacity: 0.9;
+          opacity: 1;
         }
 
         .reason-title {
-          font-size: 17px;
+          font-size: 19px;
           font-weight: 700;
           color: var(--dark);
           line-height: 1.4;
@@ -1078,7 +1067,7 @@ export default function Home() {
 
         /* ─── CONTACT ─── */
         .contact {
-          padding: 64px 0;
+          padding: 60px 0;
           margin-bottom: 0;
         }
         .contact-inner {
@@ -1210,7 +1199,7 @@ export default function Home() {
           .hero {
             grid-template-columns: 1fr;
             gap: 40px;
-            padding: 48px 24px 48px;
+            padding: 40px 24px 36px;
           }
           .hero-image {
             height: 350px;
@@ -1232,32 +1221,32 @@ export default function Home() {
             margin-top: 6px;
           }
           .hero h1 { font-size: 36px; }
-          .poznaj-wrapper { padding: 48px 24px 48px; }
+          .poznaj-wrapper { padding: 44px 24px 44px; }
           .section-poznaj {
             grid-template-columns: 1fr;
             padding: 30px;
           }
           .benefits-strip-inner {
-            padding: 48px 24px;
+            padding: 44px 24px;
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 56px;
             align-items: center;
           }
           .section-label { padding: 48px 24px 0 24px; margin-bottom: 16px; }
-          .product-cards-wrapper { padding: 0 24px 48px 24px; margin-bottom: 0; }
+          .product-cards-wrapper { padding: 0 24px 44px 24px; margin-bottom: 0; }
           .product-card {
             padding: 28px 24px;
           }
-          .how-it-works { padding: 48px 0; }
+          .how-it-works { padding: 44px 0; }
           .how-it-works-inner,
           .shapes-section-inner,
           .tools-section-inner,
           .zastosowania-inner,
           .dlaczego-inner,
           .contact-inner { padding: 0 24px; }
-          .shapes-section { padding: 48px 0; }
-          .tools-section { padding: 48px 0; }
+          .shapes-section { padding: 44px 0; }
+          .tools-section { padding: 44px 0; }
           .tools-grid { grid-template-columns: 1fr 1fr; }
           .tool-item .icon {
             height: 120px;
