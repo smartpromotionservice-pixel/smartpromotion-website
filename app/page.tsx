@@ -722,7 +722,7 @@ export default function Home() {
         .step-icon {
           font-size: 44px;
           line-height: 1;
-          margin-bottom: 6px;
+          margin-bottom: 14px;
           display: flex;
           justify-content: center;
           align-items: center;
@@ -1448,7 +1448,7 @@ export default function Home() {
           <div className="step">
             <span className="step-num">1</span>
             <div className="step-icon">
-              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/1-wvqEQgoz1RGBMQPAF5KxwPSs4Mn20K.png" alt="Aktywacja iBreloka" />
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/1-JxUbZILMQE2ulo2DueuvQS6aG8mekQ.png" alt="Aktywacja iBreloka" />
             </div>
             <h4>Aktywujemy Twojego breloka</h4>
             <p>Programujemy iBrelok linkiem do Twojej oferty, strony lub dowolnej treści marketingowej.</p>
@@ -1456,7 +1456,7 @@ export default function Home() {
           <div className="step">
             <span className="step-num">2</span>
             <div className="step-icon">
-              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/2-BHJUxT6aACNz7YbOXpdIhKIDO76teL.png" alt="Przekazanie breloka klientowi" />
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/2-fga6rBC4m5yshkQ2nbWG1OYjx7MqoR.png" alt="Przekazanie breloka klientowi" />
             </div>
             <h4>Przekazujesz iBrelok klientowi</h4>
             <p>Wręczasz praktyczny gadżet, który od razu buduje pozytywne skojarzenie z Twoją marką.</p>
@@ -1464,7 +1464,7 @@ export default function Home() {
           <div className="step">
             <span className="step-num">3</span>
             <div className="step-icon">
-              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/3%20-t3AbW8WJvRRFSKqp7UZFl947i4vagR.png" alt="Zbliżenie breloka do telefonu" />
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/3-HNj64xG2uVsZBnmDBoBPtZh0EZZD6n.png" alt="Zbliżenie breloka do telefonu" />
             </div>
             <h4>Klient zbliża iBrelok do telefonu</h4>
             <p>Jedno zbliżenie iBreloka do smartfona - szybko, wygodnie i bez aplikacji.</p>
@@ -1472,7 +1472,7 @@ export default function Home() {
           <div className="step">
             <span className="step-num">4</span>
             <div className="step-icon">
-              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/4-PSFLgO8hTKuMEmxuXEwKQnziIQ8pkY.png" alt="Otwarcie treści na telefonie" />
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/4-cOlfJdNOCpLDLTdcre3w75GFvQdpAo.png" alt="Otwarcie treści na telefonie" />
             </div>
             <h4>Telefon otwiera Twoją treść</h4>
             <p>Klient automatycznie trafia do Twojej oferty, promocji, formularza lub na dowolną wybraną stronę.</p>
@@ -1480,7 +1480,7 @@ export default function Home() {
           <div className="step">
             <span className="step-num">5</span>
             <div className="step-icon">
-              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/5-6IN5rcLkqOUPICe6dMVMji4RLiFg4M.png" alt="Wzrost i rezultaty" />
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/5-RYjTR1Qgb1jsqlDCvlte9NEqLabA7N.png" alt="Wzrost i rezultaty" />
             </div>
             <h4>Zyskujesz ruch, leady i sprzedaż</h4>
             <p>Każde użycie iBreloka to mierzalny ruch, nowy lead i wsparcie Twojej sprzedaży oraz wizerunku marki.</p>
