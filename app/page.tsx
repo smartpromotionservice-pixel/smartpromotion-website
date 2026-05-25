@@ -685,7 +685,7 @@ export default function Home() {
           transition: all 0.3s ease-in-out;
           display: flex;
           flex-direction: column;
-          justify-content: flex-start;
+          justify-content: space-between;
           align-items: center;
           text-align: center;
           gap: 10px;
