@@ -874,8 +874,8 @@ export default function Home() {
         .tool-item:hover { transform: translateY(-4px); }
 
         .tool-icon {
-          width: 54px;
-          height: 54px;
+          width: 80px;
+          height: 80px;
           margin: 0 auto 14px;
           color: var(--gold);
           display: flex;
@@ -884,8 +884,8 @@ export default function Home() {
         }
 
         .tool-icon img {
-          width: 54px;
-          height: 54px;
+          width: 80px;
+          height: 80px;
         }
 
         .tool-item h4 {
@@ -1410,36 +1410,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* TOOLS */}
-      <section className="tools-strip animate-section">
-        <div className="tools-strip-inner">
-          <div className="tools-headline">
-            <h2>iBrelok to narzędzie, które pracuje dla Ciebie</h2>
-          </div>
-          <div className="tool-item">
-            <div className="tool-icon">
-              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/111-TeiMNguxGGq7PozvvDS5SLFNXnZBvN.png" alt="Narzędzie sprzedażowe" />
-            </div>
-            <h4>Narzędzie sprzedażowe</h4>
-            <p>Prowadzi klienta bezpośrednio do oferty, promocji, kontaktu, formularza czy katalogu.</p>
-          </div>
-          <div className="tool-item">
-            <div className="tool-icon">
-              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/222-6kd77bXZhFKlA8f206k9BxH9tuVG0q.png" alt="Narzędzie marketingowe" />
-            </div>
-            <h4>Narzędzie marketingowe</h4>
-            <p>Zwiększa zainteresowanie ofertą, generuje ruch, nowe leady i zasięgi.</p>
-          </div>
-          <div className="tool-item">
-            <div className="tool-icon">
-              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/333-UBVxwx5hhA72fHL9phDt1WN8oQgCoH.png" alt="Narzędzie brandingowe" />
-            </div>
-            <h4>Narzędzie brandingowe</h4>
-            <p>Klient ma Twoje logo przy sobie – staje się nośnikiem Twojej marki.</p>
-          </div>
-        </div>
-      </section>
-
       {/* PRODUCT VERSIONS */}
       <div className="section-label animate-section">Produkt</div>
 
@@ -1537,6 +1507,36 @@ export default function Home() {
           <div className="shape-item">🏠</div>
           <div className="shape-item">🔷</div>
         </div>
+        </div>
+      </section>
+
+      {/* TOOLS */}
+      <section className="tools-strip animate-section">
+        <div className="tools-strip-inner">
+          <div className="tools-headline">
+            <h2>iBrelok to narzędzie, które pracuje dla Ciebie</h2>
+          </div>
+          <div className="tool-item">
+            <div className="tool-icon">
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/111-TeiMNguxGGq7PozvvDS5SLFNXnZBvN.png" alt="Narzędzie sprzedażowe" />
+            </div>
+            <h4>Narzędzie sprzedażowe</h4>
+            <p>Prowadzi klienta bezpośrednio do oferty, promocji, kontaktu, formularza czy katalogu.</p>
+          </div>
+          <div className="tool-item">
+            <div className="tool-icon">
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/222-6kd77bXZhFKlA8f206k9BxH9tuVG0q.png" alt="Narzędzie marketingowe" />
+            </div>
+            <h4>Narzędzie marketingowe</h4>
+            <p>Zwiększa zainteresowanie ofertą, generuje ruch, nowe leady i zasięgi.</p>
+          </div>
+          <div className="tool-item">
+            <div className="tool-icon">
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/333-UBVxwx5hhA72fHL9phDt1WN8oQgCoH.png" alt="Narzędzie brandingowe" />
+            </div>
+            <h4>Narzędzie brandingowe</h4>
+            <p>Klient ma Twoje logo przy sobie – staje się nośnikiem Twojej marki.</p>
+          </div>
         </div>
       </section>
 
