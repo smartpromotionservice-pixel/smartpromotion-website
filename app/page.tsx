@@ -726,8 +726,8 @@ export default function Home() {
           display: flex;
           justify-content: center;
           align-items: center;
-          height: 112px;
-          width: 112px;
+          height: 80px;
+          width: 80px;
           margin-left: auto;
           margin-right: auto;
         }
