@@ -1415,7 +1415,7 @@ export default function Home() {
             <li>Dowolny kształt i wielkość</li>
             <li>Zabezpieczenie żywicą z obu stron</li>
             <li>Łańcuszek, ring – metal</li>
-            <li>obwódka plastikowa w różnych kolorach</li>
+            <li>Obwódka plastikowa w różnych kolorach</li>
           </ul>
         </div>
       </div>
@@ -1431,7 +1431,7 @@ export default function Home() {
             <li>Dowolny kształt i wielkość</li>
             <li>Zabezpieczenie żywicą z obu stron</li>
             <li>Łańcuszek, ring – metal</li>
-            <li>obwódka plastikowa w różnych kolorach</li>
+            <li>Obwódka plastikowa w różnych kolorach</li>
           </ul>
         </div>
       </div>
