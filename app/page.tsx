@@ -865,9 +865,9 @@ export default function Home() {
         .tool-item:hover { transform: translateY(-4px); }
 
         .tool-icon {
-          width: 48px;
-          height: 48px;
-          margin: 0 auto 14px;
+          width: 68px;
+          height: 68px;
+          margin: 0 auto 21px;
           color: var(--gold);
           display: flex;
           align-items: center;
@@ -875,8 +875,8 @@ export default function Home() {
         }
 
         .tool-icon img {
-          width: 48px;
-          height: 48px;
+          width: 68px;
+          height: 68px;
         }
 
         .tool-item h4 {
@@ -1509,21 +1509,21 @@ export default function Home() {
           </div>
           <div className="tool-item">
             <div className="tool-icon">
-              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/111-TeiMNguxGGq7PozvvDS5SLFNXnZBvN.png" alt="Narzędzie sprzedażowe" />
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/111-Iy3qka5DXyBY01tmQYKD8gKMPQCVWl.png" alt="Narzędzie sprzedażowe" />
             </div>
             <h4>Narzędzie sprzedażowe</h4>
             <p>Prowadzi klienta bezpośrednio do oferty, promocji, kontaktu, formularza czy katalogu.</p>
           </div>
           <div className="tool-item">
             <div className="tool-icon">
-              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/222-6kd77bXZhFKlA8f206k9BxH9tuVG0q.png" alt="Narzędzie marketingowe" />
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/222-YOAXoK272MfiM1ltDlA9mNwEToncRH.png" alt="Narzędzie marketingowe" />
             </div>
             <h4>Narzędzie marketingowe</h4>
             <p>Zwiększa zainteresowanie ofertą, generuje ruch, nowe leady i zasięgi.</p>
           </div>
           <div className="tool-item">
             <div className="tool-icon">
-              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/333-UBVxwx5hhA72fHL9phDt1WN8oQgCoH.png" alt="Narzędzie brandingowe" />
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/333-RBQqQlvQczemcDnKdUOGAIuHiYy1ub.png" alt="Narzędzie brandingowe" />
             </div>
             <h4>Narzędzie brandingowe</h4>
             <p>Klient ma Twoje logo przy sobie – staje się nośnikiem Twojej marki.</p>
