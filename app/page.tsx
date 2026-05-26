@@ -680,12 +680,12 @@ export default function Home() {
         .step {
           background: var(--bg-card);
           border-radius: var(--r-lg);
-          padding: 20px 20px 20px 20px;
+          padding: 18px 20px 18px 20px;
           border: 1.5px solid var(--border);
           transition: all 0.3s ease-in-out;
           display: flex;
           flex-direction: column;
-          justify-content: space-between;
+          justify-content: flex-start;
           align-items: center;
           text-align: center;
           gap: 0;
@@ -722,7 +722,7 @@ export default function Home() {
         .step-icon {
           font-size: 44px;
           line-height: 1;
-          margin-top: 0;
+          margin-top: 6px;
           margin-bottom: 14px;
           display: flex;
           justify-content: center;
@@ -742,7 +742,7 @@ export default function Home() {
         .step h4 {
           font-size: 17px;
           font-weight: 700;
-          margin-bottom: 12px;
+          margin-bottom: 14px;
           line-height: 1.4;
           text-align: center;
           color: var(--dark);
