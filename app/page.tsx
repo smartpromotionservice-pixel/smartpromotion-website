@@ -1379,11 +1379,11 @@ export default function Home() {
         <div className="benefit-item">
           <div className="benefit-icon">
             <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="24" cy="24" r="22" stroke="#D4AF37" strokeWidth="2" />
-              <path d="M16 24c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8-8 8" stroke="#D4AF37" strokeWidth="2" strokeLinecap="round" />
-              <path d="M24 20v8M20 24h8" stroke="#D4AF37" strokeWidth="2" strokeLinecap="round" />
-              <circle cx="32" cy="16" r="4" fill="#D4AF37" opacity=".3" />
-              <path d="M30 14l4 4" stroke="#D4AF37" strokeWidth="1.5" strokeLinecap="round" />
+              <circle cx="24" cy="24" r="22" stroke="#D2AB64" strokeWidth="2" />
+              <path d="M16 24c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8-8 8" stroke="#D2AB64" strokeWidth="2" strokeLinecap="round" />
+              <path d="M24 20v8M20 24h8" stroke="#D2AB64" strokeWidth="2" strokeLinecap="round" />
+              <circle cx="32" cy="16" r="4" fill="#D2AB64" opacity=".3" />
+              <path d="M30 14l4 4" stroke="#D2AB64" strokeWidth="1.5" strokeLinecap="round" />
             </svg>
           </div>
           <h4>Generuje ruch</h4>
@@ -1392,10 +1392,10 @@ export default function Home() {
         <div className="benefit-item">
           <div className="benefit-icon">
             <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect x="8" y="28" width="8" height="14" rx="2" fill="#D4AF37" opacity=".4" />
-              <rect x="20" y="20" width="8" height="22" rx="2" fill="#D4AF37" opacity=".6" />
-              <rect x="32" y="12" width="8" height="30" rx="2" fill="#D4AF37" />
-              <path d="M8 26l12-8 8 6 12-14" stroke="#D4AF37" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+              <rect x="8" y="28" width="8" height="14" rx="2" fill="#D2AB64" opacity=".4" />
+              <rect x="20" y="20" width="8" height="22" rx="2" fill="#D2AB64" opacity=".6" />
+              <rect x="32" y="12" width="8" height="30" rx="2" fill="#D2AB64" />
+              <path d="M8 26l12-8 8 6 12-14" stroke="#D2AB64" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </div>
           <h4>Buduje wizerunek</h4>
@@ -1404,10 +1404,10 @@ export default function Home() {
         <div className="benefit-item">
           <div className="benefit-icon">
             <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="24" cy="24" r="16" stroke="#D4AF37" strokeWidth="2" />
-              <path d="M24 14v10l6 4" stroke="#D4AF37" strokeWidth="2" strokeLinecap="round" />
-              <path d="M36 12l4-4M38 18h4M34 8l-2 4" stroke="#D4AF37" strokeWidth="1.5" strokeLinecap="round" />
-              <circle cx="36" cy="12" r="3" fill="#D4AF37" opacity=".3" />
+              <circle cx="24" cy="24" r="16" stroke="#D2AB64" strokeWidth="2" />
+              <path d="M24 14v10l6 4" stroke="#D2AB64" strokeWidth="2" strokeLinecap="round" />
+              <path d="M36 12l4-4M38 18h4M34 8l-2 4" stroke="#D2AB64" strokeWidth="1.5" strokeLinecap="round" />
+              <circle cx="36" cy="12" r="3" fill="#D2AB64" opacity=".3" />
             </svg>
           </div>
           <h4>Mierzalne efekty</h4>
