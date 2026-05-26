@@ -828,7 +828,7 @@ export default function Home() {
           min-height: 216px;
           overflow: hidden;
           position: relative;
-          box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08), 0 16px 48px rgba(0, 0, 0, 0.05);
+          box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03), 0 4px 12px rgba(0, 0, 0, 0.02);
         }
         
         .shape-item::after {
