@@ -680,12 +680,12 @@ export default function Home() {
         .step {
           background: var(--bg-card);
           border-radius: var(--r-lg);
-          padding: 48px 20px 12px 20px;
+          padding: 20px 20px 20px 20px;
           border: 1.5px solid var(--border);
           transition: all 0.3s ease-in-out;
           display: flex;
           flex-direction: column;
-          justify-content: center;
+          justify-content: space-between;
           align-items: center;
           text-align: center;
           gap: 0;
@@ -756,7 +756,6 @@ export default function Home() {
           text-align: center;
           font-weight: 400;
           margin: 0;
-          margin-bottom: 12px;
         }
 
         /* ─── RESPONSIVE ─── */
