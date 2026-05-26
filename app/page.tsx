@@ -861,13 +861,14 @@ export default function Home() {
           align-items: center;
           text-align: center;
           flex: 1;
+          transition: transform 250ms ease;
         }
         .tool-item:hover { transform: translateY(-4px); }
 
         .tool-icon {
-          width: 68px;
-          height: 68px;
-          margin: 0 auto 21px;
+          width: 52px;
+          height: 52px;
+          margin: 0 auto 16px;
           color: var(--gold);
           display: flex;
           align-items: center;
@@ -875,20 +876,25 @@ export default function Home() {
         }
 
         .tool-icon img {
-          width: 68px;
-          height: 68px;
+          width: 52px;
+          height: 52px;
         }
 
         .tool-item h4 {
           font-size: 16px;
           font-weight: 600;
-          margin-bottom: 7px;
+          margin-bottom: 8px;
+          height: 20px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
         }
 
         .tool-item p {
           font-size: 14px;
           color: var(--text-light);
           line-height: 1.6;
+          margin: 0;
         }
 
         /* ─── ZASTOSOWANIA ─── */
