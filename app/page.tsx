@@ -818,18 +818,27 @@ export default function Home() {
         .shape-item {
           background: #fff;
           border-radius: var(--r-lg);
-          padding: 32px 20px;
+          padding: 0 20px 32px 20px;
           display: flex;
           align-items: center;
           justify-content: center;
-          font-size: 48px;
           border: 1px solid var(--border);
           transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
           min-height: 140px;
+          overflow: visible;
+          position: relative;
         }
         .shape-item:hover { 
           transform: translateY(-6px); 
           box-shadow: 0 12px 32px rgba(0,0,0,0.12);
+        }
+
+        .keychain-image {
+          width: 120px;
+          height: auto;
+          display: block;
+          margin-top: -60px;
+          margin-bottom: 0;
         }
 
         /* ─── TOOLS ─── */
@@ -1506,12 +1515,12 @@ export default function Home() {
         <div className="shapes-section-inner">
         <h2>Dowolne kształty, wielkości i kolory</h2>
         <div className="shapes-grid">
-          <div className="shape-item">⭕</div>
-          <div className="shape-item">🔶</div>
-          <div className="shape-item">▭</div>
-          <div className="shape-item">❤️</div>
-          <div className="shape-item">🏠</div>
-          <div className="shape-item">🔷</div>
+          <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/1k-qAnqh5QvYwDPMndktWZ8oH6VvxQMH4.png" alt="Circular keychain" className="keychain-image" /></div>
+          <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/2k-CZjHnBW9zMcUIvT2NJtp56u0NjmQte.png" alt="Square keychain" className="keychain-image" /></div>
+          <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/3k-eyabWvfZTvttqL25BVHQeC8lPYruhc.png" alt="Oval keychain" className="keychain-image" /></div>
+          <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/4k-1WqlOBudherKSS1S2ieIKCn0zGYT77.png" alt="House keychain" className="keychain-image" /></div>
+          <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/5k-X2wlxoNeBF0c9762SKvb8nftFeGwCJ.png" alt="Rectangular keychain" className="keychain-image" /></div>
+          <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/6k-rZqnPeVUHV2mSCJ4AlzGrEDOXoy3Lt.png" alt="Heart keychain" className="keychain-image" /></div>
         </div>
         </div>
       </section>
