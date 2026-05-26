@@ -689,7 +689,7 @@ export default function Home() {
           align-items: center;
           text-align: center;
           gap: 0;
-          min-height: 380px;
+          min-height: 340px;
           position: relative;
         }
         
