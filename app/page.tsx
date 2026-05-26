@@ -883,11 +883,8 @@ export default function Home() {
         .tool-item h4 {
           font-size: 16px;
           font-weight: 600;
-          margin-bottom: 8px;
-          height: 20px;
-          display: flex;
-          align-items: center;
-          justify-content: center;
+          margin: 0 0 8px 0;
+          line-height: 1.3;
         }
 
         .tool-item p {
