@@ -843,7 +843,7 @@ export default function Home() {
           display: grid;
           grid-template-columns: 1.5fr 1fr 1fr 1fr;
           gap: 45px;
-          align-items: center;
+          align-items: start;
         }
 
         .tools-headline h2 {
