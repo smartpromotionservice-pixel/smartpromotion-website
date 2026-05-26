@@ -1631,9 +1631,9 @@ export default function Home() {
           <h2>Skontaktuj się z nami</h2>
 
           <ul className="contact-info">
-            <li><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/mail_64dp_D2AB64_FILL0_wght400_GRAD0_opsz48-bA0eT4Yspa1XDE8AMRF3LshAkWi77G.png" alt="Email" className="contact-icon" /> hello@smartpromotion.pl</li>
-            <li><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/call_64dp_D2AB64_FILL0_wght400_GRAD0_opsz48-bKWikOEK9KSjdBUb01cfFTCVBBYzL9.png" alt="Phone" className="contact-icon" /> +48 690 006 698</li>
-            <li><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/pin_drop_64dp_D2AB64_FILL0_wght400_GRAD0_opsz48-VGUQbVvuGqZanNbZhPlqx6F3Agxdr2.png" alt="Location" className="contact-icon" /> Warszawa</li>
+            <li><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/mail_24dp_D2AB64_FILL0_wght400_GRAD0_opsz24-T3VKD4lwJPq7O0WBv51ciMhqTV9BUV.png" alt="Email" className="contact-icon" /> hello@smartpromotion.pl</li>
+            <li><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/call_24dp_D2AB64_FILL0_wght400_GRAD0_opsz24-jfq097CjeA3lXKjUb2MkPQlbPzLIad.png" alt="Phone" className="contact-icon" /> +48 690 006 698</li>
+            <li><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/pin_drop_24dp_D2AB64_FILL0_wght400_GRAD0_opsz24-7C65LHeZcgvRrQyV9UUJG4phDQtVYa.png" alt="Location" className="contact-icon" /> Warszawa</li>
           </ul>
         </div>
         <div className="contact-form">
