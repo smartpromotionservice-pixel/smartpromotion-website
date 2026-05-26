@@ -572,7 +572,7 @@ export default function Home() {
           font-weight: 700;
           letter-spacing: 0.06em;
           color: var(--text);
-          margin-bottom: 20px;
+          margin-bottom: 32px;
           text-align: left;
           margin-top: 0;
           padding-left: calc(54px + 28px);
@@ -908,7 +908,7 @@ export default function Home() {
           font-weight: 700;
           letter-spacing: 0.06em;
           color: var(--text);
-          margin-bottom: 40px;
+          margin-bottom: 32px;
           text-align: left;
           padding: 0;
           margin-top: 0;
