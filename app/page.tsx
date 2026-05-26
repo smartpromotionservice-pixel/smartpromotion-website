@@ -1519,7 +1519,7 @@ export default function Home() {
           <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/2k-CZjHnBW9zMcUIvT2NJtp56u0NjmQte.png" alt="Square keychain" className="keychain-image" /></div>
           <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/3k-eyabWvfZTvttqL25BVHQeC8lPYruhc.png" alt="Oval keychain" className="keychain-image" /></div>
           <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/4k-1WqlOBudherKSS1S2ieIKCn0zGYT77.png" alt="House keychain" className="keychain-image" /></div>
-          <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/5k-X2wlxoNeBF0c9762SKvb8nftFeGwCJ.png" alt="Rectangular keychain" className="keychain-image" /></div>
+          <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/5k-Hv7TPo5pNtcMBZlivGHOvBQxxe8mzq.png" alt="Rectangular keychain" className="keychain-image" /></div>
           <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/6k-rZqnPeVUHV2mSCJ4AlzGrEDOXoy3Lt.png" alt="Heart keychain" className="keychain-image" /></div>
         </div>
         </div>
