@@ -1131,6 +1131,14 @@ export default function Home() {
         .contact-info li:hover { transform: translateX(4px); }
         .contact-info li .ci { font-size: 18px; }
 
+        .contact-icon {
+          width: 24px;
+          height: 24px;
+          display: inline-block;
+          margin-right: 8px;
+          vertical-align: middle;
+        }
+
         .contact-form {
           display: flex;
           flex-direction: column;
