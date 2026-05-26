@@ -818,14 +818,15 @@ export default function Home() {
         .shape-item {
           background: #fff;
           border-radius: var(--r-lg);
-          padding: 0 20px 32px 20px;
+          padding: 0 20px 20px 20px;
           display: flex;
+          flex-direction: column;
           align-items: center;
-          justify-content: center;
+          justify-content: flex-start;
           border: 1px solid var(--border);
           transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
-          min-height: 140px;
-          overflow: visible;
+          min-height: 240px;
+          overflow: hidden;
           position: relative;
         }
         .shape-item:hover { 
@@ -834,11 +835,10 @@ export default function Home() {
         }
 
         .keychain-image {
-          width: 120px;
+          width: 130px;
           height: auto;
           display: block;
-          margin-top: -60px;
-          margin-bottom: 0;
+          margin: 0;
         }
 
         /* ─── TOOLS ─── */
