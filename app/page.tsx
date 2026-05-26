@@ -816,7 +816,7 @@ export default function Home() {
         }
 
         .shape-item {
-          background: linear-gradient(to bottom, rgba(255, 255, 255, 0.15) 0%, transparent 25%), #fff;
+          background: linear-gradient(to bottom, rgba(255, 255, 255, 0.15) 0%, transparent 25%, transparent 85%, rgba(255, 255, 255, 0) 100%), #fff;
           border-radius: var(--r-lg);
           padding: 0 20px 20px 20px;
           display: flex;
