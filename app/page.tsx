@@ -1379,7 +1379,7 @@ export default function Home() {
             </svg>
           </div>
           <h4>Generuje ruch</h4>
-          <p>Klient przyciąga iBrelokowi ruch tam, gdzie chcesz.</p>
+          <p>Klient przyciąga iBrelokiem ruch tam,<br />gdzie chcesz.</p>
         </div>
         <div className="benefit-item">
           <div className="benefit-icon">
