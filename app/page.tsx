@@ -981,7 +981,7 @@ export default function Home() {
           font-weight: 700;
           letter-spacing: 0.06em;
           color: var(--text);
-          margin-bottom: 32px;
+          margin-bottom: 5px;
           text-align: left;
           padding: 0;
           margin-top: 0;
