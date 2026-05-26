@@ -816,7 +816,7 @@ export default function Home() {
         }
 
         .shape-item {
-          background: linear-gradient(to bottom, rgba(255, 255, 255, 0.15) 0%, transparent 25%, transparent 85%, rgba(255, 255, 255, 0) 100%), #fff;
+          background: linear-gradient(to bottom, rgba(255, 255, 255, 0.15) 0%, transparent 25%), #fff;
           border-radius: var(--r-lg);
           padding: 0 20px 20px 20px;
           display: flex;
@@ -828,6 +828,18 @@ export default function Home() {
           min-height: 216px;
           overflow: hidden;
           position: relative;
+        }
+        
+        .shape-item::after {
+          content: '';
+          position: absolute;
+          bottom: 0;
+          left: 0;
+          right: 0;
+          height: 50px;
+          background: linear-gradient(to bottom, rgba(255, 255, 255, 0) 0%, rgba(248, 248, 248, 0.85) 100%);
+          pointer-events: none;
+          border-radius: 0 0 var(--r-lg) var(--r-lg);
         }
         .shape-item:hover { 
           transform: translateY(-6px); 
