@@ -816,7 +816,7 @@ export default function Home() {
         }
 
         .shape-item {
-          background: #fff;
+          background: linear-gradient(to bottom, rgba(255, 255, 255, 0.15) 0%, transparent 25%), #fff;
           border-radius: var(--r-lg);
           padding: 0 20px 20px 20px;
           display: flex;
@@ -825,7 +825,7 @@ export default function Home() {
           justify-content: flex-start;
           border: 1px solid var(--border);
           transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
-          min-height: 240px;
+          min-height: 216px;
           overflow: hidden;
           position: relative;
         }
