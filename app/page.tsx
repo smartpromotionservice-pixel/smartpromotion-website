@@ -1515,7 +1515,7 @@ export default function Home() {
         <div className="shapes-section-inner">
         <h2>Dowolne kształty, wielkości i kolory</h2>
         <div className="shapes-grid">
-          <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/1k-qAnqh5QvYwDPMndktWZ8oH6VvxQMH4.png" alt="Circular keychain" className="keychain-image" /></div>
+          <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/1k-6NdcLm9QjypPdZEsM8GJIGU6cplleB.png" alt="Oval keychain" className="keychain-image" /></div>
           <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/2k-CZjHnBW9zMcUIvT2NJtp56u0NjmQte.png" alt="Square keychain" className="keychain-image" /></div>
           <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/3k-eyabWvfZTvttqL25BVHQeC8lPYruhc.png" alt="Oval keychain" className="keychain-image" /></div>
           <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/4k-1WqlOBudherKSS1S2ieIKCn0zGYT77.png" alt="House keychain" className="keychain-image" /></div>
