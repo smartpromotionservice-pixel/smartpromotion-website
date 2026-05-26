@@ -1609,7 +1609,7 @@ export default function Home() {
           <h2>Skontaktuj się z nami</h2>
 
           <ul className="contact-info">
-            <li><span className="ci">✉️</span> biuro@smartpromotion.pl</li>
+            <li><span className="ci">✉️</span> hello@smartpromotion.pl</li>
             <li><span className="ci">📞</span> +48 690 006 698</li>
             <li><span className="ci">📍</span> Warszawa</li>
           </ul>
