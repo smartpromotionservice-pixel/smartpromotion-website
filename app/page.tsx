@@ -958,8 +958,8 @@ export default function Home() {
         }
 
         .use-case-icon {
-          width: 34px;
-          height: 34px;
+          width: 46px;
+          height: 46px;
           display: block;
           object-fit: contain;
         }
@@ -1317,7 +1317,7 @@ export default function Home() {
             font-size: 14px;
           }
           .use-case .icon { font-size: 32px; }
-          .use-case-icon { width: 32px; height: 32px; }
+          .use-case-icon { width: 43px; height: 43px; }
         }
       `}</style>
 
@@ -1553,9 +1553,9 @@ export default function Home() {
         <div className="use-cases">
           <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/1i-kJPCXiFe6zfxIcSXZi9x8YJwwWVusP.png" alt="Firmy i korporacje" className="use-case-icon" />Firmy i<br />korporacje</div>
           <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/2i-Tn3EMnDcppwjwIITgnwLgIVNs2YRVf.png" alt="Miejsca publiczne" className="use-case-icon" />Miejsca<br />publiczne</div>
-          <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/3i-DGqbXAzgkpb22qeLvErjE8xQNm0WQn.png" alt="e-commerce i retail" className="use-case-icon" />e-commerce<br />i retail</div>
-          <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/4i-MJXfHWfYabtQJxlc8T1ywWHgCPoH6A.png" alt="instytucje kultury i edukacji" className="use-case-icon" />instytucje<br />kultury i edukacji</div>
-          <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/5i-HM1kd3iw8hUy18Yldt2J7e7NiYHLU6.png" alt="fundacje i stowarzyszenia" className="use-case-icon" />fundacje i<br />stowarzyszenia</div>
+          <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/3i-DGqbXAzgkpb22qeLvErjE8xQNm0WQn.png" alt="E-commerce i retail" className="use-case-icon" />E-commerce<br />i retail</div>
+          <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/4i-MJXfHWfYabtQJxlc8T1ywWHgCPoH6A.png" alt="Instytucje kultury i edukacji" className="use-case-icon" />Instytucje<br />kultury i edukacji</div>
+          <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/5i-HM1kd3iw8hUy18Yldt2J7e7NiYHLU6.png" alt="Fundacje i stowarzyszenia" className="use-case-icon" />Fundacje i<br />stowarzyszenia</div>
           <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/6i-Ox67wUSNlwQHn2vQeixzHoWGfImKbu.png" alt="Eventy, imprezy, wydarzenia" className="use-case-icon" />Eventy, imprezy,<br />wydarzenia</div>
           <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/7i-Vt1PlL1CBfAZ2MY3Dd8UVQHcdI25jI.png" alt="Targi, wystawy i konferencje" className="use-case-icon" />Targi, wystawy<br />i konferencje</div>
           <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/8i-n7zh9q6adwZ6Vpi2eDdkRKqOfIZr0B.png" alt="I wiele więcej" className="use-case-icon" />I wiele<br />więcej</div>
