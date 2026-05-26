@@ -723,7 +723,7 @@ export default function Home() {
           font-size: 44px;
           line-height: 1;
           margin-top: 6px;
-          margin-bottom: 14px;
+          margin-bottom: 21px;
           display: flex;
           justify-content: center;
           align-items: center;
