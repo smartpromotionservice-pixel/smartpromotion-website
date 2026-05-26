@@ -828,6 +828,7 @@ export default function Home() {
           min-height: 216px;
           overflow: hidden;
           position: relative;
+          box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08), 0 16px 48px rgba(0, 0, 0, 0.05);
         }
         
         .shape-item::after {
@@ -836,8 +837,8 @@ export default function Home() {
           bottom: 0;
           left: 0;
           right: 0;
-          height: 50px;
-          background: linear-gradient(to bottom, rgba(255, 255, 255, 0) 0%, rgba(248, 248, 248, 0.85) 100%);
+          height: 80px;
+          background: linear-gradient(to bottom, rgba(255, 255, 255, 0) 0%, rgba(248, 248, 248, 0.4) 40%, rgba(248, 248, 248, 0.95) 100%);
           pointer-events: none;
           border-radius: 0 0 var(--r-lg) var(--r-lg);
         }
