@@ -680,7 +680,7 @@ export default function Home() {
         .step {
           background: var(--bg-card);
           border-radius: var(--r-lg);
-          padding: 18px 20px 18px 20px;
+          padding: 45px 20px 18px 20px;
           border: 1.5px solid var(--border);
           transition: all 0.3s ease-in-out;
           display: flex;
