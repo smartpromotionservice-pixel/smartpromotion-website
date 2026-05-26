@@ -680,7 +680,7 @@ export default function Home() {
         .step {
           background: var(--bg-card);
           border-radius: var(--r-lg);
-          padding: 24px 20px;
+          padding: 20px 20px 16px 20px;
           border: 1.5px solid var(--border);
           transition: all 0.3s ease-in-out;
           display: flex;
@@ -691,7 +691,6 @@ export default function Home() {
           gap: 0;
           min-height: 380px;
           position: relative;
-          padding-top: 56px;
         }
         
         .step:hover { 
@@ -714,7 +713,7 @@ export default function Home() {
           margin: 0;
           flex-shrink: 0;
           position: absolute;
-          top: 16px;
+          top: 12px;
           left: 16px;
           background: transparent;
           line-height: 1;
@@ -724,7 +723,7 @@ export default function Home() {
           font-size: 44px;
           line-height: 1;
           margin-top: 0;
-          margin-bottom: 16px;
+          margin-bottom: 14px;
           display: flex;
           justify-content: center;
           align-items: center;
@@ -756,10 +755,7 @@ export default function Home() {
           line-height: 1.6;
           text-align: center;
           font-weight: 400;
-          margin-bottom: 24px;
-          flex-grow: 1;
-          display: flex;
-          align-items: center;
+          margin: 0;
         }
 
         /* ─── RESPONSIVE ─── */
