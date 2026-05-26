@@ -846,6 +846,10 @@ export default function Home() {
           align-items: start;
         }
 
+        .tools-headline {
+          align-self: center;
+        }
+
         .tools-headline h2 {
           font-family: 'Outfit', sans-serif;
           font-size: 29px;
