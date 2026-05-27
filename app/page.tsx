@@ -163,7 +163,7 @@ export default function Home() {
 
         .btn-contact {
           background: transparent;
-          border: 1.5px solid var(--dark);
+          border: 1.5px solid #D2AB64;
           padding: 9px 25px;
           border-radius: var(--r-sm);
           font-family: 'Outfit', sans-serif;
@@ -324,7 +324,7 @@ export default function Home() {
           animation: float 4s ease-in-out infinite;
           position: relative;
           z-index: 10;
-          transform: rotate(12deg) translateY(-40px);
+          transform: rotate(12deg) translateY(-34px);
           margin-left: 60px;
         }
 
