@@ -342,6 +342,11 @@ export default function Home() {
           50% { transform: rotate(12deg) translateY(-102px); }
         }
 
+        @keyframes subtleHoverFloat {
+          0%, 100% { transform: translateX(0px); }
+          50% { transform: translateX(8px); }
+        }
+
         /* ─── POZNAJ ─── */
         .poznaj-wrapper {
           max-width: 1400px;
@@ -1468,8 +1473,8 @@ export default function Home() {
               <li>Obwódka plastikowa w różnych kolorach</li>
             </ul>
           </div>
-          <div style={{ flexShrink: 0, width: '258px', display: 'flex', alignItems: 'center', justifyContent: 'center', paddingRight: '72px' }}>
-            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Keychain-VCKh1kpEnM8VU3G1wLwLQ2MEfOkJ03.png" alt="iBrelok BASIC Product" style={{ width: '100%', height: 'auto', maxHeight: '313px', objectFit: 'contain' }} />
+          <div style={{ flexShrink: 0, width: '284px', display: 'flex', alignItems: 'center', justifyContent: 'center', paddingRight: '72px', background: 'linear-gradient(to right, rgba(0,0,0,0) 0%, rgba(200,200,200,0.08) 100%)', borderRadius: '0 12px 12px 0', padding: '40px 72px 40px 40px', margin: '0 -36px 0 0' }}>
+            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Keychain-VCKh1kpEnM8VU3G1wLwLQ2MEfOkJ03.png" alt="iBrelok BASIC Product" style={{ width: '100%', height: 'auto', maxHeight: '344px', objectFit: 'contain', animation: 'subtleHoverFloat 4s ease-in-out infinite' }} />
           </div>
         </div>
       </div>
@@ -1489,8 +1494,8 @@ export default function Home() {
               <li>Obwódka plastikowa w różnych kolorach</li>
             </ul>
           </div>
-          <div style={{ flexShrink: 0, width: '515px', display: 'flex', alignItems: 'center', justifyContent: 'center', paddingRight: '72px' }}>
-            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/PRZEKRO%CC%81J-N8M29DBlooehlYaBlLlWuXkgTrKeFp.png" alt="iBrelok DUAL Product" style={{ width: '100%', height: 'auto', maxHeight: '626px', objectFit: 'contain' }} />
+          <div style={{ flexShrink: 0, width: '515px', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'linear-gradient(to right, rgba(0,0,0,0) 0%, rgba(200,200,200,0.08) 100%)', borderRadius: '0 12px 12px 0', padding: '40px 72px 40px 40px', margin: '0 -36px 0 0' }}>
+            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/PRZEKRO%CC%81J-N8M29DBlooehlYaBlLlWuXkgTrKeFp.png" alt="iBrelok DUAL Product" style={{ width: '100%', height: 'auto', maxHeight: '626px', objectFit: 'contain', animation: 'subtleHoverFloat 4s ease-in-out infinite' }} />
           </div>
         </div>
       </div>
