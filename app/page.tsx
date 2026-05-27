@@ -129,8 +129,7 @@ export default function Home() {
 
         /* ─── NAV ─── */
         nav {
-          background: var(--bg);
-          box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+          background: transparent;
         }
         .nav-inner {
           max-width: 1400px;
@@ -161,7 +160,7 @@ export default function Home() {
 
         .btn-contact {
           background: transparent;
-          border: 1.5px solid var(--dark);
+          border: 1.5px solid #D2AB64;
           padding: 9px 25px;
           border-radius: var(--r-sm);
           font-family: 'Outfit', sans-serif;
@@ -332,7 +331,7 @@ export default function Home() {
 
         @keyframes float {
           0%, 100% { transform: rotate(12deg) translateY(-40px); }
-          50% { transform: rotate(12deg) translateY(-70px); }
+          50% { transform: rotate(12deg) translateY(-85px); }
         }
 
         /* ─── POZNAJ ─── */
