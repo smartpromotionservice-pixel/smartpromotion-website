@@ -45,7 +45,7 @@ export default function Home() {
       setFormData({ name: '', email: '', company: '', message: '' });
       setTimeout(() => setShowSuccess(false), 5000);
     } catch (err) {
-      setError(err.message || 'Błąd wysłania wiadomości. Spróbuj ponownie.');
+      setError('Coś poszło nie tak. Spróbuj ponownie później.');
     } finally {
       setIsLoading(false);
     }
@@ -1675,7 +1675,7 @@ export default function Home() {
           </ul>
         </div>
         <div className="contact-form">
-          {showSuccess && <div style={{ color: 'var(--gold)', marginBottom: '16px', fontWeight: '500' }}>Dziękujemy! Twoja wiadomość została wysłana.</div>}
+          {showSuccess && <div style={{ color: 'var(--gold)', marginBottom: '16px', fontWeight: '500' }}>Dziękujemy! Twoje zapytanie zostało wysłane.</div>}
           {error && <div style={{ color: '#e74c3c', marginBottom: '16px', fontWeight: '500' }}>{error}</div>}
           <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '18px' }}>
             <div className="form-row">
