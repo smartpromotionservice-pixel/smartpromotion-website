@@ -130,9 +130,6 @@ export default function Home() {
         /* ─── NAV ─── */
         nav {
           background: var(--bg);
-          position: sticky;
-          top: 0;
-          z-index: 100;
           box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
         }
         .nav-inner {
@@ -1355,7 +1352,7 @@ export default function Home() {
       <nav>
         <div className="nav-inner">
           <div className="logo">
-            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/ChatGPT_Image_May_25__2026__06_03_32_PM-removebg-preview-4btz3EJ5ku7NER6jERXt9aNAlnjkyK.png" alt="Smart Promotion Logo" className="logo-image" />
+            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/SMART%20PROMOTION%20HORIZNOTAL-FTTuCrIrbcszUXUjZ5KMzIX7b0qnJX.png" alt="Smart Promotion Logo" className="logo-image" />
           </div>
           <button className="btn-contact" onClick={() => {
             const contactSection = document.getElementById('contact');
