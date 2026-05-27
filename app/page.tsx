@@ -1468,8 +1468,8 @@ export default function Home() {
               <li>Obwódka plastikowa w różnych kolorach</li>
             </ul>
           </div>
-          <div style={{ flexShrink: 0, width: '515px', display: 'flex', alignItems: 'center', justifyContent: 'center', paddingRight: '72px' }}>
-            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Keychain-VCKh1kpEnM8VU3G1wLwLQ2MEfOkJ03.png" alt="iBrelok BASIC Product" style={{ width: '100%', height: 'auto', maxHeight: '626px', objectFit: 'contain' }} />
+          <div style={{ flexShrink: 0, width: '258px', display: 'flex', alignItems: 'center', justifyContent: 'center', paddingRight: '72px' }}>
+            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Keychain-VCKh1kpEnM8VU3G1wLwLQ2MEfOkJ03.png" alt="iBrelok BASIC Product" style={{ width: '100%', height: 'auto', maxHeight: '313px', objectFit: 'contain' }} />
           </div>
         </div>
       </div>
