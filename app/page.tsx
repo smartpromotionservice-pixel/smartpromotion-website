@@ -1470,7 +1470,7 @@ export default function Home() {
       </div>
 
       <div className="product-card">
-        <div style={{ display: 'flex', alignItems: 'center', gap: '24px', height: '100%' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '32px', height: '100%' }}>
           <div style={{ flex: 1 }}>
             <h3>iBrelok <span>DUAL</span></h3>
             <div className="sub">2 chipy NFC</div>
@@ -1484,8 +1484,8 @@ export default function Home() {
               <li>Obwódka plastikowa w różnych kolorach</li>
             </ul>
           </div>
-          <div style={{ flex: 0, minWidth: '180px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/PRZEKRO%CC%81J-N8M29DBlooehlYaBlLlWuXkgTrKeFp.png" alt="iBrelok DUAL Product" style={{ maxWidth: '100%', maxHeight: '280px', objectFit: 'contain' }} />
+          <div style={{ flex: 0, width: '280px', display: 'flex', alignItems: 'center', justifyContent: 'center', paddingRight: '8px' }}>
+            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/PRZEKRO%CC%81J-N8M29DBlooehlYaBlLlWuXkgTrKeFp.png" alt="iBrelok DUAL Product" style={{ maxWidth: '100%', maxHeight: '340px', objectFit: 'contain' }} />
           </div>
         </div>
       </div>
