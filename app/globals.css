@@ -123,3 +123,40 @@
     @apply bg-background text-foreground;
   }
 }
+
+/* ─── IMAGE PROTECTION ─── */
+/* Disable dragging, right-click, selection, and pointer events on images */
+img,
+picture,
+svg {
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  pointer-events: auto;
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
+  drag: none;
+}
+
+/* Prevent image selection via triple-click or other methods */
+img::selection,
+picture::selection,
+svg::selection {
+  background: transparent;
+  color: transparent;
+}
+
+img::-moz-selection,
+picture::-moz-selection,
+svg::-moz-selection {
+  background: transparent;
+  color: transparent;
+}
+
+/* Disable right-click context menu globally on images (additional layer) */
+img[data-no-context-menu],
+.image-protected {
+  user-select: none;
+  -webkit-user-select: none;
+}

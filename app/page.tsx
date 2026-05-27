@@ -2,6 +2,12 @@
 
 import { useState } from 'react';
 
+// Image protection handler - prevents right-click context menu on images
+const handleImageContextMenu = (e) => {
+  e.preventDefault();
+  return false;
+};
+
 export default function Home() {
   const [formData, setFormData] = useState({ name: '', email: '', company: '', message: '' });
   const [isLoading, setIsLoading] = useState(false);
@@ -1369,7 +1375,7 @@ export default function Home() {
       <nav>
         <div className="nav-inner">
           <div className="logo">
-            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/SMART%20PROMOTION%20HORIZNOTAL-FTTuCrIrbcszUXUjZ5KMzIX7b0qnJX.png" alt="Smart Promotion Logo" className="logo-image" />
+            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/SMART%20PROMOTION%20HORIZNOTAL-FTTuCrIrbcszUXUjZ5KMzIX7b0qnJX.png" alt="Smart Promotion Logo" className="logo-image" draggable="false" onContextMenu={handleImageContextMenu} />
           </div>
           <button className="btn-contact" onClick={() => {
             const contactSection = document.getElementById('contact');
@@ -1389,7 +1395,7 @@ export default function Home() {
           </div>
           <div className="hero-statement"><span className="accent-text">My nie oferujemy gadżetów.</span><br /><span className="gold-text">Oferujemy klientów.</span></div>
         </div>
-      <div className="hero-image hero-image-anim"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Keychain-VCKh1kpEnM8VU3G1wLwLQ2MEfOkJ03.png" alt="iBrelok keychain premium" /></div>
+      <div className="hero-image hero-image-anim"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Keychain-VCKh1kpEnM8VU3G1wLwLQ2MEfOkJ03.png" alt="iBrelok keychain premium" draggable="false" onContextMenu={handleImageContextMenu} /></div>
       </section>
 
       {/* POZNAJ */}
@@ -1479,7 +1485,7 @@ export default function Home() {
             </ul>
           </div>
           <div style={{ flexShrink: 0, width: '389px', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '0 80px' }}>
-            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Keychain-VCKh1kpEnM8VU3G1wLwLQ2MEfOkJ03.png" alt="iBrelok BASIC Product" style={{ width: '100%', height: 'auto', maxHeight: '473px', objectFit: 'contain', animation: 'subtleHoverFloat 4s ease-in-out infinite' }} />
+                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Keychain-VCKh1kpEnM8VU3G1wLwLQ2MEfOkJ03.png" alt="iBrelok BASIC Product" draggable="false" onContextMenu={handleImageContextMenu} style={{ width: '100%', height: 'auto', maxHeight: '473px', objectFit: 'contain', animation: 'subtleHoverFloat 4s ease-in-out infinite' }} />
           </div>
         </div>
       </div>
@@ -1500,7 +1506,7 @@ export default function Home() {
             </ul>
           </div>
           <div style={{ flexShrink: 0, width: '652px', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '0 60px' }}>
-            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/PRZEKRO%CC%81J-N8M29DBlooehlYaBlLlWuXkgTrKeFp.png" alt="iBrelok DUAL Product" style={{ width: '100%', height: 'auto', maxHeight: '792px', objectFit: 'contain', animation: 'subtleHoverFloat 4s ease-in-out infinite' }} />
+                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/PRZEKRO%CC%81J-N8M29DBlooehlYaBlLlWuXkgTrKeFp.png" alt="iBrelok DUAL Product" draggable="false" onContextMenu={handleImageContextMenu} style={{ width: '100%', height: 'auto', maxHeight: '792px', objectFit: 'contain', animation: 'subtleHoverFloat 4s ease-in-out infinite' }} />
           </div>
         </div>
       </div>
@@ -1514,7 +1520,7 @@ export default function Home() {
           <div className="step">
             <span className="step-num">1</span>
             <div className="step-icon">
-              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/1-JxUbZILMQE2ulo2DueuvQS6aG8mekQ.png" alt="Aktywacja iBreloka" />
+                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/1-JxUbZILMQE2ulo2DueuvQS6aG8mekQ.png" alt="Aktywacja iBreloka" draggable="false" onContextMenu={handleImageContextMenu} />
             </div>
             <h4>Aktywujemy Twojego breloka</h4>
             <p>Programujemy iBrelok linkiem do Twojej oferty, strony lub dowolnej treści marketingowej.</p>
@@ -1522,7 +1528,7 @@ export default function Home() {
           <div className="step">
             <span className="step-num">2</span>
             <div className="step-icon">
-              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/2-fga6rBC4m5yshkQ2nbWG1OYjx7MqoR.png" alt="Przekazanie breloka klientowi" />
+                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/2-fga6rBC4m5yshkQ2nbWG1OYjx7MqoR.png" alt="Przekazanie breloka klientowi" draggable="false" onContextMenu={handleImageContextMenu} />
             </div>
             <h4>Przekazujesz iBrelok klientowi</h4>
             <p>Wręczasz praktyczny gadżet, który od razu buduje pozytywne skojarzenie z Twoją marką.</p>
@@ -1530,7 +1536,7 @@ export default function Home() {
           <div className="step">
             <span className="step-num">3</span>
             <div className="step-icon">
-              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/3-HNj64xG2uVsZBnmDBoBPtZh0EZZD6n.png" alt="Zbliżenie breloka do telefonu" />
+                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/3-HNj64xG2uVsZBnmDBoBPtZh0EZZD6n.png" alt="Zbliżenie breloka do telefonu" draggable="false" onContextMenu={handleImageContextMenu} />
             </div>
             <h4>Klient zbliża iBrelok do telefonu</h4>
             <p>Jedno zbliżenie iBreloka do smartfona - szybko, wygodnie i bez aplikacji.</p>
@@ -1538,7 +1544,7 @@ export default function Home() {
           <div className="step">
             <span className="step-num">4</span>
             <div className="step-icon">
-              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/4-cOlfJdNOCpLDLTdcre3w75GFvQdpAo.png" alt="Otwarcie treści na telefonie" />
+                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/4-cOlfJdNOCpLDLTdcre3w75GFvQdpAo.png" alt="Otwarcie treści na telefonie" draggable="false" onContextMenu={handleImageContextMenu} />
             </div>
             <h4>Telefon otwiera Twoją treść</h4>
             <p>Klient automatycznie trafia do Twojej oferty, promocji, formularza lub na dowolną wybraną stronę.</p>
@@ -1546,7 +1552,7 @@ export default function Home() {
           <div className="step">
             <span className="step-num">5</span>
             <div className="step-icon">
-              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/5-RYjTR1Qgb1jsqlDCvlte9NEqLabA7N.png" alt="Wzrost i rezultaty" />
+                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/5-RYjTR1Qgb1jsqlDCvlte9NEqLabA7N.png" alt="Wzrost i rezultaty" draggable="false" onContextMenu={handleImageContextMenu} />
             </div>
             <h4>Zyskujesz ruch, leady i sprzedaż</h4>
             <p>Każde użycie iBreloka to mierzalny ruch, nowy lead i wsparcie Twojej sprzedaży oraz wizerunku marki.</p>
@@ -1560,12 +1566,12 @@ export default function Home() {
         <div className="shapes-section-inner">
         <h2>Dowolne kształty, wielkości i kolory</h2>
         <div className="shapes-grid">
-          <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/1k-6NdcLm9QjypPdZEsM8GJIGU6cplleB.png" alt="Oval keychain" className="keychain-image" /></div>
-          <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/2k-CZjHnBW9zMcUIvT2NJtp56u0NjmQte.png" alt="Square keychain" className="keychain-image" /></div>
-          <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/3k-eyabWvfZTvttqL25BVHQeC8lPYruhc.png" alt="Oval keychain" className="keychain-image" /></div>
-          <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/4k-1WqlOBudherKSS1S2ieIKCn0zGYT77.png" alt="House keychain" className="keychain-image" /></div>
-          <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/5k-Hv7TPo5pNtcMBZlivGHOvBQxxe8mzq.png" alt="Rectangular keychain" className="keychain-image" /></div>
-          <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/6k-rZqnPeVUHV2mSCJ4AlzGrEDOXoy3Lt.png" alt="Heart keychain" className="keychain-image" /></div>
+        <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/1k-6NdcLm9QjypPdZEsM8GJIGU6cplleB.png" alt="Oval keychain" className="keychain-image" draggable="false" onContextMenu={handleImageContextMenu} /></div>
+        <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/2k-CZjHnBW9zMcUIvT2NJtp56u0NjmQte.png" alt="Square keychain" className="keychain-image" draggable="false" onContextMenu={handleImageContextMenu} /></div>
+        <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/3k-eyabWvfZTvttqL25BVHQeC8lPYruhc.png" alt="Oval keychain" className="keychain-image" draggable="false" onContextMenu={handleImageContextMenu} /></div>
+        <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/4k-1WqlOBudherKSS1S2ieIKCn0zGYT77.png" alt="House keychain" className="keychain-image" draggable="false" onContextMenu={handleImageContextMenu} /></div>
+        <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/5k-Hv7TPo5pNtcMBZlivGHOvBQxxe8mzq.png" alt="Rectangular keychain" className="keychain-image" draggable="false" onContextMenu={handleImageContextMenu} /></div>
+        <div className="shape-item"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/6k-rZqnPeVUHV2mSCJ4AlzGrEDOXoy3Lt.png" alt="Heart keychain" className="keychain-image" draggable="false" onContextMenu={handleImageContextMenu} /></div>
         </div>
         </div>
       </section>
@@ -1578,21 +1584,21 @@ export default function Home() {
           </div>
           <div className="tool-item">
             <div className="tool-icon">
-              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/111-Iy3qka5DXyBY01tmQYKD8gKMPQCVWl.png" alt="Narzędzie sprzedażowe" />
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/111-Iy3qka5DXyBY01tmQYKD8gKMPQCVWl.png" alt="Narzędzie sprzedażowe" draggable="false" onContextMenu={handleImageContextMenu} />
             </div>
             <h4>Narzędzie sprzedażowe</h4>
             <p>Prowadzi klienta bezpośrednio do oferty, promocji, kontaktu, formularza czy katalogu.</p>
           </div>
           <div className="tool-item">
             <div className="tool-icon">
-              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/222-YOAXoK272MfiM1ltDlA9mNwEToncRH.png" alt="Narzędzie marketingowe" />
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/222-YOAXoK272MfiM1ltDlA9mNwEToncRH.png" alt="Narzędzie marketingowe" draggable="false" onContextMenu={handleImageContextMenu} />
             </div>
             <h4>Narzędzie marketingowe</h4>
             <p>Zwiększa zainteresowanie ofertą, generuje ruch, nowe leady i zasięgi.</p>
           </div>
           <div className="tool-item">
             <div className="tool-icon">
-              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/333-RBQqQlvQczemcDnKdUOGAIuHiYy1ub.png" alt="Narzędzie brandingowe" />
+              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/333-RBQqQlvQczemcDnKdUOGAIuHiYy1ub.png" alt="Narzędzie brandingowe" draggable="false" onContextMenu={handleImageContextMenu} />
             </div>
             <h4>Narzędzie brandingowe</h4>
             <p>Klient ma Twoje logo przy sobie – staje się nośnikiem Twojej marki.</p>
@@ -1605,14 +1611,14 @@ export default function Home() {
         <div className="zastosowania-inner">
         <h3>Dla kogo</h3>
         <div className="use-cases">
-          <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/1i-kJPCXiFe6zfxIcSXZi9x8YJwwWVusP.png" alt="Firmy i korporacje" className="use-case-icon" />Firmy i<br />korporacje</div>
-          <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/2i-Tn3EMnDcppwjwIITgnwLgIVNs2YRVf.png" alt="Miejsca publiczne" className="use-case-icon" />Miejsca<br />publiczne</div>
-          <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/3i-DGqbXAzgkpb22qeLvErjE8xQNm0WQn.png" alt="E-commerce i retail" className="use-case-icon" />E-commerce<br />i retail</div>
-          <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/4i-MJXfHWfYabtQJxlc8T1ywWHgCPoH6A.png" alt="Instytucje kultury i edukacji" className="use-case-icon" />Instytucje<br />kultury i edukacji</div>
-          <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/5i-HM1kd3iw8hUy18Yldt2J7e7NiYHLU6.png" alt="Fundacje i stowarzyszenia" className="use-case-icon" />Fundacje i<br />stowarzyszenia</div>
-          <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/6i-Ox67wUSNlwQHn2vQeixzHoWGfImKbu.png" alt="Eventy, imprezy, wydarzenia" className="use-case-icon" />Eventy, imprezy,<br />wydarzenia</div>
-          <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/7i-Vt1PlL1CBfAZ2MY3Dd8UVQHcdI25jI.png" alt="Targi, wystawy i konferencje" className="use-case-icon" />Targi, wystawy<br />i konferencje</div>
-          <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/8i-n7zh9q6adwZ6Vpi2eDdkRKqOfIZr0B.png" alt="I wiele więcej" className="use-case-icon" />I wiele<br />więcej</div>
+        <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/1i-kJPCXiFe6zfxIcSXZi9x8YJwwWVusP.png" alt="Firmy i korporacje" className="use-case-icon" draggable="false" onContextMenu={handleImageContextMenu} />Firmy i<br />korporacje</div>
+        <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/2i-Tn3EMnDcppwjwIITgnwLgIVNs2YRVf.png" alt="Miejsca publiczne" className="use-case-icon" draggable="false" onContextMenu={handleImageContextMenu} />Miejsca<br />publiczne</div>
+        <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/3i-DGqbXAzgkpb22qeLvErjE8xQNm0WQn.png" alt="E-commerce i retail" className="use-case-icon" draggable="false" onContextMenu={handleImageContextMenu} />E-commerce<br />i retail</div>
+        <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/4i-MJXfHWfYabtQJxlc8T1ywWHgCPoH6A.png" alt="Instytucje kultury i edukacji" className="use-case-icon" draggable="false" onContextMenu={handleImageContextMenu} />Instytucje<br />kultury i edukacji</div>
+        <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/5i-HM1kd3iw8hUy18Yldt2J7e7NiYHLU6.png" alt="Fundacje i stowarzyszenia" className="use-case-icon" draggable="false" onContextMenu={handleImageContextMenu} />Fundacje i<br />stowarzyszenia</div>
+        <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/6i-Ox67wUSNlwQHn2vQeixzHoWGfImKbu.png" alt="Eventy, imprezy, wydarzenia" className="use-case-icon" draggable="false" onContextMenu={handleImageContextMenu} />Eventy, imprezy,<br />wydarzenia</div>
+        <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/7i-Vt1PlL1CBfAZ2MY3Dd8UVQHcdI25jI.png" alt="Targi, wystawy i konferencje" className="use-case-icon" draggable="false" onContextMenu={handleImageContextMenu} />Targi, wystawy<br />i konferencje</div>
+        <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/8i-n7zh9q6adwZ6Vpi2eDdkRKqOfIZr0B.png" alt="I wiele więcej" className="use-case-icon" draggable="false" onContextMenu={handleImageContextMenu} />I wiele<br />więcej</div>
         </div>
         </div>
       </section>
@@ -1663,9 +1669,9 @@ export default function Home() {
           <h2>Skontaktuj się z nami</h2>
 
           <ul className="contact-info">
-            <li><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/mail_64dp_D2AB64_FILL0_wght400_GRAD0_opsz48-3xubfwne9kxFt0YTQ0CSMiiCAFoJsC.svg" alt="Email" className="contact-icon" /> hello@smartpromotion.pl</li>
-            <li><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/call_64dp_D2AB64_FILL0_wght400_GRAD0_opsz48-2Q9lbQeSi63Cje7GZZqGuZ67vRf9i3.svg" alt="Phone" className="contact-icon" /> +48 690 006 698</li>
-            <li><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/pin_drop_64dp_D2AB64_FILL0_wght400_GRAD0_opsz48-NKXNt9V97frRG867Upn211zwZRgeMv.svg" alt="Location" className="contact-icon" /> Warszawa</li>
+            <li><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/mail_64dp_D2AB64_FILL0_wght400_GRAD0_opsz48-3xubfwne9kxFt0YTQ0CSMiiCAFoJsC.svg" alt="Email" className="contact-icon" draggable="false" onContextMenu={handleImageContextMenu} /> hello@smartpromotion.pl</li>
+            <li><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/call_64dp_D2AB64_FILL0_wght400_GRAD0_opsz48-2Q9lbQeSi63Cje7GZZqGuZ67vRf9i3.svg" alt="Phone" className="contact-icon" draggable="false" onContextMenu={handleImageContextMenu} /> +48 690 006 698</li>
+            <li><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/pin_drop_64dp_D2AB64_FILL0_wght400_GRAD0_opsz48-NKXNt9V97frRG867Upn211zwZRgeMv.svg" alt="Location" className="contact-icon" draggable="false" onContextMenu={handleImageContextMenu} /> Warszawa</li>
           </ul>
         </div>
         <div className="contact-form">
