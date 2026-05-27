@@ -1216,7 +1216,7 @@ export default function Home() {
           box-shadow: 0 12px 28px rgba(210,171,100,0.4);
         }
 
-        /* ─── FOOTER ─── */
+        /* ─── FOOTER ��── */
         footer {
           background: var(--bg);
         }
@@ -1460,7 +1460,7 @@ export default function Home() {
 
       <div className="product-cards-wrapper animate-section">
       <div className="product-card">
-        <div style={{ display: 'flex', alignItems: 'center', gap: '32px' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '32px', height: '100%' }}>
           <div style={{ flex: 1 }}>
             <h3>iBrelok <span>BASIC</span></h3>
             <div className="sub">1 chip NFC</div>
@@ -1473,14 +1473,14 @@ export default function Home() {
               <li>Obwódka plastikowa w różnych kolorach</li>
             </ul>
           </div>
-          <div style={{ flexShrink: 0, width: '355px', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'linear-gradient(to right, rgba(0,0,0,0) 0%, rgba(200,200,200,0.18) 100%)', borderRadius: '0 12px 12px 0', padding: '40px 144px 40px 40px', margin: '0 -36px 0 0', minHeight: '100%' }}>
-            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Keychain-VCKh1kpEnM8VU3G1wLwLQ2MEfOkJ03.png" alt="iBrelok BASIC Product" style={{ width: '100%', height: 'auto', maxHeight: '430px', objectFit: 'contain', animation: 'subtleHoverFloat 4s ease-in-out infinite' }} />
+          <div style={{ flexShrink: 0, width: '462px', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'linear-gradient(to right, rgba(0,0,0,0) 0%, rgba(200,200,200,0.18) 100%)', borderRadius: '0 12px 12px 0', padding: '40px 144px 40px 40px', margin: '0 -36px 0 0', height: '100%' }}>
+            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Keychain-VCKh1kpEnM8VU3G1wLwLQ2MEfOkJ03.png" alt="iBrelok BASIC Product" style={{ width: '100%', height: 'auto', maxHeight: '559px', objectFit: 'contain', animation: 'subtleHoverFloat 4s ease-in-out infinite' }} />
           </div>
         </div>
       </div>
 
       <div className="product-card">
-        <div style={{ display: 'flex', alignItems: 'center', gap: '32px' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '32px', height: '100%' }}>
           <div style={{ flex: 1 }}>
             <h3>iBrelok <span>DUAL</span></h3>
             <div className="sub">2 chipy NFC</div>
@@ -1494,8 +1494,8 @@ export default function Home() {
               <li>Obwódka plastikowa w różnych kolorach</li>
             </ul>
           </div>
-          <div style={{ flexShrink: 0, width: '567px', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'linear-gradient(to right, rgba(0,0,0,0) 0%, rgba(200,200,200,0.18) 100%)', borderRadius: '0 12px 12px 0', padding: '40px 144px 40px 40px', margin: '0 -36px 0 0', minHeight: '100%' }}>
-            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/PRZEKRO%CC%81J-N8M29DBlooehlYaBlLlWuXkgTrKeFp.png" alt="iBrelok DUAL Product" style={{ width: '100%', height: 'auto', maxHeight: '689px', objectFit: 'contain', animation: 'subtleHoverFloat 4s ease-in-out infinite' }} />
+          <div style={{ flexShrink: 0, width: '652px', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'linear-gradient(to right, rgba(0,0,0,0) 0%, rgba(200,200,200,0.18) 100%)', borderRadius: '0 12px 12px 0', padding: '40px 144px 40px 40px', margin: '0 -36px 0 0', height: '100%' }}>
+            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/PRZEKRO%CC%81J-N8M29DBlooehlYaBlLlWuXkgTrKeFp.png" alt="iBrelok DUAL Product" style={{ width: '100%', height: 'auto', maxHeight: '792px', objectFit: 'contain', animation: 'subtleHoverFloat 4s ease-in-out infinite' }} />
           </div>
         </div>
       </div>
