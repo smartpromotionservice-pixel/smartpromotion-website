@@ -175,9 +175,9 @@ export default function Home() {
           color: var(--dark);
         }
         .btn-contact:hover { 
-          background: var(--dark); 
-          color: #fff;
-          border-color: var(--dark);
+          background: #D2AB64; 
+          color: var(--dark);
+          border-color: #D2AB64;
         }
 
         /* ─── HERO ─── */
