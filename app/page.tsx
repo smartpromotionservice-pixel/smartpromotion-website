@@ -1470,18 +1470,23 @@ export default function Home() {
       </div>
 
       <div className="product-card">
-        <div>
-          <h3>iBrelok <span>DUAL</span></h3>
-          <div className="sub">2 chipy NFC</div>
-          <ul className="check-list">
-            <li>2 aktywne linki (firma + klient)</li>
-            <li>Logo firmy z jednej strony, dowolny obrazek z drugiej</li>
-            <li>Możliwość zmiany linku przez klienta</li>
-            <li>Dowolny kształt i wielkość</li>
-            <li>Zabezpieczenie żywicą z obu stron</li>
-            <li>Łańcuszek, ring – metal</li>
-            <li>Obwódka plastikowa w różnych kolorach</li>
-          </ul>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '24px', height: '100%' }}>
+          <div style={{ flex: 1 }}>
+            <h3>iBrelok <span>DUAL</span></h3>
+            <div className="sub">2 chipy NFC</div>
+            <ul className="check-list">
+              <li>2 aktywne linki (firma + klient)</li>
+              <li>Logo firmy z jednej strony, dowolny obrazek z drugiej</li>
+              <li>Możliwość zmiany linku przez klienta</li>
+              <li>Dowolny kształt i wielkość</li>
+              <li>Zabezpieczenie żywicą z obu stron</li>
+              <li>Łańcuszek, ring – metal</li>
+              <li>Obwódka plastikowa w różnych kolorach</li>
+            </ul>
+          </div>
+          <div style={{ flex: 0, minWidth: '180px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/PRZEKRO%CC%81J-N8M29DBlooehlYaBlLlWuXkgTrKeFp.png" alt="iBrelok DUAL Product" style={{ maxWidth: '100%', maxHeight: '280px', objectFit: 'contain' }} />
+          </div>
         </div>
       </div>
       </div>
