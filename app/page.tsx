@@ -602,11 +602,15 @@ export default function Home() {
           border-radius: var(--r-lg);
           padding: 32px 36px;
           background: var(--bg-card);
+          background-image: linear-gradient(to right, rgba(0,0,0,0) 0%, rgba(200,200,200,0.18) 35%, rgba(200,200,200,0.18) 100%);
+          background-position: 100% 0;
+          background-repeat: no-repeat;
           transition: box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
           display: flex;
           flex-direction: column;
+          gap: 22px;
           height: 100%;
-          overflow: visible;
+          overflow: hidden;
         }
         
         .product-card:hover { 
@@ -1474,7 +1478,7 @@ export default function Home() {
               <li>Obwódka plastikowa w różnych kolorach</li>
             </ul>
           </div>
-          <div style={{ flexShrink: 0, width: '393px', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'linear-gradient(to right, rgba(0,0,0,0) 0%, rgba(200,200,200,0.18) 100%)', borderRadius: '0 12px 12px 0', padding: '40px 144px 40px 40px', margin: '0 -36px 0 0', height: '100%' }}>
+          <div style={{ flexShrink: 0, width: '393px', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '0 40px' }}>
             <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Keychain-VCKh1kpEnM8VU3G1wLwLQ2MEfOkJ03.png" alt="iBrelok BASIC Product" style={{ width: '100%', height: 'auto', maxHeight: '475px', objectFit: 'contain', animation: 'subtleHoverFloat 4s ease-in-out infinite' }} />
           </div>
         </div>
@@ -1495,7 +1499,7 @@ export default function Home() {
               <li>Obwódka plastikowa w różnych kolorach</li>
             </ul>
           </div>
-          <div style={{ flexShrink: 0, width: '652px', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'linear-gradient(to right, rgba(0,0,0,0) 0%, rgba(200,200,200,0.18) 100%)', borderRadius: '0 12px 12px 0', padding: '40px 144px 40px 40px', margin: '0 -36px 0 0', height: '100%' }}>
+          <div style={{ flexShrink: 0, width: '652px', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '0 40px' }}>
             <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/PRZEKRO%CC%81J-N8M29DBlooehlYaBlLlWuXkgTrKeFp.png" alt="iBrelok DUAL Product" style={{ width: '100%', height: 'auto', maxHeight: '792px', objectFit: 'contain', animation: 'subtleHoverFloat 4s ease-in-out infinite' }} />
           </div>
         </div>
