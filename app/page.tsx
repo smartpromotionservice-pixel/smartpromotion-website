@@ -606,6 +606,7 @@ export default function Home() {
           display: flex;
           flex-direction: column;
           height: 100%;
+          overflow: visible;
         }
         
         .product-card:hover { 
@@ -1216,7 +1217,7 @@ export default function Home() {
           box-shadow: 0 12px 28px rgba(210,171,100,0.4);
         }
 
-        /* ─── FOOTER ��── */
+        /* ─── FOOTER ���── */
         footer {
           background: var(--bg);
         }
@@ -1473,8 +1474,8 @@ export default function Home() {
               <li>Obwódka plastikowa w różnych kolorach</li>
             </ul>
           </div>
-          <div style={{ flexShrink: 0, width: '462px', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'linear-gradient(to right, rgba(0,0,0,0) 0%, rgba(200,200,200,0.18) 100%)', borderRadius: '0 12px 12px 0', padding: '40px 144px 40px 40px', margin: '0 -36px 0 0', height: '100%' }}>
-            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Keychain-VCKh1kpEnM8VU3G1wLwLQ2MEfOkJ03.png" alt="iBrelok BASIC Product" style={{ width: '100%', height: 'auto', maxHeight: '559px', objectFit: 'contain', animation: 'subtleHoverFloat 4s ease-in-out infinite' }} />
+          <div style={{ flexShrink: 0, width: '393px', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'linear-gradient(to right, rgba(0,0,0,0) 0%, rgba(200,200,200,0.18) 100%)', borderRadius: '0 12px 12px 0', padding: '40px 144px 40px 40px', margin: '0 -36px 0 0', height: '100%' }}>
+            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Keychain-VCKh1kpEnM8VU3G1wLwLQ2MEfOkJ03.png" alt="iBrelok BASIC Product" style={{ width: '100%', height: 'auto', maxHeight: '475px', objectFit: 'contain', animation: 'subtleHoverFloat 4s ease-in-out infinite' }} />
           </div>
         </div>
       </div>
