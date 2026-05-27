@@ -1499,7 +1499,7 @@ export default function Home() {
               <li>Obwódka plastikowa w różnych kolorach</li>
             </ul>
           </div>
-          <div style={{ flexShrink: 0, width: '652px', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '0 40px' }}>
+          <div style={{ flexShrink: 0, width: '652px', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '0 60px' }}>
             <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/PRZEKRO%CC%81J-N8M29DBlooehlYaBlLlWuXkgTrKeFp.png" alt="iBrelok DUAL Product" style={{ width: '100%', height: 'auto', maxHeight: '792px', objectFit: 'contain', animation: 'subtleHoverFloat 4s ease-in-out infinite' }} />
           </div>
         </div>
