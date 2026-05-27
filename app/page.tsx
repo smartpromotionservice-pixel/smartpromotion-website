@@ -129,7 +129,10 @@ export default function Home() {
 
         /* ─── NAV ─── */
         nav {
-          background: transparent;
+          background: var(--bg);
+          box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+          position: relative;
+          z-index: 100;
         }
         .nav-inner {
           max-width: 1400px;
@@ -153,14 +156,14 @@ export default function Home() {
         }
 
         .logo-image {
-          height: 52px;
+          height: 44px;
           width: auto;
           display: block;
         }
 
         .btn-contact {
           background: transparent;
-          border: 1.5px solid #D2AB64;
+          border: 1.5px solid var(--dark);
           padding: 9px 25px;
           border-radius: var(--r-sm);
           font-family: 'Outfit', sans-serif;
@@ -169,8 +172,13 @@ export default function Home() {
           cursor: pointer;
           transition: all 0.3s ease-in-out;
           letter-spacing: 0.02em;
+          color: var(--dark);
         }
-        .btn-contact:hover { background: var(--dark); color: #fff; }
+        .btn-contact:hover { 
+          background: var(--dark); 
+          color: #fff;
+          border-color: var(--dark);
+        }
 
         /* ─── HERO ─── */
         .hero {
@@ -315,7 +323,7 @@ export default function Home() {
           filter: drop-shadow(0 50px 170px rgba(0,0,0,0.07));
           animation: float 4s ease-in-out infinite;
           position: relative;
-          z-index: 50;
+          z-index: 10;
           transform: rotate(12deg) translateY(-40px);
           margin-left: 60px;
         }
@@ -331,7 +339,7 @@ export default function Home() {
 
         @keyframes float {
           0%, 100% { transform: rotate(12deg) translateY(-40px); }
-          50% { transform: rotate(12deg) translateY(-85px); }
+          50% { transform: rotate(12deg) translateY(-102px); }
         }
 
         /* ─── POZNAJ ─── */
