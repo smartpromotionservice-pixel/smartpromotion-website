@@ -1540,7 +1540,7 @@ export default function Home() {
             scroll-snap-type: x mandatory;
             -webkit-overflow-scrolling: touch;
             gap: 12px;
-            padding: 0 20px 16px 20px;
+            padding: 0 20px 16px 0;
             scrollbar-width: none;
             -ms-overflow-style: none;
             grid-template-columns: unset;
@@ -1571,7 +1571,7 @@ export default function Home() {
 
           /* Shapes section - horizontal scroll carousel */
           .shapes-section { padding: 32px 0; }
-          .shapes-section-inner { padding: 0; }
+          .shapes-section-inner { padding: 0 0 0 20px; }
           .shapes-section h2 {
             padding: 0 20px;
             font-size: 26px;
@@ -1583,8 +1583,7 @@ export default function Home() {
             scroll-snap-type: x mandatory;
             -webkit-overflow-scrolling: touch;
             gap: 12px;
-            padding: 0 20px 16px 20px;
-            padding-left: 20px;
+            padding: 0 20px 16px 0;
             scrollbar-width: none;
             -ms-overflow-style: none;
             grid-template-columns: unset;
@@ -1672,7 +1671,7 @@ export default function Home() {
 
           /* Zastosowania section - horizontal scroll carousel */
           .zastosowania { padding: 32px 0; }
-          .zastosowania-inner { padding: 0; }
+          .zastosowania-inner { padding: 0 0 0 20px; }
           .zastosowania h3 {
             padding: 0 20px;
             font-size: 26px;
@@ -1684,7 +1683,7 @@ export default function Home() {
             scroll-snap-type: x mandatory;
             -webkit-overflow-scrolling: touch;
             gap: 10px;
-            padding: 0 20px 16px 20px;
+            padding: 0 20px 16px 0;
             scrollbar-width: none;
             -ms-overflow-style: none;
           }
@@ -1957,6 +1956,7 @@ export default function Home() {
 
           /* How it works */
           .how-it-works { padding: 24px 0; }
+          .how-it-works-inner { padding: 0 0 0 16px; }
           .how-it-works h2 {
             padding: 0 16px;
             font-size: 22px;
@@ -1964,7 +1964,7 @@ export default function Home() {
           }
           .steps-grid {
             gap: 10px;
-            padding: 0 16px 12px 16px;
+            padding: 0 16px 12px 0;
           }
           .step {
             flex: 0 0 240px;
@@ -1992,6 +1992,7 @@ export default function Home() {
 
           /* Shapes section */
           .shapes-section { padding: 24px 0; }
+          .shapes-section-inner { padding: 0 0 0 16px; }
           .shapes-section h2 {
             padding: 0 16px;
             font-size: 22px;
@@ -1999,7 +2000,7 @@ export default function Home() {
           }
           .shapes-grid {
             gap: 10px;
-            padding: 0 16px 12px 16px;
+            padding: 0 16px 12px 0;
           }
           .shape-item {
             flex: 0 0 180px;
@@ -2076,6 +2077,7 @@ export default function Home() {
 
           /* Zastosowania section */
           .zastosowania { padding: 24px 0; }
+          .zastosowania-inner { padding: 0 0 0 16px; }
           .zastosowania h3 {
             padding: 0 16px;
             font-size: 22px;
@@ -2083,7 +2085,7 @@ export default function Home() {
           }
           .use-cases {
             gap: 8px;
-            padding: 0 16px 12px 16px;
+            padding: 0 16px 12px 0;
           }
           .use-case {
             flex: 0 0 140px;
