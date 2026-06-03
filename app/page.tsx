@@ -1585,6 +1585,7 @@ export default function Home() {
             -webkit-overflow-scrolling: touch;
             gap: 12px;
             padding: 0 20px 16px 20px;
+            padding-left: 20px;
             scrollbar-width: none;
             -ms-overflow-style: none;
             grid-template-columns: unset;
@@ -1621,10 +1622,6 @@ export default function Home() {
           .shape-item:hover {
             transform: translateY(-3px);
             box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
-          }
-          .shape-item:first-child {
-            margin-left: 0;
-            padding-left: 36px;
           }
           .shape-item:last-child {
             margin-right: 20px;
@@ -2012,6 +2009,7 @@ export default function Home() {
           .shapes-grid {
             gap: 10px;
             padding: 0 16px 12px 16px;
+            padding-left: 16px;
           }
           .shape-item {
             flex: 0 0 180px;
@@ -2043,10 +2041,6 @@ export default function Home() {
           .shape-item:hover {
             transform: translateY(-3px);
             box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
-          }
-          .shape-item:first-child {
-            margin-left: 0;
-            padding-left: 30px;
           }
           .shape-item:last-child {
             margin-right: 16px;
