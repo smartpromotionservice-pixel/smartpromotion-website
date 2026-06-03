@@ -1737,34 +1737,68 @@ export default function Home() {
           }
           .contact-form {
             width: 100%;
-            background: transparent;
-            border: none;
-            border-radius: 16px;
+            background: #fff;
+            border: 1.5px solid var(--border);
+            border-radius: var(--r-lg);
             padding: 24px;
-            border: 1px solid #e0e0e0;
+            display: flex;
+            flex-direction: column;
             gap: 16px;
           }
           .form-row {
+            display: grid;
             grid-template-columns: 1fr;
-            gap: 16px;
+            gap: 14px;
           }
           .contact-form input,
           .contact-form textarea {
-            padding: 14px 12px;
-            font-size: 15px;
+            padding: 14px 16px;
+            font-size: 16px;
             width: 100%;
-            border: 1px solid #e0e0e0;
-            border-radius: 8px;
+            border: 1.5px solid var(--border);
+            border-radius: var(--r-md);
+            font-family: 'Outfit', sans-serif;
+            line-height: 1.5;
+            color: var(--text);
+            outline: none;
+            transition: border-color 0.3s ease-in-out, background 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            background: var(--bg-soft);
+            box-sizing: border-box;
+          }
+          .contact-form input:focus,
+          .contact-form textarea:focus {
+            border-color: var(--gold);
+            background: #fff;
+            box-shadow: 0 0 0 3px rgba(210,171,100,0.1);
+          }
+          .contact-form input::placeholder,
+          .contact-form textarea::placeholder {
+            color: #888;
           }
           .contact-form textarea {
             min-height: 140px;
             resize: vertical;
+            grid-column: 1 / -1;
           }
           .btn-send {
             padding: 14px 20px;
             font-size: 15px;
             width: 100%;
+            background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 50%, var(--gold-dark) 100%);
+            color: #1a1a1a;
+            border: none;
+            border-radius: var(--r-md);
             cursor: pointer;
+            font-weight: 600;
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+          }
+          .btn-send:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 16px rgba(210,171,100,0.2);
+          }
+          .btn-send:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
           }
 
           /* Footer */
