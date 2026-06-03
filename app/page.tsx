@@ -1553,6 +1553,10 @@ export default function Home() {
             height: auto;
             padding: 28px 16px 16px;
           }
+          .step:first-child {
+            margin-left: 0;
+            padding-left: 16px;
+          }
           .step-icon {
             height: 60px;
             width: 60px;
@@ -1592,6 +1596,10 @@ export default function Home() {
             min-height: auto;
             height: auto;
             padding: 16px;
+          }
+          .shape-item:first-child {
+            margin-left: 0;
+            padding-left: 16px;
           }
           .keychain-image {
             width: 100px;
@@ -1662,6 +1670,10 @@ export default function Home() {
             font-size: 13px;
             text-align: center;
           }
+          .use-case:first-child {
+            margin-left: 0;
+            padding-left: 12px;
+          }
           .use-case .icon { font-size: 28px; }
 
           /* Dlaczego section - stack vertically */
@@ -1701,13 +1713,15 @@ export default function Home() {
           }
           .contact-info {
             padding-left: 0;
-            text-align: center;
+            text-align: left;
             margin-bottom: 0;
+            list-style: none;
           }
           .contact-info li {
-            justify-content: center;
+            justify-content: flex-start;
             font-size: 14px;
             margin-bottom: 12px;
+            align-items: center;
           }
           .contact-form {
             width: 100%;
@@ -1881,6 +1895,9 @@ export default function Home() {
             padding: 20px 12px 12px;
             border-radius: 16px;
           }
+          .step:first-child {
+            padding-left: 12px;
+          }
           .step-num {
             font-size: 14px;
           }
@@ -1913,6 +1930,9 @@ export default function Home() {
             padding: 12px;
             border-radius: 16px;
             min-height: 180px;
+          }
+          .shape-item:first-child {
+            padding-left: 12px;
           }
           .keychain-image {
             width: 80px;
@@ -1968,6 +1988,9 @@ export default function Home() {
             font-size: 12px;
             border-radius: 12px;
           }
+          .use-case:first-child {
+            padding-left: 10px;
+          }
           .use-case .icon { font-size: 24px; }
 
           /* Dlaczego section */
@@ -2002,11 +2025,14 @@ export default function Home() {
           }
           .contact-info {
             margin-bottom: 16px;
+            list-style: none;
+            text-align: left;
           }
           .contact-info li {
             font-size: 13px;
             margin-bottom: 10px;
             align-items: center;
+            justify-content: flex-start;
           }
           .contact-icon {
             width: 20px;
