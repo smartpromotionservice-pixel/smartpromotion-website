@@ -1684,17 +1684,18 @@ export default function Home() {
             margin-bottom: 20px;
             padding-left: 0;
           }
-          .reasons {
-            grid-template-columns: 1fr;
-            gap: 16px;
+          .reason-list {
+            padding-left: 0;
+            margin-left: 0;
+            width: 100%;
+            gap: 0;
           }
-          .reason-item {
-            padding: 20px 0 20px 0;
-            text-align: left;
+          .reason-list li {
+            padding: 20px 0;
+            margin-left: 0;
+            padding-left: 0;
             border-left: none;
             border-right: none;
-            margin-left: 0;
-            margin-right: 0;
           }
           .reason-title {
             font-size: 16px;
@@ -1703,6 +1704,10 @@ export default function Home() {
           .reason-description {
             font-size: 14px;
             text-align: left;
+          }
+          .reason-content {
+            padding-left: 0;
+            margin-left: 0;
           }
 
           /* Contact section */
@@ -2007,17 +2012,19 @@ export default function Home() {
             font-size: 22px;
             margin-bottom: 16px;
           }
-          .reasons {
-            gap: 12px;
+          .reason-list {
+            padding-left: 0;
+            margin-left: 0;
+            width: 100%;
+            gap: 0;
           }
-          .reason-item {
-            padding: 16px 0 16px 0;
-            border-radius: 0;
-            text-align: left;
+          .reason-list li {
+            padding: 16px 0;
+            margin-left: 0;
+            padding-left: 0;
             border-left: none;
             border-right: none;
-            margin-left: 0;
-            margin-right: 0;
+            border-radius: 0;
           }
           .reason-title {
             font-size: 15px;
@@ -2028,6 +2035,10 @@ export default function Home() {
             font-size: 13px;
             line-height: 1.4;
             text-align: left;
+          }
+          .reason-content {
+            padding-left: 0;
+            margin-left: 0;
           }
 
           /* Contact section */
