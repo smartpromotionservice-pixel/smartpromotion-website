@@ -1622,6 +1622,13 @@ export default function Home() {
             transform: translateY(-3px);
             box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
           }
+          .shape-item:first-child {
+            margin-left: 0;
+            padding-left: 36px;
+          }
+          .shape-item:last-child {
+            margin-right: 20px;
+          }
           .keychain-image {
             width: 130px;
             height: auto;
@@ -2036,6 +2043,13 @@ export default function Home() {
           .shape-item:hover {
             transform: translateY(-3px);
             box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+          }
+          .shape-item:first-child {
+            margin-left: 0;
+            padding-left: 30px;
+          }
+          .shape-item:last-child {
+            margin-right: 16px;
           }
           .keychain-image {
             width: 106px;
