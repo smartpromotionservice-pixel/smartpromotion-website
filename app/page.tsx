@@ -1689,13 +1689,20 @@ export default function Home() {
             gap: 16px;
           }
           .reason-item {
-            padding: 20px 16px;
+            padding: 20px 0 20px 0;
+            text-align: left;
+            border-left: none;
+            border-right: none;
+            margin-left: 0;
+            margin-right: 0;
           }
           .reason-title {
             font-size: 16px;
+            text-align: left;
           }
           .reason-description {
             font-size: 14px;
+            text-align: left;
           }
 
           /* Contact section */
@@ -2004,16 +2011,23 @@ export default function Home() {
             gap: 12px;
           }
           .reason-item {
-            padding: 16px 12px;
-            border-radius: 12px;
+            padding: 16px 0 16px 0;
+            border-radius: 0;
+            text-align: left;
+            border-left: none;
+            border-right: none;
+            margin-left: 0;
+            margin-right: 0;
           }
           .reason-title {
             font-size: 15px;
             margin-bottom: 6px;
+            text-align: left;
           }
           .reason-description {
             font-size: 13px;
             line-height: 1.4;
+            text-align: left;
           }
 
           /* Contact section */
