@@ -1584,26 +1584,55 @@ export default function Home() {
             scroll-snap-type: x mandatory;
             -webkit-overflow-scrolling: touch;
             gap: 12px;
-            padding: 0 20px 16px;
+            padding: 0 0 16px 0;
             scrollbar-width: none;
             -ms-overflow-style: none;
             grid-template-columns: unset;
           }
           .shapes-grid::-webkit-scrollbar { display: none; }
           .shape-item {
-            flex: 0 0 240px;
+            flex: 0 0 200px;
             scroll-snap-align: start;
-            min-height: auto;
-            height: auto;
-            padding: 16px;
+            background: linear-gradient(to bottom, rgba(255, 255, 255, 0.15) 0%, transparent 25%), #fff;
+            border-radius: var(--r-lg);
+            padding: 0 16px 16px 16px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            border: 1px solid var(--border);
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            min-height: 200px;
+            overflow: hidden;
+            position: relative;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03), 0 4px 12px rgba(0, 0, 0, 0.02);
+          }
+          .shape-item::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 60px;
+            background: linear-gradient(to bottom, rgba(255, 255, 255, 0) 0%, rgba(248, 248, 248, 0.4) 40%, rgba(248, 248, 248, 0.95) 100%);
+            pointer-events: none;
+            border-radius: 0 0 var(--r-lg) var(--r-lg);
+          }
+          .shape-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
           }
           .shape-item:first-child {
-            margin-left: 0;
-            padding-left: 16px;
+            margin-left: 20px;
+          }
+          .shape-item:last-child {
+            margin-right: 20px;
           }
           .keychain-image {
-            width: 100px;
+            width: 110px;
             height: auto;
+            display: block;
+            margin: 0;
           }
 
           /* Tools section */
@@ -1981,20 +2010,50 @@ export default function Home() {
           }
           .shapes-grid {
             gap: 10px;
-            padding: 0 16px 12px;
+            padding: 0 0 12px 0;
           }
           .shape-item {
-            flex: 0 0 200px;
-            padding: 12px;
-            border-radius: 16px;
-            min-height: 180px;
+            flex: 0 0 180px;
+            background: linear-gradient(to bottom, rgba(255, 255, 255, 0.15) 0%, transparent 25%), #fff;
+            border-radius: var(--r-lg);
+            padding: 0 14px 14px 14px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            border: 1px solid var(--border);
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            min-height: 190px;
+            overflow: hidden;
+            position: relative;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03), 0 4px 12px rgba(0, 0, 0, 0.02);
+          }
+          .shape-item::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 60px;
+            background: linear-gradient(to bottom, rgba(255, 255, 255, 0) 0%, rgba(248, 248, 248, 0.4) 40%, rgba(248, 248, 248, 0.95) 100%);
+            pointer-events: none;
+            border-radius: 0 0 var(--r-lg) var(--r-lg);
+          }
+          .shape-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
           }
           .shape-item:first-child {
-            padding-left: 12px;
+            margin-left: 16px;
+          }
+          .shape-item:last-child {
+            margin-right: 16px;
           }
           .keychain-image {
-            width: 80px;
+            width: 90px;
             height: auto;
+            display: block;
+            margin: 0;
           }
 
           /* Tools section */
