@@ -1540,7 +1540,7 @@ export default function Home() {
             scroll-snap-type: x mandatory;
             -webkit-overflow-scrolling: touch;
             gap: 12px;
-            padding: 0 20px 16px;
+            padding: 0 20px 16px 20px;
             scrollbar-width: none;
             -ms-overflow-style: none;
             grid-template-columns: unset;
@@ -1552,10 +1552,6 @@ export default function Home() {
             min-height: auto;
             height: auto;
             padding: 28px 16px 16px;
-          }
-          .step:first-child {
-            margin-left: 0;
-            padding-left: 16px;
           }
           .step-icon {
             height: 60px;
@@ -1585,7 +1581,6 @@ export default function Home() {
             -webkit-overflow-scrolling: touch;
             gap: 12px;
             padding: 0 20px 16px 20px;
-            padding-left: 20px;
             scrollbar-width: none;
             -ms-overflow-style: none;
             grid-template-columns: unset;
@@ -1622,9 +1617,6 @@ export default function Home() {
           .shape-item:hover {
             transform: translateY(-3px);
             box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
-          }
-          .shape-item:last-child {
-            margin-right: 20px;
           }
           .keychain-image {
             width: 130px;
@@ -1685,7 +1677,7 @@ export default function Home() {
             scroll-snap-type: x mandatory;
             -webkit-overflow-scrolling: touch;
             gap: 10px;
-            padding: 0 20px 16px;
+            padding: 0 20px 16px 20px;
             scrollbar-width: none;
             -ms-overflow-style: none;
           }
@@ -1696,10 +1688,6 @@ export default function Home() {
             padding: 20px 12px;
             font-size: 13px;
             text-align: center;
-          }
-          .use-case:first-child {
-            margin-left: 0;
-            padding-left: 12px;
           }
           .use-case .icon { font-size: 28px; }
 
@@ -1973,7 +1961,7 @@ export default function Home() {
           }
           .steps-grid {
             gap: 10px;
-            padding: 0 16px 12px;
+            padding: 0 16px 12px 16px;
           }
           .step {
             flex: 0 0 240px;
@@ -2009,7 +1997,6 @@ export default function Home() {
           .shapes-grid {
             gap: 10px;
             padding: 0 16px 12px 16px;
-            padding-left: 16px;
           }
           .shape-item {
             flex: 0 0 180px;
@@ -2041,9 +2028,6 @@ export default function Home() {
           .shape-item:hover {
             transform: translateY(-3px);
             box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
-          }
-          .shape-item:last-child {
-            margin-right: 16px;
           }
           .keychain-image {
             width: 106px;
@@ -2093,16 +2077,13 @@ export default function Home() {
           }
           .use-cases {
             gap: 8px;
-            padding: 0 16px 12px;
+            padding: 0 16px 12px 16px;
           }
           .use-case {
             flex: 0 0 140px;
             padding: 16px 10px;
             font-size: 12px;
             border-radius: 12px;
-          }
-          .use-case:first-child {
-            padding-left: 10px;
           }
           .use-case .icon { font-size: 24px; }
 
