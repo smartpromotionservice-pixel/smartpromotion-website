@@ -1721,7 +1721,7 @@ export default function Home() {
           .contact h2 {
             font-size: 26px;
             padding-left: 0;
-            text-align: center;
+            text-align: left;
           }
           .contact-info {
             padding-left: 0;
@@ -1737,22 +1737,34 @@ export default function Home() {
           }
           .contact-form {
             width: 100%;
+            background: transparent;
+            border: none;
+            border-radius: 16px;
+            padding: 24px;
+            border: 1px solid #e0e0e0;
+            gap: 16px;
           }
           .form-row {
             grid-template-columns: 1fr;
-            gap: 12px;
+            gap: 16px;
           }
           .contact-form input,
           .contact-form textarea {
-            padding: 12px;
-            font-size: 16px;
+            padding: 14px 12px;
+            font-size: 15px;
+            width: 100%;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
           }
           .contact-form textarea {
-            min-height: 120px;
+            min-height: 140px;
+            resize: vertical;
           }
           .btn-send {
-            padding: 12px 20px;
+            padding: 14px 20px;
             font-size: 15px;
+            width: 100%;
+            cursor: pointer;
           }
 
           /* Footer */
@@ -2047,6 +2059,7 @@ export default function Home() {
           .contact h2 {
             font-size: 22px;
             margin-bottom: 16px;
+            text-align: left;
           }
           .contact-info {
             margin-bottom: 16px;
@@ -2064,20 +2077,37 @@ export default function Home() {
             height: 20px;
             margin-right: 8px;
           }
-          .form-row { gap: 10px; }
+          .contact-form {
+            width: 100%;
+            background: transparent;
+            border: none;
+            border-radius: 12px;
+            padding: 20px;
+            border: 1px solid #e0e0e0;
+            gap: 14px;
+          }
+          .form-row { 
+            gap: 14px;
+            grid-template-columns: 1fr;
+          }
           .contact-form input,
           .contact-form textarea {
-            padding: 11px;
+            padding: 12px 11px;
             font-size: 15px;
             border-radius: 8px;
+            width: 100%;
+            border: 1px solid #e0e0e0;
           }
           .contact-form textarea {
-            min-height: 100px;
+            min-height: 120px;
+            resize: vertical;
           }
           .btn-send {
-            padding: 11px 16px;
+            padding: 12px 16px;
             font-size: 14px;
             border-radius: 8px;
+            width: 100%;
+            cursor: pointer;
           }
 
           /* Footer */
