@@ -1565,6 +1565,9 @@ export default function Home() {
           .step p {
             font-size: 14px;
           }
+          .step:first-child {
+            margin-left: 20px;
+          }
 
           /* Shapes section - horizontal scroll carousel */
           .shapes-section { padding: 32px 0; }
@@ -1581,6 +1584,7 @@ export default function Home() {
             -webkit-overflow-scrolling: touch;
             gap: 12px;
             padding: 0 20px 16px 20px;
+            padding-left: 20px;
             scrollbar-width: none;
             -ms-overflow-style: none;
             grid-template-columns: unset;
@@ -1617,6 +1621,9 @@ export default function Home() {
           .shape-item:hover {
             transform: translateY(-3px);
             box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+          }
+          .shape-item:first-child {
+            margin-left: 20px;
           }
           .keychain-image {
             width: 130px;
@@ -1690,15 +1697,11 @@ export default function Home() {
             text-align: center;
           }
           .use-case .icon { font-size: 28px; }
-
-          /* Dlaczego section - stack vertically */
-          .dlaczego { padding: 32px 0; }
-          .dlaczego-inner { padding: 0 20px; }
-          .dlaczego h2 {
-            font-size: 26px;
-            margin-bottom: 20px;
-            padding-left: 0;
+          .use-case-icon { width: 43px; height: 43px; }
+          .use-case:first-child {
+            margin-left: 20px;
           }
+        }
           .reason-list {
             padding-left: 0;
             margin-left: 0;
@@ -1969,7 +1972,7 @@ export default function Home() {
             border-radius: 16px;
           }
           .step:first-child {
-            padding-left: 12px;
+            margin-left: 16px;
           }
           .step-num {
             font-size: 14px;
@@ -2029,6 +2032,9 @@ export default function Home() {
             transform: translateY(-3px);
             box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
           }
+          .shape-item:first-child {
+            margin-left: 16px;
+          }
           .keychain-image {
             width: 106px;
             height: auto;
@@ -2086,6 +2092,9 @@ export default function Home() {
             border-radius: 12px;
           }
           .use-case .icon { font-size: 24px; }
+          .use-case:first-child {
+            margin-left: 16px;
+          }
 
           /* Dlaczego section */
           .dlaczego { padding: 24px 0; }
