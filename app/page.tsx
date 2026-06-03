@@ -1374,6 +1374,20 @@ export default function Home() {
         @media (max-width: 768px) {
           .container { padding: 0 20px; }
           
+          /* Nav */
+          .logo {
+            font-size: 13px;
+            gap: 6px;
+          }
+          .logo-image {
+            height: 32px;
+          }
+          .btn-contact {
+            padding: 8px 16px;
+            font-size: 14px;
+            white-space: nowrap;
+          }
+          
           /* Hero */
           .hero {
             grid-template-columns: 1fr;
@@ -1405,13 +1419,7 @@ export default function Home() {
             font-size: 24px;
           }
           .hero-image {
-            height: 380px;
-            margin-top: 12px;
-          }
-          .hero-image img {
-            max-width: 65%;
-            transform: rotate(12deg) translateY(-20px);
-            margin-left: 40px;
+            display: none;
           }
           .hero::before {
             width: 400px;
@@ -1432,6 +1440,36 @@ export default function Home() {
           .section-poznaj > div:first-child p {
             font-size: 15px;
             margin-bottom: 20px;
+          }
+
+          /* Bullet circles alignment */
+          .check-list {
+            list-style: none;
+            padding-left: 0;
+          }
+          .check-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 14px;
+            font-size: 15px;
+            line-height: 1.5;
+            color: var(--text);
+            padding-left: 0;
+            justify-content: flex-start;
+          }
+          .check-list li::before {
+            content: '';
+            width: 18px;
+            height: 18px;
+            background: transparent;
+            border: 1.5px solid var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            margin-top: 2px;
           }
 
           /* Benefits strip - stack vertically */
@@ -1479,6 +1517,13 @@ export default function Home() {
             width: 100% !important;
             height: auto !important;
             max-width: 100% !important;
+          }
+          .product-card .check-list {
+            padding-left: 0;
+          }
+          .product-card .check-list li {
+            padding-left: 0;
+            justify-content: flex-start;
           }
 
           /* How it works - horizontal scroll carousel */
@@ -1716,12 +1761,7 @@ export default function Home() {
             font-size: 20px;
           }
           .hero-image {
-            height: 320px;
-            margin-top: 8px;
-          }
-          .hero-image img {
-            max-width: 70%;
-            margin-left: 20px;
+            display: none;
           }
           .hero::before {
             width: 300px;
@@ -1733,9 +1773,17 @@ export default function Home() {
 
           /* Nav */
           .nav-inner { padding: 12px 16px; }
+          .logo {
+            font-size: 11px;
+            gap: 4px;
+          }
+          .logo-image {
+            height: 28px;
+          }
           .btn-contact {
-            padding: 10px 16px;
-            font-size: 14px;
+            padding: 8px 12px;
+            font-size: 12px;
+            white-space: nowrap;
           }
 
           /* Poznaj section */
@@ -1754,8 +1802,10 @@ export default function Home() {
           }
           .check-list li {
             font-size: 13px;
-            padding-left: 20px;
+            padding-left: 0;
             margin-bottom: 8px;
+            padding: 0;
+            justify-content: flex-start;
           }
 
           /* Benefits strip */
@@ -1810,6 +1860,9 @@ export default function Home() {
           .product-card .check-list li {
             font-size: 13px;
             line-height: 1.5;
+            padding-left: 0;
+            padding: 0;
+            justify-content: flex-start;
           }
 
           /* How it works */
@@ -2152,7 +2205,7 @@ export default function Home() {
                 <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/3-HNj64xG2uVsZBnmDBoBPtZh0EZZD6n.png" alt="Zbliżenie breloka do telefonu" draggable="false" onContextMenu={handleImageContextMenu} />
             </div>
             <h4>Klient zbliża iBrelok do telefonu</h4>
-            <p>Jedno zbliżenie iBreloka do smartfona - szybko, wygodnie i bez aplikacji.</p>
+            <p>Jedno zbli��enie iBreloka do smartfona - szybko, wygodnie i bez aplikacji.</p>
           </div>
           <div className="step">
             <span className="step-num">4</span>
