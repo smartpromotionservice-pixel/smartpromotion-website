@@ -1584,7 +1584,7 @@ export default function Home() {
             scroll-snap-type: x mandatory;
             -webkit-overflow-scrolling: touch;
             gap: 12px;
-            padding: 0 0 16px 0;
+            padding: 0 20px 16px 20px;
             scrollbar-width: none;
             -ms-overflow-style: none;
             grid-template-columns: unset;
@@ -1622,14 +1622,8 @@ export default function Home() {
             transform: translateY(-3px);
             box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
           }
-          .shape-item:first-child {
-            margin-left: 20px;
-          }
-          .shape-item:last-child {
-            margin-right: 20px;
-          }
           .keychain-image {
-            width: 110px;
+            width: 130px;
             height: auto;
             display: block;
             margin: 0;
@@ -2010,7 +2004,7 @@ export default function Home() {
           }
           .shapes-grid {
             gap: 10px;
-            padding: 0 0 12px 0;
+            padding: 0 16px 12px 16px;
           }
           .shape-item {
             flex: 0 0 180px;
@@ -2043,14 +2037,8 @@ export default function Home() {
             transform: translateY(-3px);
             box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
           }
-          .shape-item:first-child {
-            margin-left: 16px;
-          }
-          .shape-item:last-child {
-            margin-right: 16px;
-          }
           .keychain-image {
-            width: 90px;
+            width: 106px;
             height: auto;
             display: block;
             margin: 0;
