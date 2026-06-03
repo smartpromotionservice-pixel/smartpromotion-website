@@ -780,10 +780,657 @@ export default function Home() {
 
         /* ─── RESPONSIVE ─── */
         @media (max-width: 900px) {
+          .nav-inner { padding: 16px 24px; }
+          .hero {
+            grid-template-columns: 1fr;
+            gap: 40px;
+            padding: 40px 24px 36px;
+          }
+          .hero-image {
+            height: 350px;
+          }
+          .hero-label {
+            font-size: 28px;
+            line-height: 1.2;
+            max-width: 100%;
+            margin-bottom: 12px;
+          }
+          .hero-description {
+            font-size: 16px;
+            max-width: 100%;
+            margin-bottom: 6px;
+          }
+          .hero-statement {
+            font-size: 22px;
+            max-width: 100%;
+            margin-top: 6px;
+          }
+          .hero h1 { font-size: 36px; }
+          .poznaj-wrapper { padding: 44px 24px 44px; }
+          .section-poznaj {
+            grid-template-columns: 1fr;
+            padding: 30px;
+          }
+          .benefits-strip-inner {
+            padding: 44px 24px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 56px;
+            align-items: center;
+          }
+          .tools-strip-inner {
+            padding: 44px 24px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 56px;
+            align-items: center;
+          }
+          .section-label { padding: 48px 24px 0 24px; margin-bottom: 16px; }
+          .product-cards-wrapper { padding: 0 24px 44px 24px; margin-bottom: 0; }
+          .product-card {
+            padding: 28px 24px;
+          }
+          .how-it-works { padding: 44px 0; }
+          .how-it-works-inner,
+          .shapes-section-inner,
+          .tools-section-inner,
+          .zastosowania-inner,
+          .dlaczego-inner,
+          .contact-inner { padding: 0 24px; }
+          .shapes-section { padding: 44px 0; }
+          .tools-section { padding: 44px 0; }
+          .tools-grid { grid-template-columns: 1fr 1fr; }
+          .tool-item .icon {
+            height: 120px;
+            width: 120px;
+          }
+          .zastosowania { padding: 48px 0; }
+          .dlaczego { padding: 48px 0; }
+          .contact { padding: 48px 0; }
+          .form-row { grid-template-columns: 1fr; }
+          .footer-inner { padding: 20px 24px; }
+
+          /* Mobile: Horizontal snap-scroll for steps */
+          .how-it-works-inner {
+            padding: 0;
+          }
+          .how-it-works h2 {
+            padding: 0 24px;
+          }
+          .steps-grid {
+            display: flex;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+            gap: 16px;
+            padding: 0 24px 20px;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+          }
+          .steps-grid::-webkit-scrollbar { display: none; }
           .step {
-            min-height: 370px;
+            flex: 0 0 220px;
+            scroll-snap-align: start;
+            min-height: auto;
+          }
+
+          /* Mobile: Horizontal snap-scroll for use-cases */
+          .zastosowania { padding: 40px 0; }
+          .zastosowania-inner { padding: 0; }
+          .zastosowania h3 { padding: 0 24px; }
+          .use-cases {
+            display: flex;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+            gap: 12px;
+            padding: 0 24px 20px;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+          }
+          .use-cases::-webkit-scrollbar { display: none; }
+          .use-case {
+            flex: 0 0 140px;
+            scroll-snap-align: start;
+            padding: 24px 16px 20px;
+            font-size: 14px;
+          }
+          .use-case .icon { font-size: 32px; }
+          .use-case-icon { width: 43px; height: 43px; }
+        }
+
+        /* ─── MOBILE OPTIMIZATIONS (max-width: 768px) ─── */
+        @media (max-width: 768px) {
+          /* Nav mobile */
+          nav { box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02); }
+          .nav-inner {
+            padding: 16px 20px;
+            gap: 16px;
+          }
+          .logo {
+            gap: 6px;
+          }
+          .logo-image {
+            height: 36px;
+          }
+          .btn-contact {
+            padding: 8px 18px;
+            font-size: 14px;
+            flex-shrink: 0;
+          }
+
+          /* Hero mobile */
+          .hero {
+            padding: 24px 20px;
+            gap: 28px;
+            min-height: auto;
+          }
+          .hero::before {
+            display: none;
+          }
+          .hero-content {
+            gap: 0;
+          }
+          .hero-label {
+            font-size: 34px;
+            line-height: 1.3;
+            margin-bottom: 16px;
+            padding-left: 0;
+            max-width: 100%;
+          }
+          .hero-description {
+            font-size: 16px;
+            margin-bottom: 12px;
+            padding-left: 0;
+            line-height: 1.6;
+          }
+          .hero-statement {
+            font-size: 18px;
+            margin-top: 8px;
+            padding-left: 0;
+          }
+          .hero-image {
+            height: 300px;
+            width: 100%;
+          }
+          .hero-image img {
+            max-width: 80vw;
+            transform: rotate(12deg) translateY(-20px);
+            margin-left: 0;
+          }
+
+          /* Poznaj mobile */
+          .poznaj-wrapper {
+            padding: 32px 20px;
+          }
+          .section-poznaj {
+            padding: 24px;
+            gap: 0;
+          }
+          .section-poznaj h2 {
+            font-size: 24px;
+            margin-bottom: 12px;
+          }
+          .section-poznaj > div:first-child p {
+            font-size: 15px;
+            margin-bottom: 20px;
+          }
+          .check-list li {
+            font-size: 14px;
+            margin-bottom: 12px;
             gap: 10px;
           }
+
+          /* Benefits strip mobile */
+          .benefits-strip {
+            padding: 32px 0;
+          }
+          .benefits-strip-inner {
+            padding: 0 20px;
+            grid-template-columns: 1fr;
+            gap: 32px;
+          }
+          .benefit-headline h2 {
+            font-size: 24px;
+            padding-left: 0;
+            margin-bottom: 12px;
+          }
+          .benefit-headline p {
+            font-size: 14px;
+            padding-left: 0;
+            line-height: 1.6;
+          }
+          .benefit-item {
+            padding: 16px 0;
+          }
+          .benefit-icon {
+            width: 44px;
+            height: 44px;
+            margin-bottom: 12px;
+          }
+          .benefit-icon svg {
+            width: 44px;
+            height: 44px;
+          }
+          .benefit-item h4 {
+            font-size: 15px;
+            margin-bottom: 6px;
+          }
+          .benefit-item p {
+            font-size: 13px;
+          }
+
+          /* Product section mobile */
+          .section-label {
+            padding: 32px 20px 0 20px;
+            font-size: 24px;
+            margin-bottom: 16px;
+          }
+          .product-cards-wrapper {
+            padding: 0 20px 32px 20px;
+            gap: 16px;
+          }
+          .product-card {
+            padding: 20px;
+            flex-direction: column;
+            gap: 20px;
+          }
+          .product-card > div {
+            flex-direction: column !important;
+            gap: 20px !important;
+          }
+          .product-card h3 {
+            font-size: 20px;
+            margin-bottom: 4px;
+            padding-left: 0;
+          }
+          .product-card .sub {
+            font-size: 13px;
+            padding-left: 0;
+            margin-bottom: 16px;
+          }
+          .product-card ul {
+            padding-left: 0;
+          }
+          .product-card li {
+            font-size: 13px;
+            padding: 4px 0;
+          }
+          .product-card img {
+            max-width: 100% !important;
+            max-height: 250px !important;
+          }
+
+          /* How it works mobile */
+          .how-it-works {
+            padding: 32px 0;
+          }
+          .how-it-works-inner {
+            padding: 0;
+          }
+          .how-it-works h2 {
+            font-size: 24px;
+            padding: 0 20px;
+            margin-bottom: 20px;
+          }
+          .steps-grid {
+            gap: 12px;
+            padding: 0 20px 16px 20px;
+          }
+          .step {
+            flex: 0 0 calc(85vw - 40px);
+            padding: 24px 16px 12px 16px;
+            min-height: auto;
+            gap: 8px;
+          }
+          .step-num {
+            top: 10px;
+            left: 12px;
+            font-size: 14px;
+          }
+          .step-icon {
+            height: 52px;
+            width: 52px;
+            margin-bottom: 12px;
+            margin-top: 0;
+          }
+          .step h4 {
+            font-size: 15px;
+            margin-bottom: 8px;
+            margin-top: 0;
+          }
+          .step p {
+            font-size: 13px;
+          }
+
+          /* Shapes section mobile */
+          .shapes-section {
+            padding: 32px 0;
+          }
+          .shapes-section-inner {
+            padding: 0;
+          }
+          .shapes-section h2 {
+            font-size: 24px;
+            padding: 0 20px;
+            margin-bottom: 20px;
+          }
+          .shapes-grid {
+            display: flex;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+            gap: 12px;
+            padding: 0 20px 16px 20px;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+          }
+          .shapes-grid::-webkit-scrollbar { display: none; }
+          .shape-item {
+            flex: 0 0 calc(80vw - 40px);
+            min-height: 180px;
+            padding: 0 16px 16px 16px;
+            scroll-snap-align: start;
+          }
+          .keychain-image {
+            width: 100%;
+            max-width: 120px;
+            height: auto;
+          }
+
+          /* Tools strip mobile */
+          .tools-strip {
+            padding: 32px 0;
+          }
+          .tools-strip-inner {
+            padding: 0 20px;
+            grid-template-columns: 1fr;
+            gap: 28px;
+          }
+          .tools-headline h2 {
+            font-size: 24px;
+            padding-left: 0;
+            margin-bottom: 0;
+          }
+          .tool-item {
+            padding: 16px 0;
+          }
+          .tool-icon {
+            width: 44px;
+            height: 44px;
+            margin-bottom: 12px;
+          }
+          .tool-icon img {
+            width: 44px;
+            height: 44px;
+          }
+          .tool-item h4 {
+            font-size: 15px;
+            margin-bottom: 6px;
+          }
+          .tool-item p {
+            font-size: 13px;
+          }
+
+          /* Zastosowania mobile */
+          .zastosowania {
+            padding: 32px 0;
+          }
+          .zastosowania-inner {
+            padding: 0;
+          }
+          .zastosowania h3 {
+            font-size: 24px;
+            padding: 0 20px;
+            margin-bottom: 20px;
+          }
+          .use-cases {
+            gap: 10px;
+            padding: 0 20px 16px 20px;
+          }
+          .use-case {
+            flex: 0 0 calc(50vw - 25px);
+            padding: 16px 12px;
+            font-size: 13px;
+            gap: 8px;
+            min-height: auto;
+          }
+          .use-case-icon {
+            width: 40px;
+            height: 40px;
+          }
+
+          /* Dlaczego mobile */
+          .dlaczego {
+            padding: 32px 0;
+          }
+          .dlaczego-inner {
+            padding: 0 20px;
+          }
+          .dlaczego h2 {
+            font-size: 24px;
+            padding-left: 0;
+            margin-bottom: 16px;
+          }
+          .reason-list {
+            padding-left: 0;
+            gap: 0;
+          }
+          .reason-list li {
+            padding: 16px 0;
+            border-bottom: 1px solid var(--border);
+          }
+          .reason-title {
+            font-size: 16px;
+          }
+          .reason-description {
+            font-size: 13px;
+          }
+
+          /* Contact mobile */
+          .contact {
+            padding: 32px 0;
+          }
+          .contact-inner {
+            padding: 0 20px;
+            grid-template-columns: 1fr;
+            gap: 28px;
+          }
+          .contact h2 {
+            font-size: 24px;
+            padding-left: 0;
+            margin-bottom: 20px;
+          }
+          .contact-info {
+            padding-left: 0;
+          }
+          .contact-info li {
+            font-size: 15px;
+            padding: 8px 0;
+          }
+          .contact-form {
+            padding: 24px;
+            gap: 16px;
+          }
+          .form-row {
+            gap: 16px;
+          }
+          .contact-form input,
+          .contact-form textarea {
+            padding: 16px 18px;
+            font-size: 15px;
+          }
+          .contact-form textarea {
+            min-height: 140px;
+          }
+          .btn-send {
+            padding: 16px 0;
+            font-size: 16px;
+          }
+
+          /* Footer mobile */
+          .footer-inner {
+            padding: 16px 20px;
+            font-size: 13px;
+          }
+        }
+
+        /* ─── SMALL MOBILE (max-width: 480px) ─── */
+        @media (max-width: 480px) {
+          /* Nav small mobile */
+          .nav-inner {
+            padding: 12px 16px;
+          }
+          .logo-image {
+            height: 32px;
+          }
+          .btn-contact {
+            padding: 7px 16px;
+            font-size: 13px;
+          }
+
+          /* Hero small mobile */
+          .hero {
+            padding: 16px 16px;
+            gap: 20px;
+          }
+          .hero-label {
+            font-size: 28px;
+            margin-bottom: 12px;
+          }
+          .hero-description {
+            font-size: 15px;
+            margin-bottom: 8px;
+          }
+          .hero-statement {
+            font-size: 16px;
+          }
+          .hero-image {
+            height: 260px;
+          }
+
+          /* Sections padding small mobile */
+          .poznaj-wrapper {
+            padding: 24px 16px;
+          }
+          .section-poznaj {
+            padding: 20px;
+          }
+          .section-poznaj h2 {
+            font-size: 22px;
+          }
+          .check-list li {
+            font-size: 13px;
+            margin-bottom: 10px;
+          }
+
+          /* Benefits small mobile */
+          .benefits-strip-inner {
+            padding: 0 16px;
+          }
+          .benefit-headline h2 {
+            font-size: 22px;
+          }
+          .benefit-headline p {
+            font-size: 13px;
+          }
+
+          /* Product small mobile */
+          .section-label {
+            padding: 24px 16px 0 16px;
+            font-size: 22px;
+          }
+          .product-cards-wrapper {
+            padding: 0 16px 24px 16px;
+          }
+          .product-card {
+            padding: 16px;
+          }
+          .product-card h3 {
+            font-size: 18px;
+          }
+          .product-card img {
+            max-height: 200px !important;
+          }
+
+          /* How it works small mobile */
+          .how-it-works h2 {
+            font-size: 22px;
+            padding: 0 16px;
+          }
+          .steps-grid {
+            padding: 0 16px 12px 16px;
+          }
+          .step {
+            flex: 0 0 calc(90vw - 32px);
+            padding: 20px 14px 10px 14px;
+          }
+
+          /* Shapes small mobile */
+          .shapes-section h2 {
+            font-size: 22px;
+            padding: 0 16px;
+          }
+          .shapes-grid {
+            padding: 0 16px 12px 16px;
+          }
+          .shape-item {
+            flex: 0 0 calc(85vw - 32px);
+          }
+
+          /* Tools small mobile */
+          .tools-strip-inner {
+            padding: 0 16px;
+          }
+          .tools-headline h2 {
+            font-size: 22px;
+          }
+
+          /* Zastosowania small mobile */
+          .zastosowania h3 {
+            font-size: 22px;
+            padding: 0 16px;
+          }
+          .use-cases {
+            padding: 0 16px 12px 16px;
+          }
+          .use-case {
+            flex: 0 0 calc(55vw - 24px);
+            padding: 14px 10px;
+            font-size: 12px;
+          }
+
+          /* Dlaczego small mobile */
+          .dlaczego-inner {
+            padding: 0 16px;
+          }
+          .dlaczego h2 {
+            font-size: 22px;
+          }
+          .reason-title {
+            font-size: 15px;
+          }
+
+          /* Contact small mobile */
+          .contact-inner {
+            padding: 0 16px;
+          }
+          .contact h2 {
+            font-size: 22px;
+          }
+          .contact-form {
+            padding: 20px;
+          }
+          .contact-form input,
+          .contact-form textarea {
+            padding: 14px 16px;
+          }
+
+          /* Footer small mobile */
+          .footer-inner {
+            padding: 12px 16px;
+          }
+        }
 
           .step-icon {
             height: 120px;
