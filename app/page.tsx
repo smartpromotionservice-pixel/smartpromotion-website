@@ -1544,7 +1544,8 @@ export default function Home() {
             scroll-snap-type: x mandatory;
             -webkit-overflow-scrolling: touch;
             gap: 12px;
-            padding: 0 20px 16px 0;
+            padding: 0 20px 16px 20px;
+            scroll-padding-left: 20px;
             scrollbar-width: none;
             -ms-overflow-style: none;
             grid-template-columns: unset;
@@ -1568,9 +1569,6 @@ export default function Home() {
           }
           .step p {
             font-size: 14px;
-          }
-          .step:first-child {
-            margin-left: 20px;
           }
 
           /* Shapes section - horizontal scroll carousel */
@@ -1986,7 +1984,7 @@ export default function Home() {
             padding: 0 16px 12px 0;
           }
           .step {
-            flex: 0 0 180px;
+            flex: 0 0 240px;
             padding: 20px 12px 12px;
             border-radius: 16px;
           }
@@ -2012,42 +2010,21 @@ export default function Home() {
             scroll-snap-type: x mandatory;
             -webkit-overflow-scrolling: touch;
             gap: 12px;
-            padding: 0 20px 16px 0;
+            padding: 0 16px 12px 16px;
+            scroll-padding-left: 16px;
             scrollbar-width: none;
             -ms-overflow-style: none;
             grid-template-columns: unset;
           }
           .steps-grid::-webkit-scrollbar { display: none; }
-          .step {
-            flex: 0 0 200px;
-            scroll-snap-align: start;
-            min-height: auto;
-            height: auto;
-            padding: 28px 16px 16px;
+            -ms-overflow-style: none;
+            grid-template-columns: unset;
           }
-          .step-icon {
-            height: 60px;
-            width: 60px;
-            margin-bottom: 12px;
-          }
-          .step h4 {
-            font-size: 16px;
-            margin-bottom: 12px;
-          }
-          .step p {
-            font-size: 14px;
-          }
-          .steps-grid {
-            gap: 10px;
-            padding: 0 16px 12px 0;
-          }
+          .steps-grid::-webkit-scrollbar { display: none; }
           .step {
             flex: 0 0 240px;
             padding: 20px 12px 12px;
             border-radius: 16px;
-          }
-          .step:first-child {
-            margin-left: 16px;
           }
           .step-num {
             font-size: 14px;
