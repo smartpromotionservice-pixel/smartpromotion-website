@@ -1381,6 +1381,9 @@ export default function Home() {
           }
           .logo-image {
             height: 32px;
+            width: 170px;
+            object-fit: contain;
+            display: block;
           }
           .btn-contact {
             padding: 8px 16px;
@@ -1881,6 +1884,9 @@ export default function Home() {
           }
           .logo-image {
             height: 28px;
+            width: 150px;
+            object-fit: contain;
+            display: block;
           }
           .btn-contact {
             padding: 8px 12px;
