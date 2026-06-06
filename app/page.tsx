@@ -1171,7 +1171,7 @@ export default function Home() {
 
         .form-row {
           display: grid;
-          grid-template-columns: 1fr 1fr 1fr;
+          grid-template-columns: 1fr;
           gap: 18px;
         }
 
@@ -2656,7 +2656,7 @@ export default function Home() {
               required
             ></textarea>
             <button type="submit" className="btn-send" disabled={isLoading}>
-              {isLoading ? 'Wysyłanie...' : 'Wyślij zapytanie →'}
+              {isLoading ? 'Wysyłanie...' : 'Wyślij zapytanie'}
             </button>
           </form>
         </div>
