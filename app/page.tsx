@@ -894,7 +894,7 @@ export default function Home() {
 
         .tools-headline h2 {
           font-family: 'Inter', sans-serif;
-          font-size: 29px;
+          font-size: 31px;
           font-weight: 700;
           line-height: 1.3;
           margin-bottom: 11px;
