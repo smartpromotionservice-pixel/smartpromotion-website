@@ -1124,6 +1124,22 @@ export default function Home() {
           grid-template-columns: 1fr 1fr;
           gap: 68px;
           align-items: start;
+          grid-template-rows: auto 1fr;
+        }
+
+        .contact-inner > h2 {
+          grid-column: 1 / -1;
+          grid-row: 1;
+        }
+
+        .contact-inner > div:first-of-type {
+          grid-column: 1;
+          grid-row: 2;
+        }
+
+        .contact-inner > .contact-form {
+          grid-column: 2;
+          grid-row: 2;
         }
 
         .contact h2 {
@@ -1136,6 +1152,31 @@ export default function Home() {
           color: var(--text);
           padding-left: 28px;
           max-width: calc(100% - 28px);
+        }
+
+        @media (min-width: 901px) {
+          .contact-inner {
+            display: grid !important;
+            grid-template-columns: 1fr 1fr !important;
+            gap: 68px !important;
+            align-items: start !important;
+            grid-template-rows: auto 1fr !important;
+          }
+
+          .contact-inner > h2 {
+            grid-column: 1 / -1 !important;
+            grid-row: 1 !important;
+          }
+
+          .contact-inner > div:first-of-type {
+            grid-column: 1 !important;
+            grid-row: 2 !important;
+          }
+
+          .contact-inner > .contact-form {
+            grid-column: 2 !important;
+            grid-row: 2 !important;
+          }
         }
 
         .contact-info { list-style: none; padding-left: 28px; }
@@ -2610,56 +2651,55 @@ export default function Home() {
       {/* CONTACT */}
       <section id="contact" className="contact animate-section">
         <div className="contact-inner">
-        <div>
           <h2>Skontaktuj się z nami</h2>
-
-          <ul className="contact-info">
-            <li><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/mail_64dp_D2AB64_FILL0_wght400_GRAD0_opsz48-3xubfwne9kxFt0YTQ0CSMiiCAFoJsC.svg" alt="Email" className="contact-icon" draggable="false" onContextMenu={handleImageContextMenu} /> hello@smartpromotion.pl</li>
-            <li><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/call_64dp_D2AB64_FILL0_wght400_GRAD0_opsz48-2Q9lbQeSi63Cje7GZZqGuZ67vRf9i3.svg" alt="Phone" className="contact-icon" draggable="false" onContextMenu={handleImageContextMenu} /> +48 690 006 698</li>
-            <li><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/pin_drop_64dp_D2AB64_FILL0_wght400_GRAD0_opsz48-NKXNt9V97frRG867Upn211zwZRgeMv.svg" alt="Location" className="contact-icon" draggable="false" onContextMenu={handleImageContextMenu} /> Warszawa</li>
-          </ul>
-        </div>
-        <div className="contact-form">
-          {showSuccess && <div style={{ color: 'var(--gold)', marginBottom: '16px', fontWeight: '500' }}>Dziękujemy! Twoja wiadomość została wysłana.</div>}
-          {error && <div style={{ color: '#e74c3c', marginBottom: '16px', fontWeight: '500' }}>{error}</div>}
-          <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '18px' }}>
-            <div className="form-row">
-              <input 
-                type="text" 
-                name="name"
-                placeholder="Imię i nazwisko" 
-                value={formData.name}
+          <div>
+            <ul className="contact-info">
+              <li><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/mail_64dp_D2AB64_FILL0_wght400_GRAD0_opsz48-3xubfwne9kxFt0YTQ0CSMiiCAFoJsC.svg" alt="Email" className="contact-icon" draggable="false" onContextMenu={handleImageContextMenu} /> hello@smartpromotion.pl</li>
+              <li><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/call_64dp_D2AB64_FILL0_wght400_GRAD0_opsz48-2Q9lbQeSi63Cje7GZZqGuZ67vRf9i3.svg" alt="Phone" className="contact-icon" draggable="false" onContextMenu={handleImageContextMenu} /> +48 690 006 698</li>
+              <li><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/pin_drop_64dp_D2AB64_FILL0_wght400_GRAD0_opsz48-NKXNt9V97frRG867Upn211zwZRgeMv.svg" alt="Location" className="contact-icon" draggable="false" onContextMenu={handleImageContextMenu} /> Warszawa</li>
+            </ul>
+          </div>
+          <div className="contact-form">
+            {showSuccess && <div style={{ color: 'var(--gold)', marginBottom: '16px', fontWeight: '500' }}>Dziękujemy! Twoja wiadomość została wysłana.</div>}
+            {error && <div style={{ color: '#e74c3c', marginBottom: '16px', fontWeight: '500' }}>{error}</div>}
+            <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '18px' }}>
+              <div className="form-row">
+                <input 
+                  type="text" 
+                  name="name"
+                  placeholder="Imię i nazwisko" 
+                  value={formData.name}
+                  onChange={handleInputChange}
+                  required
+                />
+                <input 
+                  type="email" 
+                  name="email"
+                  placeholder="Email" 
+                  value={formData.email}
+                  onChange={handleInputChange}
+                  required
+                />
+                <input 
+                  type="text" 
+                  name="company"
+                  placeholder="Firma" 
+                  value={formData.company}
+                  onChange={handleInputChange}
+                />
+              </div>
+              <textarea 
+                name="message"
+                placeholder="Wiadomość"
+                value={formData.message}
                 onChange={handleInputChange}
                 required
-              />
-              <input 
-                type="email" 
-                name="email"
-                placeholder="Email" 
-                value={formData.email}
-                onChange={handleInputChange}
-                required
-              />
-              <input 
-                type="text" 
-                name="company"
-                placeholder="Firma" 
-                value={formData.company}
-                onChange={handleInputChange}
-              />
-            </div>
-            <textarea 
-              name="message"
-              placeholder="Wiadomość"
-              value={formData.message}
-              onChange={handleInputChange}
-              required
-            ></textarea>
-            <button type="submit" className="btn-send" disabled={isLoading}>
-              {isLoading ? 'Wysyłanie...' : 'Wyślij zapytanie'}
-            </button>
-          </form>
-        </div>
+              ></textarea>
+              <button type="submit" className="btn-send" disabled={isLoading}>
+                {isLoading ? 'Wysyłanie...' : 'Wyślij zapytanie'}
+              </button>
+            </form>
+          </div>
         </div>
       </section>
 
