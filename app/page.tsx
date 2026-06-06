@@ -1477,6 +1477,8 @@ export default function Home() {
             padding: 36px 0;
           }
           .benefits-strip-inner {
+            max-width: none;
+            margin: 0;
             padding: 0 20px;
             grid-template-columns: 1fr;
             gap: 28px;
@@ -1485,11 +1487,11 @@ export default function Home() {
           .benefit-headline h2 {
             font-size: 26px;
             line-height: 1.3;
-            padding-left: 20px;
+            padding-left: 0;
           }
           .benefit-headline p {
             font-size: 15px;
-            padding-left: 20px;
+            padding-left: 0;
           }
 
           /* Product cards - stack vertically with text first */
@@ -1901,16 +1903,20 @@ export default function Home() {
 
           /* Benefits strip */
           .benefits-strip { padding: 24px 0; }
-          .benefits-strip-inner { padding: 0 16px; }
+          .benefits-strip-inner {
+            max-width: none;
+            margin: 0;
+            padding: 0 16px;
+          }
           .benefit-headline h2 {
             font-size: 22px;
             line-height: 1.3;
             margin-bottom: 16px;
-            padding-left: 16px;
+            padding-left: 0;
           }
           .benefit-headline p {
             font-size: 14px;
-            padding-left: 16px;
+            padding-left: 0;
           }
           .benefit-item {
             padding: 16px;
