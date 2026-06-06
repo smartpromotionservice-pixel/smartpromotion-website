@@ -1986,6 +1986,62 @@ export default function Home() {
             padding: 0 16px 12px 0;
           }
           .step {
+            flex: 0 0 180px;
+            padding: 20px 12px 12px;
+            border-radius: 16px;
+          }
+          .step-num {
+            font-size: 14px;
+          }
+          .step-icon {
+            height: 52px;
+            width: 52px;
+            margin-bottom: 8px;
+          }
+          .step h4 {
+            font-size: 14px;
+            margin-bottom: 8px;
+          }
+          .step p {
+            font-size: 12px;
+            line-height: 1.4;
+          }
+          .steps-grid {
+            display: flex;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+            gap: 12px;
+            padding: 0 20px 16px 0;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+            grid-template-columns: unset;
+          }
+          .steps-grid::-webkit-scrollbar { display: none; }
+          .step {
+            flex: 0 0 200px;
+            scroll-snap-align: start;
+            min-height: auto;
+            height: auto;
+            padding: 28px 16px 16px;
+          }
+          .step-icon {
+            height: 60px;
+            width: 60px;
+            margin-bottom: 12px;
+          }
+          .step h4 {
+            font-size: 16px;
+            margin-bottom: 12px;
+          }
+          .step p {
+            font-size: 14px;
+          }
+          .steps-grid {
+            gap: 10px;
+            padding: 0 16px 12px 0;
+          }
+          .step {
             flex: 0 0 240px;
             padding: 20px 12px 12px;
             border-radius: 16px;
@@ -2501,7 +2557,7 @@ export default function Home() {
         <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/5i-HM1kd3iw8hUy18Yldt2J7e7NiYHLU6.png" alt="Fundacje i stowarzyszenia" className="use-case-icon" draggable="false" onContextMenu={handleImageContextMenu} />Fundacje i<br />stowarzyszenia</div>
         <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/6i-Ox67wUSNlwQHn2vQeixzHoWGfImKbu.png" alt="Eventy, imprezy, wydarzenia" className="use-case-icon" draggable="false" onContextMenu={handleImageContextMenu} />Eventy, imprezy,<br />wydarzenia</div>
         <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/7i-Vt1PlL1CBfAZ2MY3Dd8UVQHcdI25jI.png" alt="Targi, wystawy i konferencje" className="use-case-icon" draggable="false" onContextMenu={handleImageContextMenu} />Targi, wystawy<br />i konferencje</div>
-        <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/8i-n7zh9q6adwZ6Vpi2eDdkRKqOfIZr0B.png" alt="I wiele więcej" className="use-case-icon" draggable="false" onContextMenu={handleImageContextMenu} />I wiele<br />więcej</div>
+        <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/8i-n7zh9q6adwZ6Vpi2eDdkRKqOfIZr0B.png" alt="I wiele więcej" className="use-case-icon" draggable="false" onContextMenu={handleImageContextMenu} />I wiele<br />wi��cej</div>
         </div>
         </div>
       </section>
