@@ -1485,9 +1485,11 @@ export default function Home() {
           .benefit-headline h2 {
             font-size: 26px;
             line-height: 1.3;
+            padding-left: 20px;
           }
           .benefit-headline p {
             font-size: 15px;
+            padding-left: 20px;
           }
 
           /* Product cards - stack vertically with text first */
@@ -1904,9 +1906,11 @@ export default function Home() {
             font-size: 22px;
             line-height: 1.3;
             margin-bottom: 16px;
+            padding-left: 16px;
           }
           .benefit-headline p {
             font-size: 14px;
+            padding-left: 16px;
           }
           .benefit-item {
             padding: 16px;
