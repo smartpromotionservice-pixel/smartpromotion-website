@@ -62,7 +62,7 @@ export default function Home() {
           --gold-dark: #c4984e;
           --gold-bg: #F4EBDD;
           --dark: #1a1a1a;
-          --text: #333333;
+          --text: #242424;
           --text-light: #666666;
           --bg: #FBFBFD;
           --bg-soft: #FBFBFD;
@@ -178,11 +178,11 @@ export default function Home() {
           cursor: pointer;
           transition: all 0.3s ease-in-out;
           letter-spacing: 0.02em;
-          color: var(--dark);
+          color: #D2AB64;
         }
         .btn-contact:hover { 
           background: #D2AB64; 
-          color: var(--dark);
+          color: #fff;
           border-color: #D2AB64;
         }
 
