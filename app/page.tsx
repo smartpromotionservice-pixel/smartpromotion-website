@@ -1028,8 +1028,6 @@ export default function Home() {
           padding: 0;
           margin-top: 0;
           font-family: 'Inter', sans-serif;
-          padding-left: 28px;
-          max-width: calc(100% - 28px);
         }
 
         .reason-list {
@@ -1085,7 +1083,6 @@ export default function Home() {
           gap: 8px;
           flex: 1;
           transition: opacity 250ms ease-out;
-          padding-left: 28px;
         }
 
         .reason-list li:hover .reason-content {
@@ -1152,8 +1149,6 @@ export default function Home() {
           letter-spacing: 0.06em;
           text-align: left;
           color: var(--text);
-          padding-left: 28px;
-          max-width: calc(100% - 28px);
         }
 
         @media (min-width: 901px) {
@@ -1181,7 +1176,7 @@ export default function Home() {
           }
         }
 
-        .contact-info { list-style: none; padding-left: 28px; }
+        .contact-info { list-style: none; padding-left: 0; }
         .contact-info li {
           display: flex;
           align-items: center;
