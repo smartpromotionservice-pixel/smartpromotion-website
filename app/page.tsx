@@ -1534,7 +1534,7 @@ export default function Home() {
           .how-it-works { padding: 32px 0; }
           .how-it-works-inner { padding: 0; }
           .how-it-works h2 {
-            padding: 0 20px;
+            padding-left: 0;
             font-size: 26px;
             margin-bottom: 20px;
           }
@@ -1577,7 +1577,7 @@ export default function Home() {
           .shapes-section { padding: 32px 0; }
           .shapes-section-inner { padding: 0 0 0 20px; }
           .shapes-section h2 {
-            padding: 0 20px;
+            padding-left: 0;
             font-size: 26px;
             margin-bottom: 20px;
           }
@@ -1977,7 +1977,7 @@ export default function Home() {
           .how-it-works { padding: 24px 0; }
           .how-it-works-inner { padding: 0 0 0 16px; }
           .how-it-works h2 {
-            padding: 0 16px;
+            padding-left: 0;
             font-size: 22px;
             margin-bottom: 16px;
           }
@@ -2013,7 +2013,7 @@ export default function Home() {
           .shapes-section { padding: 24px 0; }
           .shapes-section-inner { padding: 0 0 0 16px; }
           .shapes-section h2 {
-            padding: 0 16px;
+            padding-left: 0;
             font-size: 22px;
             margin-bottom: 16px;
           }
@@ -2070,6 +2070,8 @@ export default function Home() {
           }
           .tools-headline h2 {
             font-size: 22px;
+            padding-left: 0;
+            margin-bottom: 16px;
           }
           .tools-grid {
             grid-template-columns: 1fr !important;
@@ -2160,6 +2162,7 @@ export default function Home() {
           .contact h2 {
             font-size: 22px;
             margin-bottom: 16px;
+            padding-left: 0;
             text-align: left;
           }
           .contact-info {
