@@ -1532,7 +1532,7 @@ export default function Home() {
 
           /* How it works - horizontal scroll carousel */
           .how-it-works { padding: 32px 0; }
-          .how-it-works-inner { padding: 0; }
+          .how-it-works-inner { padding: 0 0 0 20px; }
           .how-it-works h2 {
             padding-left: 0;
             font-size: 26px;
@@ -1544,7 +1544,7 @@ export default function Home() {
             scroll-snap-type: x mandatory;
             -webkit-overflow-scrolling: touch;
             gap: 12px;
-            padding: 0 20px 16px 0;
+            padding: 0 20px 16px 20px;
             scrollbar-width: none;
             -ms-overflow-style: none;
             grid-template-columns: unset;
@@ -1983,7 +1983,7 @@ export default function Home() {
           }
           .steps-grid {
             gap: 10px;
-            padding: 0 16px 12px 0;
+            padding: 0 16px 12px 16px;
           }
           .step {
             flex: 0 0 180px;
