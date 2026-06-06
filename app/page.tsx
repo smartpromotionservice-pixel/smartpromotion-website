@@ -373,7 +373,7 @@ export default function Home() {
         }
         
         .section-poznaj h2 {
-          font-family: 'Outfit', sans-serif;
+          font-family: 'Inter', sans-serif;
           font-size: 28px;
           font-weight: 700;
           margin-bottom: 16px;
@@ -583,7 +583,7 @@ export default function Home() {
           max-width: 1400px;
           margin: 0 auto;
           padding: 46px 54px 0 54px;
-          font-size: 31px;
+          font-size: 26px;
           font-weight: 700;
           letter-spacing: 0.06em;
           color: var(--text);
@@ -893,7 +893,7 @@ export default function Home() {
         }
 
         .tools-headline h2 {
-          font-family: 'Outfit', sans-serif;
+          font-family: 'Inter', sans-serif;
           font-size: 29px;
           font-weight: 700;
           line-height: 1.3;
