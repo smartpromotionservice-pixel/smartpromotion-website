@@ -1532,7 +1532,7 @@ export default function Home() {
 
           /* How it works - horizontal scroll carousel */
           .how-it-works { padding: 32px 0; }
-          .how-it-works-inner { padding: 0; }
+          .how-it-works-inner { padding: 0 0 0 20px; }
           .how-it-works h2 {
             padding-left: 0;
             font-size: 26px;
@@ -2102,7 +2102,7 @@ export default function Home() {
             grid-template-columns: 1fr;
           }
           .tools-headline h2 {
-            font-size: 22px;
+            font-size: 26px;
             padding-left: 0;
             margin-bottom: 16px;
           }
