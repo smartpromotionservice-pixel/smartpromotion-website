@@ -1122,7 +1122,7 @@ export default function Home() {
           padding: 0 54px;
           display: grid;
           grid-template-columns: 1fr 1fr;
-          gap: 68px;
+          gap: 48px;
           align-items: start;
           grid-template-rows: auto 1fr;
         }
@@ -1146,7 +1146,7 @@ export default function Home() {
           font-family: 'Inter', sans-serif;
           font-size: 31px;
           font-weight: 700;
-          margin-bottom: 40px;
+          margin-bottom: 24px;
           letter-spacing: 0.06em;
           text-align: left;
           color: var(--text);
@@ -1158,7 +1158,7 @@ export default function Home() {
           .contact-inner {
             display: grid !important;
             grid-template-columns: 1fr 1fr !important;
-            gap: 68px !important;
+            gap: 48px !important;
             align-items: start !important;
             grid-template-rows: auto 1fr !important;
           }
@@ -1185,7 +1185,7 @@ export default function Home() {
           align-items: center;
           gap: 11px;
           font-size: 16px;
-          padding: 9px 0;
+          padding: 6px 0;
           color: var(--text);
           transition: transform 0.3s ease-in-out;
         }
