@@ -1675,9 +1675,9 @@ export default function Home() {
 
           /* Zastosowania section - horizontal scroll carousel */
           .zastosowania { padding: 32px 0; }
-          .zastosowania-inner { padding: 0 0 0 20px; }
+          .zastosowania-inner { padding: 0 20px 0 0; }
           .zastosowania h3 {
-            padding: 0 20px;
+            padding: 0;
             font-size: 26px;
             margin-bottom: 20px;
           }
@@ -1703,6 +1703,15 @@ export default function Home() {
           .use-case-icon { width: 43px; height: 43px; }
           .use-case:first-child {
             margin-left: 20px;
+          }
+
+          /* Dlaczego section */
+          .dlaczego { padding: 32px 0; }
+          .dlaczego-inner { padding: 0 20px 0 0; }
+          .dlaczego h2 {
+            padding-left: 20px;
+            font-size: 26px;
+            margin-bottom: 20px;
           }
         }
           .reason-list {
@@ -2087,9 +2096,9 @@ export default function Home() {
 
           /* Zastosowania section */
           .zastosowania { padding: 24px 0; }
-          .zastosowania-inner { padding: 0 0 0 16px; }
+          .zastosowania-inner { padding: 0 16px 0 0; }
           .zastosowania h3 {
-            padding: 0 16px;
+            padding: 0;
             font-size: 22px;
             margin-bottom: 16px;
           }
@@ -2110,8 +2119,9 @@ export default function Home() {
 
           /* Dlaczego section */
           .dlaczego { padding: 24px 0; }
-          .dlaczego-inner { padding: 0 16px; }
+          .dlaczego-inner { padding: 0 16px 0 0; }
           .dlaczego h2 {
+            padding-left: 16px;
             font-size: 22px;
             margin-bottom: 16px;
           }
