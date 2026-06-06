@@ -1551,7 +1551,7 @@ export default function Home() {
           }
           .steps-grid::-webkit-scrollbar { display: none; }
           .step {
-            flex: 0 0 280px;
+            flex: 0 0 200px;
             scroll-snap-align: start;
             min-height: auto;
             height: auto;
