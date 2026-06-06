@@ -1212,8 +1212,22 @@ export default function Home() {
 
         .form-row {
           display: grid;
-          grid-template-columns: 1fr;
+          grid-template-columns: 1fr 1fr 1fr;
           gap: 18px;
+        }
+
+        .contact-form-grid {
+          display: grid;
+          grid-template-columns: 1fr 1fr 1fr;
+          gap: 18px;
+        }
+
+        .contact-form-grid textarea {
+          grid-column: 1 / -1;
+        }
+
+        .contact-form-grid .btn-send {
+          grid-column: 1 / -1;
         }
 
         .contact-form input,
@@ -1360,6 +1374,15 @@ export default function Home() {
           .dlaczego { padding: 48px 0; }
           .contact { padding: 48px 0; }
           .form-row { grid-template-columns: 1fr; }
+          .contact-form-grid {
+            grid-template-columns: 1fr !important;
+          }
+          .contact-form-grid textarea {
+            grid-column: 1 !important;
+          }
+          .contact-form-grid .btn-send {
+            grid-column: 1 !important;
+          }
           .footer-inner { padding: 20px 24px; }
 
           /* Mobile: Horizontal snap-scroll for steps */
@@ -2662,32 +2685,30 @@ export default function Home() {
           <div className="contact-form">
             {showSuccess && <div style={{ color: 'var(--gold)', marginBottom: '16px', fontWeight: '500' }}>Dziękujemy! Twoja wiadomość została wysłana.</div>}
             {error && <div style={{ color: '#e74c3c', marginBottom: '16px', fontWeight: '500' }}>{error}</div>}
-            <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '18px' }}>
-              <div className="form-row">
-                <input 
-                  type="text" 
-                  name="name"
-                  placeholder="Imię i nazwisko" 
-                  value={formData.name}
-                  onChange={handleInputChange}
-                  required
-                />
-                <input 
-                  type="email" 
-                  name="email"
-                  placeholder="Email" 
-                  value={formData.email}
-                  onChange={handleInputChange}
-                  required
-                />
-                <input 
-                  type="text" 
-                  name="company"
-                  placeholder="Firma" 
-                  value={formData.company}
-                  onChange={handleInputChange}
-                />
-              </div>
+            <form onSubmit={handleSubmit} className="contact-form-grid">
+              <input 
+                type="text" 
+                name="name"
+                placeholder="Imię i nazwisko" 
+                value={formData.name}
+                onChange={handleInputChange}
+                required
+              />
+              <input 
+                type="email" 
+                name="email"
+                placeholder="Email" 
+                value={formData.email}
+                onChange={handleInputChange}
+                required
+              />
+              <input 
+                type="text" 
+                name="company"
+                placeholder="Firma" 
+                value={formData.company}
+                onChange={handleInputChange}
+              />
               <textarea 
                 name="message"
                 placeholder="Wiadomość"
@@ -2696,7 +2717,7 @@ export default function Home() {
                 required
               ></textarea>
               <button type="submit" className="btn-send" disabled={isLoading}>
-                {isLoading ? 'Wysyłanie...' : 'Wyślij zapytanie'}
+                {isLoading ? 'Wysyłanie...' : 'Wyślij zapytanie →'}
               </button>
             </form>
           </div>
