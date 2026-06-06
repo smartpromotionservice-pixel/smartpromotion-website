@@ -1039,7 +1039,8 @@ export default function Home() {
           gap: 0;
           max-width: 100%;
           counter-reset: item;
-          padding-left: 28px;
+          padding-left: 0;
+          margin-top: 24px;
         }
         
         .reason-list li {
@@ -1084,6 +1085,7 @@ export default function Home() {
           gap: 8px;
           flex: 1;
           transition: opacity 250ms ease-out;
+          padding-left: 28px;
         }
 
         .reason-list li:hover .reason-content {
