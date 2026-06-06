@@ -1216,6 +1216,14 @@ export default function Home() {
           gap: 18px;
         }
 
+        .contact-form {
+          background: #fff;
+          border: 1.5px solid var(--border);
+          border-radius: var(--r-lg);
+          padding: 48px;
+          max-width: 100%;
+        }
+
         .contact-form-grid {
           display: grid;
           grid-template-columns: 1fr 1fr 1fr;
