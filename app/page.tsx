@@ -1028,6 +1028,8 @@ export default function Home() {
           padding: 0;
           margin-top: 0;
           font-family: 'Inter', sans-serif;
+          padding-left: 28px;
+          max-width: calc(100% - 28px);
         }
 
         .reason-list {
@@ -1045,7 +1047,7 @@ export default function Home() {
           display: flex;
           gap: 0;
           align-items: flex-start;
-          padding: 24px 0;
+          padding: 24px 0 24px 28px;
           background: transparent;
           border-radius: 0;
           border: none;
@@ -1418,6 +1420,8 @@ export default function Home() {
           .zastosowania { padding: 40px 0; }
           .zastosowania-inner { padding: 0; }
           .zastosowania h3 { padding: 0 24px; }
+          .dlaczego h2 { padding-left: 0; max-width: 100%; }
+          .reason-list li { padding: 24px 0 24px 0; }
           .use-cases {
             display: flex;
             overflow-x: auto;
