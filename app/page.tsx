@@ -1532,7 +1532,7 @@ export default function Home() {
 
           /* How it works - horizontal scroll carousel */
           .how-it-works { padding: 32px 0; }
-          .how-it-works-inner { padding: 0 0 0 20px; }
+          .how-it-works-inner { padding: 0; }
           .how-it-works h2 {
             padding-left: 0;
             font-size: 26px;
@@ -1544,8 +1544,7 @@ export default function Home() {
             scroll-snap-type: x mandatory;
             -webkit-overflow-scrolling: touch;
             gap: 12px;
-            padding: 0 20px 16px 20px;
-            scroll-padding-left: 20px;
+            padding: 0 20px 16px 0;
             scrollbar-width: none;
             -ms-overflow-style: none;
             grid-template-columns: unset;
@@ -1569,6 +1568,9 @@ export default function Home() {
           }
           .step p {
             font-size: 14px;
+          }
+          .step:first-child {
+            margin-left: 20px;
           }
 
           /* Shapes section - horizontal scroll carousel */
@@ -1984,7 +1986,7 @@ export default function Home() {
             padding: 0 16px 12px 0;
           }
           .step {
-            flex: 0 0 240px;
+            flex: 0 0 180px;
             padding: 20px 12px 12px;
             border-radius: 16px;
           }
@@ -2010,21 +2012,42 @@ export default function Home() {
             scroll-snap-type: x mandatory;
             -webkit-overflow-scrolling: touch;
             gap: 12px;
-            padding: 0 16px 12px 16px;
-            scroll-padding-left: 16px;
+            padding: 0 20px 16px 0;
             scrollbar-width: none;
             -ms-overflow-style: none;
             grid-template-columns: unset;
           }
           .steps-grid::-webkit-scrollbar { display: none; }
-            -ms-overflow-style: none;
-            grid-template-columns: unset;
+          .step {
+            flex: 0 0 200px;
+            scroll-snap-align: start;
+            min-height: auto;
+            height: auto;
+            padding: 28px 16px 16px;
           }
-          .steps-grid::-webkit-scrollbar { display: none; }
+          .step-icon {
+            height: 60px;
+            width: 60px;
+            margin-bottom: 12px;
+          }
+          .step h4 {
+            font-size: 16px;
+            margin-bottom: 12px;
+          }
+          .step p {
+            font-size: 14px;
+          }
+          .steps-grid {
+            gap: 10px;
+            padding: 0 16px 12px 0;
+          }
           .step {
             flex: 0 0 240px;
             padding: 20px 12px 12px;
             border-radius: 16px;
+          }
+          .step:first-child {
+            margin-left: 16px;
           }
           .step-num {
             font-size: 14px;
@@ -2102,7 +2125,7 @@ export default function Home() {
             grid-template-columns: 1fr;
           }
           .tools-headline h2 {
-            font-size: 26px;
+            font-size: 22px;
             padding-left: 0;
             margin-bottom: 16px;
           }
