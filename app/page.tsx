@@ -1715,7 +1715,7 @@ export default function Home() {
           }
         }
           .reason-list {
-            padding-left: 20px;
+            padding-left: 0;
             margin-left: 0;
             width: 100%;
             gap: 0;
@@ -2126,7 +2126,7 @@ export default function Home() {
             margin-bottom: 16px;
           }
           .reason-list {
-            padding-left: 16px;
+            padding-left: 0;
             margin-left: 0;
             width: 100%;
             gap: 0;
