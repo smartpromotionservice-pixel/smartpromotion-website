@@ -1818,7 +1818,7 @@ export default function Home() {
             font-size: 15px;
             width: 100%;
             background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 50%, var(--gold-dark) 100%);
-            color: #1a1a1a;
+            color: #fff;
             border: none;
             border-radius: var(--r-md);
             cursor: pointer;
@@ -2293,7 +2293,7 @@ export default function Home() {
             border-radius: var(--r-md);
             width: 100%;
             background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 50%, var(--gold-dark) 100%);
-            color: #1a1a1a;
+            color: #fff;
             border: none;
             cursor: pointer;
             font-weight: 600;
