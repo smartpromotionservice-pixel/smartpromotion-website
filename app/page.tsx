@@ -1165,8 +1165,7 @@ export default function Home() {
           .contact-inner > h2 {
             grid-column: 1 / -1 !important;
             grid-row: 1 !important;
-            padding-left: 28px !important;
-            padding: 0 !important;
+            padding: 0 0 0 28px !important;
           }
 
           .contact-inner > div:first-of-type {
@@ -1456,8 +1455,7 @@ export default function Home() {
             padding: 24px 0 24px 28px !important;
           }
           .contact h2 {
-            padding-left: 28px !important;
-            padding: 0 !important;
+            padding: 0 0 0 28px !important;
           }
           .contact-info {
             padding-left: 28px !important;
