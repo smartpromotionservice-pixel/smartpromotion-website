@@ -1149,7 +1149,7 @@ export default function Home() {
           letter-spacing: 0.06em;
           text-align: left;
           color: var(--text);
-          padding-left: 28px;
+          padding-left: 28px !important;
           display: block;
         }
 
@@ -1162,10 +1162,16 @@ export default function Home() {
             grid-template-rows: auto 1fr !important;
           }
 
-          .contact-inner > h2 {
-            grid-column: 1 / -1 !important;
+          .contact h2 {
+            padding-left: 28px !important;
+            grid-column: 1 !important;
             grid-row: 1 !important;
-            padding: 0 0 0 28px !important;
+          }
+
+          .contact-inner > h2 {
+            padding-left: 28px !important;
+            grid-column: 1 !important;
+            grid-row: 1 !important;
           }
 
           .contact-inner > div:first-of-type {
