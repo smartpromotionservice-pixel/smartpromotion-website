@@ -1028,6 +1028,7 @@ export default function Home() {
           padding: 0;
           margin-top: 0;
           font-family: 'Inter', sans-serif;
+          padding-left: 28px;
         }
 
         .reason-list {
@@ -1045,7 +1046,7 @@ export default function Home() {
           display: flex;
           gap: 0;
           align-items: flex-start;
-          padding: 24px 0;
+          padding: 24px 0 24px 28px;
           background: transparent;
           border-radius: 0;
           border: none;
