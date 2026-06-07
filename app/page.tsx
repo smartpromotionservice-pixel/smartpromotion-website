@@ -1451,6 +1451,15 @@ export default function Home() {
           .reason-list li {
             padding: 24px 0 24px 28px !important;
           }
+          .contact h2 {
+            padding: 0 0 0 28px !important;
+          }
+          .contact-info {
+            padding-left: 28px !important;
+          }
+          .contact-info li {
+            padding-left: 0 !important;
+          }
         }
 
         /* ─── MOBILE: max-width 768px ─── */
