@@ -1480,7 +1480,7 @@ export default function Home() {
         /* ─── MOBILE: max-width 768px ─── */
         @media (max-width: 768px) {
           .container { padding: 0 20px; }
-          .basic-product-image { width: 68% !important; }
+          .basic-product-image { width: 54.4% !important; }
           
           /* Nav */
           .logo {
