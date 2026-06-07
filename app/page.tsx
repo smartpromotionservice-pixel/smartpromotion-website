@@ -1149,7 +1149,7 @@ export default function Home() {
           letter-spacing: 0.06em;
           text-align: left;
           color: var(--text);
-          margin-left: 28px;
+          text-indent: 28px;
           display: block;
         }
 
@@ -1165,7 +1165,7 @@ export default function Home() {
           .contact-inner > h2 {
             grid-column: 1 / -1 !important;
             grid-row: 1 !important;
-            margin-left: 28px !important;
+            text-indent: 28px !important;
             padding: 0 !important;
           }
 
@@ -1425,6 +1425,7 @@ export default function Home() {
           .zastosowania h3 { padding: 0 24px; }
           .dlaczego h2 { padding-left: 0; max-width: 100%; }
           .reason-list li { padding: 24px 0 24px 0; }
+          .contact h2 { text-indent: 0 !important; }
           .use-cases {
             display: flex;
             overflow-x: auto;
@@ -1455,7 +1456,7 @@ export default function Home() {
             padding: 24px 0 24px 28px !important;
           }
           .contact h2 {
-            margin-left: 28px !important;
+            text-indent: 28px !important;
             padding: 0 !important;
           }
           .contact-info {
