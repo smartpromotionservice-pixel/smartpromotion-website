@@ -1443,6 +1443,16 @@ export default function Home() {
           .use-case-icon { width: 43px; height: 43px; }
         }
 
+        /* ─── DESKTOP: min-width 901px ─── */
+        @media (min-width: 901px) {
+          .dlaczego h2 {
+            padding: 0 0 0 28px !important;
+          }
+          .reason-list li {
+            padding: 24px 0 24px 28px !important;
+          }
+        }
+
         /* ─── MOBILE: max-width 768px ─── */
         @media (max-width: 768px) {
           .container { padding: 0 20px; }
