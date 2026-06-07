@@ -1872,7 +1872,7 @@ export default function Home() {
           .contact-info li {
             justify-content: flex-start;
             font-size: 14px;
-            margin-bottom: 12px;
+            margin-bottom: 8.4px;
             align-items: center;
           }
           .contact-form {
@@ -2341,7 +2341,7 @@ export default function Home() {
           }
           .contact-info li {
             font-size: 13px;
-            margin-bottom: 10px;
+            margin-bottom: 7px;
             align-items: center;
             justify-content: flex-start;
           }
