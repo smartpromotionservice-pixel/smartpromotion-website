@@ -1861,6 +1861,7 @@ export default function Home() {
           }
           .contact h2 {
             font-size: 26px;
+            margin-bottom: 19.2px;
             padding-left: 0;
             text-align: left;
           }
@@ -2331,7 +2332,7 @@ export default function Home() {
           .contact-inner { padding: 0 16px; }
           .contact h2 {
             font-size: 22px;
-            margin-bottom: 16px;
+            margin-bottom: 12.8px;
             padding-left: 0;
             text-align: left;
           }
