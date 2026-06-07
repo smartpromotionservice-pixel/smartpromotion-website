@@ -153,7 +153,7 @@ export default function Home() {
           display: flex;
           align-items: center;
           gap: 9px;
-          font-family: 'Outfit', sans-serif;
+          font-family: 'Inter', sans-serif;
           font-size: 17px;
           font-weight: 600;
           letter-spacing: 0.04em;
@@ -172,7 +172,7 @@ export default function Home() {
           border: 1.5px solid #D2AB64;
           padding: 9px 25px;
           border-radius: var(--r-sm);
-          font-family: 'Outfit', sans-serif;
+          font-family: 'Inter', sans-serif;
           font-size: 15px;
           font-weight: 500;
           cursor: pointer;
@@ -273,7 +273,7 @@ export default function Home() {
   }
   
   .hero h1 {
-  font-family: 'Outfit', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 30px;
   font-weight: 700;
   line-height: 1.3;
@@ -392,7 +392,7 @@ export default function Home() {
         }
 
         .section-poznaj h2 {
-          font-family: 'Outfit', sans-serif;
+          font-family: 'Inter', sans-serif;
           font-size: 31px;
           font-weight: 700;
           margin-bottom: 14px;
@@ -524,7 +524,7 @@ export default function Home() {
         }
 
         .benefit-headline h2 {
-          font-family: 'Outfit', sans-serif;
+          font-family: 'Inter', sans-serif;
           font-size: 29px;
           font-weight: 700;
           line-height: 1.3;
@@ -1094,14 +1094,18 @@ export default function Home() {
           font-weight: 700;
           color: var(--dark);
           line-height: 1.4;
+          letter-spacing: normal;
+          font-family: inherit;
           word-break: break-word;
         }
         
         .reason-description {
           color: var(--text-light);
           font-weight: 400;
-          font-size: 15px;
+          font-size: 17px;
           line-height: 1.6;
+          letter-spacing: normal;
+          font-family: inherit;
         }
         
         .reason-list li:hover {
@@ -1143,8 +1147,9 @@ export default function Home() {
 
         .contact h2 {
           font-family: 'Inter', sans-serif;
-          font-size: 31px;
+          font-size: 38px;
           font-weight: 700;
+          line-height: 1.2;
           margin-bottom: 24px;
           letter-spacing: 0.06em;
           text-align: left;
@@ -1156,8 +1161,9 @@ export default function Home() {
         @media (min-width: 901px) {
           .contact-inner {
             display: grid !important;
-            grid-template-columns: 1fr 1.3fr !important;
-            gap: 48px !important;
+            grid-template-columns: 1fr 1.78fr !important;
+            column-gap: 68px !important;
+            row-gap: 12px !important;
             align-items: start !important;
             grid-template-rows: auto 1fr !important;
             padding-left: 28px !important;
@@ -1169,6 +1175,7 @@ export default function Home() {
             grid-row: 1 !important;
             width: auto !important;
             margin-left: 0 !important;
+            margin-bottom: 8px !important;
           }
 
           .contact-inner > div:first-of-type {
@@ -1179,7 +1186,7 @@ export default function Home() {
 
           .contact-inner > .contact-form {
             grid-column: 2 !important;
-            grid-row: 2 !important;
+            grid-row: 1 / 3 !important;
           }
         }
 
@@ -1188,7 +1195,9 @@ export default function Home() {
           display: flex;
           align-items: center;
           gap: 11px;
-          font-size: 16px;
+          font-size: 18px;
+          font-weight: 400;
+          line-height: 1.6;
           padding: 6px 0;
           color: var(--text);
           transition: transform 0.3s ease-in-out;
@@ -1247,7 +1256,7 @@ export default function Home() {
           padding: 18px 22px;
           border: 1.5px solid var(--border);
           border-radius: var(--r-md);
-          font-family: 'Outfit', sans-serif;
+          font-family: 'Inter', sans-serif;
           font-size: 16px;
           line-height: 1.5;
           color: var(--text);
@@ -1281,7 +1290,7 @@ export default function Home() {
           padding: 20px 0;
           width: 100%;
           border-radius: var(--r-md);
-          font-family: 'Outfit', sans-serif;
+          font-family: 'Inter', sans-serif;
           font-size: 17px;
           font-weight: 700;
           cursor: pointer;
@@ -1458,13 +1467,13 @@ export default function Home() {
             padding: 24px 0 24px 28px !important;
           }
           .contact h2 {
-            padding: 0 0 0 28px !important;
+            padding: 0 0 0 54px !important;
           }
           .contact-info {
-            padding-left: 28px !important;
+            padding-left: 54px !important;
           }
           .contact-info li {
-            padding-left: 0 !important;
+            padding: 4.2px 0 !important;
           }
         }
 
@@ -1888,7 +1897,7 @@ export default function Home() {
             width: 100%;
             border: 1.5px solid var(--border);
             border-radius: var(--r-md);
-            font-family: 'Outfit', sans-serif;
+            font-family: 'Inter', sans-serif;
             line-height: 1.5;
             color: var(--text);
             outline: none;
@@ -2363,7 +2372,7 @@ export default function Home() {
             border-radius: var(--r-md);
             width: 100%;
             border: 1.5px solid var(--border);
-            font-family: 'Outfit', sans-serif;
+            font-family: 'Inter', sans-serif;
             line-height: 1.5;
             color: var(--text);
             outline: none;
@@ -2410,6 +2419,40 @@ export default function Home() {
           .footer-inner {
             padding: 12px 16px;
             font-size: 12px;
+          }
+        }
+
+        @media (min-width: 901px) {
+          .contact h2 {
+            font-size: 31px !important;
+            font-weight: 700 !important;
+            line-height: 1.6 !important;
+            letter-spacing: 0.06em !important;
+            color: var(--text) !important;
+          }
+
+          .reason-title {
+            font-size: 19px !important;
+            font-weight: 700 !important;
+            line-height: 1.4 !important;
+            color: var(--dark) !important;
+            letter-spacing: normal !important;
+            font-family: inherit !important;
+          }
+
+          .reason-description {
+            font-size: 17px !important;
+            font-weight: 400 !important;
+            line-height: 1.6 !important;
+            color: var(--text-light) !important;
+            letter-spacing: normal !important;
+            font-family: inherit !important;
+          }
+
+          .contact-info li {
+            font-size: 18px !important;
+            font-weight: 400 !important;
+            line-height: 1.6 !important;
           }
         }
       `}</style>
@@ -2582,7 +2625,7 @@ export default function Home() {
                 <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/3-HNj64xG2uVsZBnmDBoBPtZh0EZZD6n.png" alt="Zbliżenie breloka do telefonu" draggable="false" onContextMenu={handleImageContextMenu} />
             </div>
             <h4>Klient zbliża iBrelok do telefonu</h4>
-            <p>Jedno zbli��enie iBreloka do smartfona - szybko, wygodnie i bez aplikacji.</p>
+            <p>Jedno zbliżenie iBreloka do smartfona - szybko, wygodnie i bez aplikacji.</p>
           </div>
           <div className="step">
             <span className="step-num">4</span>
@@ -2661,7 +2704,7 @@ export default function Home() {
         <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/5i-HM1kd3iw8hUy18Yldt2J7e7NiYHLU6.png" alt="Fundacje i stowarzyszenia" className="use-case-icon" draggable="false" onContextMenu={handleImageContextMenu} />Fundacje i<br />stowarzyszenia</div>
         <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/6i-Ox67wUSNlwQHn2vQeixzHoWGfImKbu.png" alt="Eventy, imprezy, wydarzenia" className="use-case-icon" draggable="false" onContextMenu={handleImageContextMenu} />Eventy, imprezy,<br />wydarzenia</div>
         <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/7i-Vt1PlL1CBfAZ2MY3Dd8UVQHcdI25jI.png" alt="Targi, wystawy i konferencje" className="use-case-icon" draggable="false" onContextMenu={handleImageContextMenu} />Targi, wystawy<br />i konferencje</div>
-        <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/8i-n7zh9q6adwZ6Vpi2eDdkRKqOfIZr0B.png" alt="I wiele więcej" className="use-case-icon" draggable="false" onContextMenu={handleImageContextMenu} />I wiele<br />wi��cej</div>
+        <div className="use-case"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/8i-n7zh9q6adwZ6Vpi2eDdkRKqOfIZr0B.png" alt="I wiele więcej" className="use-case-icon" draggable="false" onContextMenu={handleImageContextMenu} />I wiele<br />więcej</div>
         </div>
         </div>
       </section>
@@ -2751,7 +2794,7 @@ export default function Home() {
                 required
               ></textarea>
               <button type="submit" className="btn-send" disabled={isLoading}>
-                {isLoading ? 'Wysyłanie...' : 'Wyślij zapytanie →'}
+                {isLoading ? 'Wysyłanie...' : 'Wyślij zapytanie'}
               </button>
             </form>
           </div>
