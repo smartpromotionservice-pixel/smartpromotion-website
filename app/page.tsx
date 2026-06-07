@@ -1149,8 +1149,8 @@ export default function Home() {
           letter-spacing: 0.06em;
           text-align: left;
           color: var(--text);
-          padding: 0 0 0 28px;
-          max-width: calc(100% - 28px);
+          margin-left: 28px;
+          display: block;
         }
 
         @media (min-width: 901px) {
@@ -1165,7 +1165,8 @@ export default function Home() {
           .contact-inner > h2 {
             grid-column: 1 / -1 !important;
             grid-row: 1 !important;
-            padding: 0 0 0 28px !important;
+            margin-left: 28px !important;
+            padding: 0 !important;
           }
 
           .contact-inner > div:first-of-type {
@@ -1454,7 +1455,8 @@ export default function Home() {
             padding: 24px 0 24px 28px !important;
           }
           .contact h2 {
-            padding: 0 0 0 28px !important;
+            margin-left: 28px !important;
+            padding: 0 !important;
           }
           .contact-info {
             padding-left: 28px !important;
