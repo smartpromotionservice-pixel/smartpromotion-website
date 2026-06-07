@@ -2423,6 +2423,13 @@ export default function Home() {
           }
         }
 
+        @media (max-width: 900px) {
+          .product-card img.basic-product-image {
+            width: 80% !important;
+            max-width: 80% !important;
+          }
+        }
+
         @media (min-width: 901px) {
           .contact h2 {
             font-size: 31px !important;
