@@ -1025,10 +1025,9 @@ export default function Home() {
           color: var(--text);
           margin-bottom: 5px;
           text-align: left;
-          padding: 0;
+          padding: 0 0 0 28px;
           margin-top: 0;
           font-family: 'Inter', sans-serif;
-          padding-left: 28px;
         }
 
         .reason-list {
