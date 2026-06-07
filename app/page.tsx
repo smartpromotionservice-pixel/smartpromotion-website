@@ -1480,6 +1480,7 @@ export default function Home() {
         /* ─── MOBILE: max-width 768px ─── */
         @media (max-width: 768px) {
           .container { padding: 0 20px; }
+          .basic-product-image { width: 85% !important; }
           
           /* Nav */
           .logo {
@@ -2571,7 +2572,7 @@ export default function Home() {
             </ul>
           </div>
           <div style={{ flexShrink: 0, width: '389px', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '0 80px' }}>
-                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Keychain-VCKh1kpEnM8VU3G1wLwLQ2MEfOkJ03.png" alt="iBrelok BASIC Product" draggable="false" onContextMenu={handleImageContextMenu} style={{ width: '85%', height: 'auto', maxHeight: '473px', objectFit: 'contain', animation: 'subtleHoverFloat 4s ease-in-out infinite' }} />
+                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Keychain-VCKh1kpEnM8VU3G1wLwLQ2MEfOkJ03.png" alt="iBrelok BASIC Product" className="basic-product-image" draggable="false" onContextMenu={handleImageContextMenu} style={{ width: '100%', height: 'auto', maxHeight: '473px', objectFit: 'contain', animation: 'subtleHoverFloat 4s ease-in-out infinite' }} />
           </div>
         </div>
       </div>
