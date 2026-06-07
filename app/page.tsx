@@ -1160,24 +1160,21 @@ export default function Home() {
             gap: 48px !important;
             align-items: start !important;
             grid-template-rows: auto 1fr !important;
+            padding-left: 28px !important;
           }
 
           .contact h2 {
-            padding-left: 28px !important;
-            grid-column: 1 !important;
+            padding-left: 0 !important;
+            grid-column: 1 / 2 !important;
             grid-row: 1 !important;
-          }
-
-          .contact-inner > h2 {
-            padding-left: 28px !important;
-            grid-column: 1 !important;
-            grid-row: 1 !important;
+            width: auto !important;
+            margin-left: 0 !important;
           }
 
           .contact-inner > div:first-of-type {
             grid-column: 1 !important;
             grid-row: 2 !important;
-            padding-left: 28px !important;
+            padding-left: 0 !important;
           }
 
           .contact-inner > .contact-form {
