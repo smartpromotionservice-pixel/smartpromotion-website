@@ -162,7 +162,7 @@ export default function Home() {
         }
 
         .logo-image {
-          height: 44px;
+          height: 48px;
           width: auto;
           display: block;
         }
