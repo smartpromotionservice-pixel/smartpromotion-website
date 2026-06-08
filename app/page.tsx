@@ -162,7 +162,7 @@ export default function Home() {
         }
 
         .logo-image {
-          height: 52px;
+          height: auto;
           width: auto;
           display: block;
         }
@@ -170,6 +170,12 @@ export default function Home() {
         @media (min-width: 768px) {
           .logo-image {
             height: 44px;
+          }
+        }
+
+        @media (max-width: 767px) {
+          .logo-image {
+            height: 52.8px;
           }
         }
 
@@ -1494,10 +1500,20 @@ export default function Home() {
             gap: 6px;
           }
           .logo-image {
-            height: 32px;
-            width: 170px;
+            height: auto;
+            width: auto;
             object-fit: contain;
             display: block;
+          }
+          @media (max-width: 767px) {
+            .logo-image {
+              height: 38.4px;
+            }
+          }
+          @media (min-width: 768px) {
+            .logo-image {
+              height: 32px;
+            }
           }
           .btn-contact {
             padding: 8px 16px;
@@ -1998,10 +2014,15 @@ export default function Home() {
             gap: 4px;
           }
           .logo-image {
-            height: 33.6px;
-            width: 150px;
+            height: auto;
+            width: auto;
             object-fit: contain;
             display: block;
+          }
+          @media (max-width: 767px) {
+            .logo-image {
+              height: 33.6px;
+            }
           }
           @media (min-width: 768px) {
             .logo-image {
