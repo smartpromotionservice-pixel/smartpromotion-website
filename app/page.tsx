@@ -162,15 +162,9 @@ export default function Home() {
         }
 
         .logo-image {
-          height: auto;
+          height: 44px;
           width: auto;
           display: block;
-        }
-
-        @media (max-width: 767px) {
-          .logo-image {
-            height: 52.8px;
-          }
         }
 
         .btn-contact {
@@ -1499,12 +1493,6 @@ export default function Home() {
             object-fit: contain;
             display: block;
           }
-          @media (max-width: 767px) {
-            .logo-image {
-              height: 38.4px;
-              width: auto;
-            }
-          }
           .btn-contact {
             padding: 8px 16px;
             font-size: 14px;
@@ -2008,13 +1996,6 @@ export default function Home() {
             width: 150px;
             object-fit: contain;
             display: block;
-          }
-          @media (max-width: 767px) {
-            .logo-image {
-              height: 33.6px;
-              width: auto;
-            }
-          }
           }
           .btn-contact {
             padding: 8px 12px;
