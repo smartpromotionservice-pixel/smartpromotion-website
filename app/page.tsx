@@ -162,9 +162,15 @@ export default function Home() {
         }
 
         .logo-image {
-          height: 51px;
+          height: 52px;
           width: auto;
           display: block;
+        }
+
+        @media (min-width: 768px) {
+          .logo-image {
+            height: 44px;
+          }
         }
 
         .btn-contact {
