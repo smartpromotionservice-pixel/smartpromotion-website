@@ -1998,10 +1998,16 @@ export default function Home() {
             gap: 4px;
           }
           .logo-image {
-            height: 28px;
+            height: 33.6px;
             width: 150px;
             object-fit: contain;
             display: block;
+          }
+          @media (min-width: 768px) {
+            .logo-image {
+              height: 28px;
+            }
+          }
           }
           .btn-contact {
             padding: 8px 12px;
