@@ -1613,7 +1613,7 @@ export default function Home() {
           /* Product cards - stack vertically with text first */
           .section-label {
             padding: 32px 20px 12px;
-            font-size: 26px;
+            font-size: 30px;
           }
           .product-cards-wrapper {
             padding: 0 20px 36px;
