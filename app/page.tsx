@@ -2192,7 +2192,7 @@ export default function Home() {
           .shapes-section-inner { padding: 0 0 0 16px; }
           .shapes-section h2 {
             padding-left: 0;
-            font-size: 22px;
+            font-size: 26px;
             margin-bottom: 16px;
           }
           .shapes-grid {
@@ -2247,7 +2247,7 @@ export default function Home() {
             grid-template-columns: 1fr;
           }
           .tools-headline h2 {
-            font-size: 22px;
+            font-size: 26px;
             padding-left: 0;
             margin-bottom: 16px;
           }
@@ -2279,7 +2279,7 @@ export default function Home() {
           .zastosowania-inner { padding: 0 16px 0 16px; }
           .zastosowania h3 {
             padding: 0;
-            font-size: 22px;
+            font-size: 26px;
             margin-bottom: 16px;
           }
           .use-cases {
@@ -2302,7 +2302,7 @@ export default function Home() {
           .dlaczego-inner { padding: 0 16px 0 16px; }
           .dlaczego h2 {
             padding-left: 0;
-            font-size: 22px;
+            font-size: 26px;
             margin-bottom: 16px;
           }
           .reason-list {
@@ -2338,7 +2338,7 @@ export default function Home() {
           .contact { padding: 24px 0; }
           .contact-inner { padding: 0 16px; }
           .contact h2 {
-            font-size: 22px;
+            font-size: 26px;
             margin-bottom: 12.8px;
             padding-left: 0;
             text-align: left;
