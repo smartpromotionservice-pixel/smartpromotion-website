@@ -2067,7 +2067,7 @@ export default function Home() {
           /* Product cards */
           .section-label { 
             padding: 24px 16px 8px;
-            font-size: 18px;
+            font-size: 28px;
           }
           .product-cards-wrapper {
             padding: 0 16px 24px;
