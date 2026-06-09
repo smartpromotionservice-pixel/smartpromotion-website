@@ -1493,7 +1493,7 @@ export default function Home() {
             gap: 6px;
           }
           .logo-image {
-            height: 32px;
+            height: 35px;
             width: 170px;
             object-fit: contain;
             display: block;
@@ -1611,7 +1611,10 @@ export default function Home() {
           }
 
           /* Product cards - stack vertically with text first */
-          .section-label { padding: 32px 20px 12px; }
+          .section-label {
+            padding: 32px 20px 12px;
+            font-size: 26px;
+          }
           .product-cards-wrapper {
             padding: 0 20px 36px;
             flex-direction: column;
