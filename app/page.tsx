@@ -1824,7 +1824,6 @@ export default function Home() {
             font-size: 26px;
             margin-bottom: 20px;
           }
-        }
           .reason-list {
             padding-left: 0;
             margin-left: 0;
