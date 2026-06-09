@@ -81,6 +81,11 @@ export default function Home() {
           overflow-wrap: break-word;
         }
 
+        html, body {
+          max-width: 100%;
+          overflow-x: hidden;
+        }
+        
         body {
           font-family: 'Inter', sans-serif;
           color: var(--text);
