@@ -2067,7 +2067,7 @@ export default function Home() {
           /* Product cards */
           .section-label { 
             padding: 24px 16px 8px;
-            font-size: 28px;
+            font-size: 26px;
           }
           .product-cards-wrapper {
             padding: 0 16px 24px;
@@ -2100,7 +2100,7 @@ export default function Home() {
           .how-it-works-inner { padding: 0 0 0 16px; }
           .how-it-works h2 {
             padding-left: 0;
-            font-size: 22px;
+            font-size: 26px;
             margin-bottom: 16px;
           }
           .steps-grid {
